@@ -17,6 +17,7 @@ Starlight River 拥有华丽的多阶段 Boss、富有挑战性的战斗、海�
 · 仅翻译本地化文本层，代码与资源与官方原版完全一致
 · 翻译问题欢迎在创意工坊评论区反馈
 · 汉化源码仓库（GPL-3.0）：https://github.com/tenderdanran/StarlightRiver/tree/zh-hans
+· 官方源码仓库：https://github.com/ProjectStarlight/StarlightRiver
 
 （以下为原版致谢名单，保留原文）
 
