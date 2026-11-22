@@ -69,7 +69,7 @@ namespace StarlightRiver.Content.Items.Vitric
 
 	internal class VitricBookSpikeTrap : ModProjectile
 	{
-		public override string Texture => "StarlightRiver/Assets/Bosses/VitricBoss/BossSpike";
+		public override string Texture => "StarLightRiverZhSand/Assets/Bosses/VitricBoss/BossSpike";
 
 		public override void SetDefaults()
 		{
@@ -160,7 +160,7 @@ namespace StarlightRiver.Content.Items.Vitric
 
 	internal class VitricBookProjectile : ModProjectile
 	{
-		public override string Texture => "StarlightRiver/Assets/Bosses/VitricBoss/BossSpike";
+		public override string Texture => "StarLightRiverZhSand/Assets/Bosses/VitricBoss/BossSpike";
 
 		public override void SetDefaults()
 		{
@@ -204,7 +204,7 @@ namespace StarlightRiver.Content.Items.Vitric
 
 	internal class VitricBookProjectiletileCheck : ModProjectile
 	{
-		public override string Texture => "StarlightRiver/Assets/Bosses/VitricBoss/BossSpike";
+		public override string Texture => "StarLightRiverZhSand/Assets/Bosses/VitricBoss/BossSpike";
 
 		public override void SetDefaults()
 		{

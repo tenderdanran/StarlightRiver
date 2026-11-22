@@ -30,13 +30,13 @@ namespace StarlightRiver.Content.NPCs.Corruption
 
 		public Player Target => Main.player[NPC.target];
 
-		public override string Texture => "StarlightRiver/Assets/NPCs/Corruption/Dweller";
+		public override string Texture => "StarLightRiverZhSand/Assets/NPCs/Corruption/Dweller";
 
 		public override void Load()
 		{
 			for (int j = 1; j <= 7; j++)
 			{
-				GoreLoader.AddGoreFromTexture<SimpleModGore>(Mod, "StarlightRiver/Assets/NPCs/Corruption/DwellerGore" + j);
+				GoreLoader.AddGoreFromTexture<SimpleModGore>(Mod, "StarLightRiverZhSand/Assets/NPCs/Corruption/DwellerGore" + j);
 			}
 		}
 

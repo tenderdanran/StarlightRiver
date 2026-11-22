@@ -19,7 +19,7 @@ namespace StarlightRiver.Content.Tiles.Underground
 
 		public override int DummyType => DummySystem.DummyType<EvasionShrineDummy>();
 
-		public override string Texture => "StarlightRiver/Assets/Tiles/Underground/EvasionShrine";
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/Underground/EvasionShrine";
 
 		public override int ShrineTileWidth => EvasionShrine.EVASION_SHRINE_TILE_WIDTH;
 

@@ -32,7 +32,7 @@ namespace StarlightRiver.Content.GUI
 
 		public override void OnInitialize()
 		{
-			button = new UIText(Language.GetText("Mods.StarlightRiver.GUI.BossRushMenu.TrialName"));
+			button = new UIText(Language.GetText("Mods.StarLightRiverZhSand.GUI.BossRushMenu.TrialName"));
 			button.Left.Set(350, 0.5f);
 			button.Top.Set(230, 0);
 			button.Width.Set(140, 0);
@@ -153,7 +153,7 @@ namespace StarlightRiver.Content.GUI
 				ReLogic.Graphics.DynamicSpriteFont font = Terraria.GameContent.FontAssets.MouseText.Value;
 
 				if (Unlocked)
-					Utils.DrawBorderString(spriteBatch, Language.GetTextValue("Mods.StarlightRiver.GUI.BossRushMenu.Defeated"), Main.MouseScreen + new Vector2(16, 16), new Color(200, 255, 200) * opacity, 0.8f);
+					Utils.DrawBorderString(spriteBatch, Language.GetTextValue("Mods.StarLightRiverZhSand.GUI.BossRushMenu.Defeated"), Main.MouseScreen + new Vector2(16, 16), new Color(200, 255, 200) * opacity, 0.8f);
 				else
 					ChatManager.DrawColorCodedStringWithShadow(spriteBatch, font, hint, Main.MouseScreen + new Vector2(16, 16), 0f, default, Vector2.One * 0.8f, out int junk, 300);
 			}
@@ -279,7 +279,7 @@ namespace StarlightRiver.Content.GUI
 			start.Top.Set(220, 0.5f);
 			Append(start);
 
-			button = new UIText(Language.GetText("Mods.StarlightRiver.GUI.BossRushMenu.Back"));
+			button = new UIText(Language.GetText("Mods.StarLightRiverZhSand.GUI.BossRushMenu.Back"));
 			button.Left.Set(-70, 0.5f);
 			button.Top.Set(320, 0.5f);
 			button.Width.Set(140, 0);
@@ -299,16 +299,16 @@ namespace StarlightRiver.Content.GUI
 
 			Append(button);
 
-			Append(new BossRushUnlockInfo(BossrushUnlockFlag.Auroracle, "Mods.StarlightRiver.GUI.BossRushMenu.AuroracleUnlock", Assets.Bosses.SquidBoss.SquidBoss_Head_Boss, 220, -1.57f - 1f));
-			Append(new BossRushUnlockInfo(BossrushUnlockFlag.Glassweaver, "Mods.StarlightRiver.GUI.BossRushMenu.GlassweaverUnlock", Assets.Bosses.GlassMiniboss.Glassweaver_Head_Boss, 220, -1.57f - 0.33f));
-			Append(new BossRushUnlockInfo(BossrushUnlockFlag.Ceiros, "Mods.StarlightRiver.GUI.BossRushMenu.CeirosUnlock", Assets.Bosses.VitricBoss.VitricBoss_Head_Boss, 220, -1.57f + 0.33f));
-			//Append(new BossRushUnlockInfo(BossrushUnlockFlag.Thinker, "Mods.StarlightRiver.GUI.BossRushMenu.ThinkerUnlock", Assets.Bosses.TheThinkerBoss.TheThinker_Head_Boss, 220, -1.57f + 1f));
+			Append(new BossRushUnlockInfo(BossrushUnlockFlag.Auroracle, "Mods.StarLightRiverZhSand.GUI.BossRushMenu.AuroracleUnlock", Assets.Bosses.SquidBoss.SquidBoss_Head_Boss, 220, -1.57f - 1f));
+			Append(new BossRushUnlockInfo(BossrushUnlockFlag.Glassweaver, "Mods.StarLightRiverZhSand.GUI.BossRushMenu.GlassweaverUnlock", Assets.Bosses.GlassMiniboss.Glassweaver_Head_Boss, 220, -1.57f - 0.33f));
+			Append(new BossRushUnlockInfo(BossrushUnlockFlag.Ceiros, "Mods.StarLightRiverZhSand.GUI.BossRushMenu.CeirosUnlock", Assets.Bosses.VitricBoss.VitricBoss_Head_Boss, 220, -1.57f + 0.33f));
+			//Append(new BossRushUnlockInfo(BossrushUnlockFlag.Thinker, "Mods.StarLightRiverZhSand.GUI.BossRushMenu.ThinkerUnlock", Assets.Bosses.TheThinkerBoss.TheThinker_Head_Boss, 220, -1.57f + 1f));
 
-			var speedRelic = new BossRushRelicToggle(() => BossRushSpeedupAddon.active, "Mods.StarlightRiver.GUI.BossRushMenu.SpeedRelic", Assets.NPCs.BossRush.SpeedRelic, 240, 1.57f - 0.66f);
+			var speedRelic = new BossRushRelicToggle(() => BossRushSpeedupAddon.active, "Mods.StarLightRiverZhSand.GUI.BossRushMenu.SpeedRelic", Assets.NPCs.BossRush.SpeedRelic, 240, 1.57f - 0.66f);
 			speedRelic.OnLeftClick += (a, b) => BossRushSpeedupAddon.active = !BossRushSpeedupAddon.active;
 			Append(speedRelic);
 
-			var frailRelic = new BossRushRelicToggle(() => BossRushFrailtyAddon.active, "Mods.StarlightRiver.GUI.BossRushMenu.FrailtyRelic", Assets.NPCs.BossRush.FrailRelic, 240, 1.57f + 0.66f);
+			var frailRelic = new BossRushRelicToggle(() => BossRushFrailtyAddon.active, "Mods.StarLightRiverZhSand.GUI.BossRushMenu.FrailtyRelic", Assets.NPCs.BossRush.FrailRelic, 240, 1.57f + 0.66f);
 			frailRelic.OnLeftClick += (a, b) => BossRushFrailtyAddon.active = !BossRushFrailtyAddon.active;
 			Append(frailRelic);
 		}
@@ -466,7 +466,7 @@ namespace StarlightRiver.Content.GUI
 				var dims = GetDimensions().ToRectangle();
 
 				Color textColor = Unlocked ? (IsMouseHovering ? Color.Yellow : Color.White) : new Color(80, 80, 80);
-				Utils.DrawBorderString(spriteBatch, Language.GetTextValue("Mods.StarlightRiver.GUI.BossRushMenu.Start"), dims.Center(), textColor, 1, 0.5f, 0.4f);
+				Utils.DrawBorderString(spriteBatch, Language.GetTextValue("Mods.StarLightRiverZhSand.GUI.BossRushMenu.Start"), dims.Center(), textColor, 1, 0.5f, 0.4f);
 			}
 		}
 	}
@@ -504,7 +504,7 @@ namespace StarlightRiver.Content.GUI
 			var dims = GetDimensions().ToRectangle();
 
 			Color textColor = Unlocked ? BossRushMenu.DifficultyColor : new Color(80, 80, 80);
-			Utils.DrawBorderString(spriteBatch, Unlocked ? BossRushMenu.DifficultyString : Language.GetTextValue("Mods.StarlightRiver.GUI.BossRushMenu.Locked"), dims.Center(), textColor, 1, 0.5f, 0.4f);
+			Utils.DrawBorderString(spriteBatch, Unlocked ? BossRushMenu.DifficultyString : Language.GetTextValue("Mods.StarLightRiverZhSand.GUI.BossRushMenu.Locked"), dims.Center(), textColor, 1, 0.5f, 0.4f);
 		}
 	}
 }

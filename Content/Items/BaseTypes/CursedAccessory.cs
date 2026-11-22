@@ -205,8 +205,8 @@ namespace StarlightRiver.Content.Items.BaseTypes
 
 		public override void Load()
 		{
-			CursedSystem = new ParticleSystem("StarlightRiver/Assets/Masks/GlowAlpha", UpdateCursedBody, ParticleSystem.AnchorOptions.UI);
-			ShardsSystem = new ParticleSystem("StarlightRiver/Assets/GUI/charm", UpdateShardsBody, ParticleSystem.AnchorOptions.UI);
+			CursedSystem = new ParticleSystem("StarLightRiverZhSand/Assets/Masks/GlowAlpha", UpdateCursedBody, ParticleSystem.AnchorOptions.UI);
+			ShardsSystem = new ParticleSystem("StarLightRiverZhSand/Assets/GUI/charm", UpdateShardsBody, ParticleSystem.AnchorOptions.UI);
 
 			if (!Main.dedServ)
 			{

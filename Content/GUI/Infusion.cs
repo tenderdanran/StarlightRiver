@@ -27,14 +27,14 @@ namespace StarlightRiver.Content.GUI
 		/// <summary>
 		/// Particle system used for the links between infusions and the icons
 		/// </summary>
-		public static ParticleSystem linkParticles = new("StarlightRiver/Assets/Masks/GlowSoft", UpdateLinkDelegate, ParticleSystem.AnchorOptions.UI);
+		public static ParticleSystem linkParticles = new("StarLightRiverZhSand/Assets/Masks/GlowSoft", UpdateLinkDelegate, ParticleSystem.AnchorOptions.UI);
 
 		/// <summary>
 		/// Particle system used for the gain animation
 		/// </summary>
-		private readonly ParticleSystem gainAnimationParticles = new("StarlightRiver/Assets/GUI/Sparkle", UpdateGainParticles, ParticleSystem.AnchorOptions.UI);
+		private readonly ParticleSystem gainAnimationParticles = new("StarLightRiverZhSand/Assets/GUI/Sparkle", UpdateGainParticles, ParticleSystem.AnchorOptions.UI);
 
-		private readonly ParticleSystem sparkleParticles = new("StarlightRiver/Assets/GUI/Sparkle", UpdateSparkleParticles, ParticleSystem.AnchorOptions.UI);
+		private readonly ParticleSystem sparkleParticles = new("StarLightRiverZhSand/Assets/GUI/Sparkle", UpdateSparkleParticles, ParticleSystem.AnchorOptions.UI);
 
 		/// <summary>
 		/// If the gain animation is currently playing
@@ -60,7 +60,7 @@ namespace StarlightRiver.Content.GUI
 
 		public override void OnInitialize()
 		{
-			// "StarlightRiver/Assets/GUI/Infusions" is 64x58
+			// "StarLightRiverZhSand/Assets/GUI/Infusions" is 64x58
 			// The texture is centered at 100, 300 so its top-left is 68, 272
 			// The top slot's top-left corner is at 20, 4 on the texture
 			// So the top-left slot should be positioned at 88, 276 in screenspace. (Add top-left of texture and top-left corner of top slot)

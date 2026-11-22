@@ -56,7 +56,7 @@ namespace StarlightRiver.Content.Items.Misc
 			{
 				for (int k = 0; k < 10; k += 2)
 				{
-					Texture2D tex = ModContent.Request<Texture2D>("StarlightRiver/Assets/Items/Misc/TalismansProjectile").Value;
+					Texture2D tex = ModContent.Request<Texture2D>("StarLightRiverZhSand/Assets/Items/Misc/TalismansProjectile").Value;
 					Vector2 pos = Projectile.oldPos[k] - Main.screenPosition + new Vector2(14, 11);
 					var frame = new Rectangle(0, Projectile.frame * 22, 28, 22);
 

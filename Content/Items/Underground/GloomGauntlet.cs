@@ -10,7 +10,7 @@ namespace StarlightRiver.Content.Items.Underground
 {
 	internal class GloomGauntlet : SmartAccessory
 	{
-		public override string Texture => "StarlightRiver/Assets/Items/Underground/GloomGauntlet";
+		public override string Texture => "StarLightRiverZhSand/Assets/Items/Underground/GloomGauntlet";
 
 		public GloomGauntlet() : base("Gloom Gauntlet", "Gain melee damage based on the speed of your held weapon\nSlower weapons grant more damage") { }
 

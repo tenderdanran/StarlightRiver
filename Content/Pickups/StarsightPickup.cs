@@ -81,6 +81,6 @@ namespace StarlightRiver.Content.Pickups
 	{
 		public StarsightTileItem() : base("Starsight", "{{Debug}} placer for ability pickup", "StarsightPickupTile", -1) { }
 
-		public override string Texture => "StarlightRiver/Assets/Abilities/Hint";
+		public override string Texture => "StarLightRiverZhSand/Assets/Abilities/Hint";
 	}
 }

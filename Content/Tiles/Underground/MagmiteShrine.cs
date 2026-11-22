@@ -10,7 +10,7 @@ namespace StarlightRiver.Content.Tiles.Underground
 {
 	class MagmiteShrine : ModTile
 	{
-		public override string Texture => "StarlightRiver/Assets/Tiles/Underground/" + Name;
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/Underground/" + Name;
 
 		public override void SetStaticDefaults()
 		{
@@ -28,6 +28,6 @@ namespace StarlightRiver.Content.Tiles.Underground
 
 	class MagmiteShrineItem : BaseTileItem
 	{
-		public MagmiteShrineItem() : base("The Boi", "It's him!", "MagmiteShrine", 1, "StarlightRiver/Assets/Tiles/Underground/") { }
+		public MagmiteShrineItem() : base("The Boi", "It's him!", "MagmiteShrine", 1, "StarLightRiverZhSand/Assets/Tiles/Underground/") { }
 	}
 }

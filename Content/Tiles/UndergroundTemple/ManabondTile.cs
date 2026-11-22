@@ -6,7 +6,7 @@ namespace StarlightRiver.Content.Tiles.UndergroundTemple
 {
 	class ManabondTile : ModTile
 	{
-		public override string Texture => "StarlightRiver/Assets/Tiles/UndergroundTemple/" + Name;
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/UndergroundTemple/" + Name;
 
 		public override void SetStaticDefaults()
 		{

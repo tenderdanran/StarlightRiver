@@ -10,7 +10,7 @@ namespace StarlightRiver.Content.Tiles.Underground
 	{
 		public override SceneEffectPriority Priority => SceneEffectPriority.BossLow;
 
-		public override int Music => MusicLoader.GetMusicSlot("StarlightRiver/Sounds/Music/EvasionShrine");
+		public override int Music => MusicLoader.GetMusicSlot("StarLightRiverZhSand/Sounds/Music/EvasionShrine");
 
 		public override bool IsBiomeActive(Player player)
 		{
@@ -22,7 +22,7 @@ namespace StarlightRiver.Content.Tiles.Underground
 	{
 		public override SceneEffectPriority Priority => SceneEffectPriority.BossLow;
 
-		public override int Music => MusicLoader.GetMusicSlot("StarlightRiver/Sounds/Music/CombatShrine");
+		public override int Music => MusicLoader.GetMusicSlot("StarLightRiverZhSand/Sounds/Music/CombatShrine");
 
 		public override bool IsBiomeActive(Player player)
 		{

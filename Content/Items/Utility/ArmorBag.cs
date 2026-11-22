@@ -9,7 +9,7 @@ namespace StarlightRiver.Content.Items.Utility
 	{
 		public Item[] storedArmor = new Item[3];
 
-		public override string Texture => "StarlightRiver/Assets/Items/Utility/ArmorBag";
+		public override string Texture => "StarLightRiverZhSand/Assets/Items/Utility/ArmorBag";
 
 		public override void SetStaticDefaults()
 		{

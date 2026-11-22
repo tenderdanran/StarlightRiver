@@ -7,11 +7,11 @@ namespace StarlightRiver.Content.Biomes
 	{
 		public static Rectangle GlassTempleZone => new(StarlightWorld.vitricBiome.Center.X - 50, StarlightWorld.vitricBiome.Center.Y - 4, 101, 400);
 
-		public override int Music => MusicLoader.GetMusicSlot("StarlightRiver/Sounds/Music/GlassTemple");
+		public override int Music => MusicLoader.GetMusicSlot("StarLightRiverZhSand/Sounds/Music/GlassTemple");
 
 		public override SceneEffectPriority Priority => SceneEffectPriority.Environment;
 
-		public override ModUndergroundBackgroundStyle UndergroundBackgroundStyle => ModContent.Find<ModUndergroundBackgroundStyle>("StarlightRiver/BlankBG");
+		public override ModUndergroundBackgroundStyle UndergroundBackgroundStyle => ModContent.Find<ModUndergroundBackgroundStyle>("StarLightRiverZhSand/BlankBG");
 
 		public override void SetStaticDefaults()
 		{

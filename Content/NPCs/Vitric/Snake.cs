@@ -15,7 +15,7 @@ namespace StarlightRiver.Content.NPCs.Vitric
 
 		public Player Target => Main.player[NPC.target];
 
-		public override string Texture => "StarlightRiver/Assets/NPCs/Vitric/Snake";
+		public override string Texture => "StarLightRiverZhSand/Assets/NPCs/Vitric/Snake";
 
 		public override void SetStaticDefaults()
 		{

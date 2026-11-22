@@ -9,7 +9,7 @@ namespace StarlightRiver.Content.NPCs.Corruption
 		public ref float Timer => ref NPC.ai[0];
 		public ref float State => ref NPC.ai[1];
 
-		public override string Texture => "StarlightRiver/Assets/NPCs/Corruption/" + Name;
+		public override string Texture => "StarLightRiverZhSand/Assets/NPCs/Corruption/" + Name;
 
 		public override float IdealDistance => 24;
 

@@ -8,7 +8,7 @@ namespace StarlightRiver.Content.Tiles.Permafrost
 {
 	class AuroraBrick : ModTile
 	{
-		public override string Texture => "StarlightRiver/Assets/Tiles/Permafrost/AuroraBrick";
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/Permafrost/AuroraBrick";
 
 		public override void Load()
 		{
@@ -73,7 +73,7 @@ namespace StarlightRiver.Content.Tiles.Permafrost
 
 	class AuroraBrickItem : BaseTileItem
 	{
-		public override string Texture => "StarlightRiver/Assets/Tiles/Permafrost/AuroraBrickItem";
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/Permafrost/AuroraBrickItem";
 
 		public AuroraBrickItem() : base("Aurora Brick", "Oooh... Preeetttyyy", "AuroraBrick", ItemRarityID.White) { }
 	}

@@ -2,7 +2,7 @@ namespace StarlightRiver.Content.Biomes
 {
 	public class OvergrowBiome : ModBiome
 	{
-		public override int Music => MusicLoader.GetMusicSlot("StarlightRiver/Sounds/Music/Overgrow");
+		public override int Music => MusicLoader.GetMusicSlot("StarLightRiverZhSand/Sounds/Music/Overgrow");
 
 		public override string MapBackground => AssetDirectory.MapBackgrounds + "OvergrowMap";
 

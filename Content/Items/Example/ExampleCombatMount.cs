@@ -7,8 +7,8 @@ namespace StarlightRiver.Content.Items.Example
 {
 	internal class ExampleCombatMount : CombatMount
 	{
-		public override string PrimaryIconTexture => "StarlightRiver/Assets/Items/Example/RocketAbility";
-		public override string SecondaryIconTexture => "StarlightRiver/Assets/Items/Example/RingAbility";
+		public override string PrimaryIconTexture => "StarLightRiverZhSand/Assets/Items/Example/RocketAbility";
+		public override string SecondaryIconTexture => "StarLightRiverZhSand/Assets/Items/Example/RingAbility";
 
 		public override void SetDefaults()
 		{
@@ -60,7 +60,7 @@ namespace StarlightRiver.Content.Items.Example
 
 	internal class ExampleCombatMountData : ModMount
 	{
-		public override string Texture => "StarlightRiver/Assets/Items/Example/ExampleCombatMount";
+		public override string Texture => "StarLightRiverZhSand/Assets/Items/Example/ExampleCombatMount";
 
 		public override void SetStaticDefaults()
 		{

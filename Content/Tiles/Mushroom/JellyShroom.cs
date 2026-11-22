@@ -116,7 +116,7 @@ namespace StarlightRiver.Content.Tiles.Mushroom
 
 	class JellyShroomItem : BaseTileItem
 	{
-		public override string Texture => "StarlightRiver/Assets/Tiles/Mushroom/JellyShroomItem";
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/Mushroom/JellyShroomItem";
 
 		public JellyShroomItem() : base("Blue Jellyshroom", "Boing!", "JellyShroom", 0, null, false, Item.sellPrice(0, 1, 0, 0)) { }
 	}

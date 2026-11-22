@@ -40,7 +40,7 @@ namespace StarlightRiver.Content.Items.Utility
 
 		public override string Name => InternalName;
 
-		public override string Texture => "StarlightRiver/Assets/Items/Utility/LaserPointer";
+		public override string Texture => "StarLightRiverZhSand/Assets/Items/Utility/LaserPointer";
 
 		public LaserPointer() { }
 
@@ -106,7 +106,7 @@ namespace StarlightRiver.Content.Items.Utility
 
 		public Player Owner => Main.player[Projectile.owner];
 
-		public override string Texture => "StarlightRiver/Assets/Items/Utility/LaserPointerProjectile";
+		public override string Texture => "StarLightRiverZhSand/Assets/Items/Utility/LaserPointerProjectile";
 
 		public override void SetDefaults()
 		{

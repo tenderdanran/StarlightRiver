@@ -43,7 +43,7 @@ namespace StarlightRiver.Content.Waters.WaterAddons
 			spriteBatch.End();
 			Main.spriteBatch.Begin(default, BlendState.Additive, SamplerState.PointWrap, default, default);
 
-			Texture2D tex2 = ModContent.Request<Texture2D>("StarlightRiver/Assets/Misc/HotspringWaterMap", ReLogic.Content.AssetRequestMode.ImmediateLoad).Value;
+			Texture2D tex2 = ModContent.Request<Texture2D>("StarLightRiverZhSand/Assets/Misc/HotspringWaterMap", ReLogic.Content.AssetRequestMode.ImmediateLoad).Value;
 
 			for (int i = -tex2.Width; i <= Main.screenWidth + tex2.Width; i += tex2.Width)
 			{
@@ -69,7 +69,7 @@ namespace StarlightRiver.Content.Waters.WaterAddons
 			spriteBatch.End();
 			Main.spriteBatch.Begin(default, BlendState.Additive, SamplerState.PointWrap, default, default);
 
-			Texture2D tex2 = ModContent.Request<Texture2D>("StarlightRiver/Assets/Misc/HotspringWaterMap", ReLogic.Content.AssetRequestMode.ImmediateLoad).Value;
+			Texture2D tex2 = ModContent.Request<Texture2D>("StarLightRiverZhSand/Assets/Misc/HotspringWaterMap", ReLogic.Content.AssetRequestMode.ImmediateLoad).Value;
 
 			for (int i = -tex2.Width; i <= Main.screenWidth + tex2.Width; i += tex2.Width)
 			{

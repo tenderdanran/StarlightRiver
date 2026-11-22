@@ -9,7 +9,7 @@ namespace StarlightRiver.Core.Loaders.TileLoading
 	{
 		public Mod Mod => StarlightRiver.Instance;
 
-		public virtual string AssetRoot => "StarlightRiver/Assets/Unknown/";
+		public virtual string AssetRoot => "StarLightRiverZhSand/Assets/Unknown/";
 
 		public virtual float Priority => 2f;
 

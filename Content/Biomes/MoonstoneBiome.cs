@@ -16,7 +16,7 @@ namespace StarlightRiver.Content.Biomes
 {
 	public class MoonstoneBiome : ModBiome
 	{
-		public override int Music => MusicLoader.GetMusicSlot("StarlightRiver/Sounds/Music/Moonstone");
+		public override int Music => MusicLoader.GetMusicSlot("StarLightRiverZhSand/Sounds/Music/Moonstone");
 
 		public override SceneEffectPriority Priority => SceneEffectPriority.BiomeMedium;
 
@@ -84,9 +84,9 @@ namespace StarlightRiver.Content.Biomes
 			if (Main.dedServ)
 				return;
 
-			particleSystem = new ParticleSystem("StarlightRiver/Assets/Tiles/Moonstone/MoonstoneRunes", UpdateMoonParticles);
-			particleSystemMedium = new ParticleSystem("StarlightRiver/Assets/Tiles/Moonstone/MoonstoneRunesMedium", UpdateMoonParticles);
-			particleSystemLarge = new ParticleSystem("StarlightRiver/Assets/Tiles/Moonstone/MoonstoneRunesLarge", UpdateMoonParticles);
+			particleSystem = new ParticleSystem("StarLightRiverZhSand/Assets/Tiles/Moonstone/MoonstoneRunes", UpdateMoonParticles);
+			particleSystemMedium = new ParticleSystem("StarLightRiverZhSand/Assets/Tiles/Moonstone/MoonstoneRunesMedium", UpdateMoonParticles);
+			particleSystemLarge = new ParticleSystem("StarLightRiverZhSand/Assets/Tiles/Moonstone/MoonstoneRunesLarge", UpdateMoonParticles);
 
 			target = new(DrawTargetOne, () => opacity > 0, 1);
 			backgroundTarget = new(DrawTargetTwo, () => opacity > 0 || distortion > 0, 1);

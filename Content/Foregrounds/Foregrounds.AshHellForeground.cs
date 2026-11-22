@@ -11,7 +11,7 @@ namespace StarlightRiver.Content.Foregrounds
 
 		public override void Load()
 		{
-			particles = new ParticleSystem("StarlightRiver/Assets/GUI/Fire", UpdateAshParticles);
+			particles = new ParticleSystem("StarLightRiverZhSand/Assets/GUI/Fire", UpdateAshParticles);
 		}
 
 		private void UpdateAshParticles(Particle particle)

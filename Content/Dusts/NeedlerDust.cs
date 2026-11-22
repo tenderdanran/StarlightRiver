@@ -163,7 +163,7 @@ namespace StarlightRiver.Content.Dusts
 
 	class NeedlerDustGlow : ModDust
 	{
-		public override string Texture => "StarlightRiver/Assets/Masks/GlowVerySoft";
+		public override string Texture => "StarLightRiverZhSand/Assets/Masks/GlowVerySoft";
 
 		public override Color? GetAlpha(Dust dust, Color lightColor)
 		{
@@ -213,7 +213,7 @@ namespace StarlightRiver.Content.Dusts
 
 	class NeedlerDustGlowGrowing : ModDust
 	{
-		public override string Texture => "StarlightRiver/Assets/Masks/GlowVerySoft";
+		public override string Texture => "StarLightRiverZhSand/Assets/Masks/GlowVerySoft";
 
 		public override Color? GetAlpha(Dust dust, Color lightColor)
 		{

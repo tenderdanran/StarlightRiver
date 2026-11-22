@@ -22,8 +22,8 @@ namespace StarlightRiver.Content.GUI
 
 		public override void OnInitialize()
 		{
-			LocalizedText retry = Language.GetText("Mods.StarlightRiver.GUI.BossRushDeathScreen.Retry");
-			LocalizedText giveUp = Language.GetText("Mods.StarlightRiver.GUI.BossRushDeathScreen.GiveUp");
+			LocalizedText retry = Language.GetText("Mods.StarLightRiverZhSand.GUI.BossRushDeathScreen.Retry");
+			LocalizedText giveUp = Language.GetText("Mods.StarLightRiverZhSand.GUI.BossRushDeathScreen.GiveUp");
 
 			Vector2 retryTextSize = FontAssets.MouseText.Value.MeasureString(retry.Value);
 			retryButton = new UIText(retry)
@@ -80,7 +80,7 @@ namespace StarlightRiver.Content.GUI
 			string value = Lang.inter[38].Value; //pulled directly from vanilla comes free with translation
 			DynamicSpriteFontExtensionMethods.DrawString(spriteBatch, FontAssets.DeathText.Value, value, new Vector2(Main.screenWidth / 2 - FontAssets.DeathText.Value.MeasureString(value).X / 2f, Main.screenHeight / 2 - 60f), Main.LocalPlayer.GetDeathAlpha(Color.Transparent), 0f, default, 1f, 0, 0f);
 
-			string ScoreString = Language.GetText("Mods.StarlightRiver.GUI.BossRushDeathScreen.Score").Format(BossRushSystem.Score);
+			string ScoreString = Language.GetText("Mods.StarLightRiverZhSand.GUI.BossRushDeathScreen.Score").Format(BossRushSystem.Score);
 
 			Utils.DrawBorderStringBig(spriteBatch, ScoreString, pos, Main.LocalPlayer.GetDeathAlpha(new Color(255, 255, 0, 0)), 0.5f, 0.5f, 0.5f);
 

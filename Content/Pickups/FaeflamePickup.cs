@@ -64,6 +64,6 @@ namespace StarlightRiver.Content.Pickups
 	{
 		public FaeflameTileItem() : base("Faeflame", "{{Debug}} placer for ability pickup", "FaeflamePickupTile", -1) { }
 
-		public override string Texture => "StarlightRiver/Assets/Abilities/Faeflame";
+		public override string Texture => "StarLightRiverZhSand/Assets/Abilities/Faeflame";
 	}
 }

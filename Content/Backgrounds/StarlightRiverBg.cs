@@ -33,7 +33,7 @@ namespace StarlightRiver.Content.Backgrounds
 			starsTarget.allowOnMenu = true;
 			starsMap.allowOnMenu = true;
 
-			stars = new("StarlightRiver/Assets/Misc/StarParticle", UpdateStars, ParticleSystem.AnchorOptions.Screen);
+			stars = new("StarLightRiverZhSand/Assets/Misc/StarParticle", UpdateStars, ParticleSystem.AnchorOptions.Screen);
 
 			On_Main.DrawInterface += DrawOverlay;
 			On_Main.UpdateMenu += UpdateOnMenu;

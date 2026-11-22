@@ -12,7 +12,7 @@ namespace StarlightRiver.Content.Tiles.CrashTech
 {
 	class CrashPod : DummyTile
 	{
-		public override string Texture => "StarlightRiver/Assets/Tiles/CrashTech/CrashPod";
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/CrashTech/CrashPod";
 
 		public override int DummyType => DummySystem.DummyType<CrashPodDummy>();
 
@@ -80,7 +80,7 @@ namespace StarlightRiver.Content.Tiles.CrashTech
 		public override void OnLoad(Mod mod)
 		{
 			for (int k = 1; k < 6; k++)
-				GoreLoader.AddGoreFromTexture<SimpleModGore>(mod, "StarlightRiver/Assets/Tiles/CrashTech/CrashPodGore" + k);
+				GoreLoader.AddGoreFromTexture<SimpleModGore>(mod, "StarLightRiverZhSand/Assets/Tiles/CrashTech/CrashPodGore" + k);
 		}
 
 		public CrashPodDummy() : base(TileType<CrashPod>(), 32, 48) { }

@@ -13,7 +13,7 @@ namespace StarlightRiver.Content.Items.Infernal
 	{
 		public int combo = 1;
 
-		public override string Texture => "StarlightRiver/Assets/Items/Infernal/InfernalHarvest";
+		public override string Texture => "StarLightRiverZhSand/Assets/Items/Infernal/InfernalHarvest";
 
 		public override void SetStaticDefaults()
 		{
@@ -82,7 +82,7 @@ namespace StarlightRiver.Content.Items.Infernal
 		public ref float Timer => ref Projectile.ai[0];
 		public ref float InvertDirection => ref Projectile.ai[1];
 
-		public override string Texture => "StarlightRiver/Assets/Items/Infernal/InfernalHarvestProj";
+		public override string Texture => "StarLightRiverZhSand/Assets/Items/Infernal/InfernalHarvestProj";
 
 		public override void SetDefaults()
 		{
@@ -315,7 +315,7 @@ namespace StarlightRiver.Content.Items.Infernal
 		public ref float Timer => ref Projectile.ai[0];
 		public ref float Direction => ref Projectile.ai[1];
 
-		public override string Texture => "StarlightRiver/Assets/Items/Infernal/InfernalHarvestPaid";
+		public override string Texture => "StarLightRiverZhSand/Assets/Items/Infernal/InfernalHarvestPaid";
 
 		public override void SetDefaults()
 		{

@@ -232,7 +232,7 @@
 
 //    class ShockwaveSummon : Bosses.GlassMiniboss.Shockwave
 //    {
-//        public override string Texture => "StarlightRiver/Assets/Tiles/Vitric/AncientSandstone";
+//        public override string Texture => "StarLightRiverZhSand/Assets/Tiles/Vitric/AncientSandstone";
 
 //        public override void SetStaticDefaults() => DisplayName.SetDefault("Shockwave");
 //        private int TileType => (int)Projectile.ai[0];

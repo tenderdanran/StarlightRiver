@@ -10,7 +10,7 @@ namespace StarlightRiver.Content.Tiles.Underground
 	{
 		public override int DummyType => DummySystem.DummyType<WitShrineDummy>();
 
-		public override string Texture => "StarlightRiver/Assets/Tiles/Underground/WitShrine";
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/Underground/WitShrine";
 
 		public override void SetStaticDefaults()
 		{

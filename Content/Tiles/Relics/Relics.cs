@@ -11,7 +11,7 @@ namespace StarlightRiver.Content.Tiles.Relics
 {
 	public class RelicLoader : SimpleTileLoader
 	{
-		public override string AssetRoot => "StarlightRiver/Assets/Tiles/Relics/";
+		public override string AssetRoot => "StarLightRiverZhSand/Assets/Tiles/Relics/";
 
 		public override void Load()
 		{
@@ -54,10 +54,10 @@ namespace StarlightRiver.Content.Tiles.Relics
 
 		// Every relic has its own extra floating part, should be 50x50. Optional: Expand this sheet if you want to add more, stacked vertically
 		// If you do not use the Item.placeStyle approach, and you extend from this class, you can override this to point to a different texture
-		public string RelicTextureName => $"StarlightRiver/Assets/Tiles/Relics/{bossName}";
+		public string RelicTextureName => $"StarLightRiverZhSand/Assets/Tiles/Relics/{bossName}";
 
 		// All relics use the same pedestal texture, this one is copied from vanilla
-		public override string Texture => "StarlightRiver/Assets/Tiles/Relics/Base";
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/Relics/Base";
 
 		public override string Name => $"{bossName}Relic";
 

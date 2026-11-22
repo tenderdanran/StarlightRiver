@@ -129,7 +129,7 @@ namespace StarlightRiver.Content.Bosses.SquidBoss
 
 			if (Main.netMode != NetmodeID.Server && Main.LocalPlayer.Hitbox.Intersects(rect)) // Damage is dictated by the local client for that more fair seeming hitboxes
 			{
-				Main.LocalPlayer.Hurt(PlayerDeathReason.ByCustomReason(NetworkText.FromKey("Mods.StarlightRiver.Deaths.AuroracleLaser", Main.LocalPlayer.name)), Projectile.damage, 0);
+				Main.LocalPlayer.Hurt(PlayerDeathReason.ByCustomReason(NetworkText.FromKey("Mods.StarLightRiverZhSand.Deaths.AuroracleLaser", Main.LocalPlayer.name)), Projectile.damage, 0);
 			}
 		}
 

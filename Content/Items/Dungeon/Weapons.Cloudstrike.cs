@@ -695,7 +695,7 @@ namespace StarlightRiver.Content.Items.Dungeon
 	}
 	class CloudstrikeCircleDust : ModDust
 	{
-		public override string Texture => "StarlightRiver/Assets/Masks/GlowSoft";
+		public override string Texture => "StarLightRiverZhSand/Assets/Masks/GlowSoft";
 
 		public override void OnSpawn(Dust dust)
 		{

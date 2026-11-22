@@ -9,7 +9,7 @@ namespace StarlightRiver.Content.Items.Underground
 {
 	public class GloomGel : BaseMaterial
 	{
-		public override string Texture => "StarlightRiver/Assets/Items/Underground/GloomGel";
+		public override string Texture => "StarLightRiverZhSand/Assets/Items/Underground/GloomGel";
 
 		public GloomGel() : base("Gloom Gel", "", 20, 1) { }
 	}

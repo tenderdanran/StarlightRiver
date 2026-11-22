@@ -10,7 +10,7 @@ namespace StarlightRiver.Content.Tiles.Overgrow
 	{
 		public float timer;
 
-		private ParticleSystem particles = new("StarlightRiver/Assets/GUI/HolyBig", UpdateParticles);
+		private ParticleSystem particles = new("StarLightRiverZhSand/Assets/GUI/HolyBig", UpdateParticles);
 
 		public BossWindowDummy() : base(TileType<BossWindow>(), 16, 16) { }
 

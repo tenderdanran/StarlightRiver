@@ -10,7 +10,7 @@ namespace StarlightRiver.Content.Tiles.MusicBox
 		private static AnchorData anchor = new(AnchorType.SolidTile | AnchorType.SolidWithTop | AnchorType.Table, 2, 0);
 		private static FurnitureLoadData boxData = new(2, 2, 0, SoundID.Dig, true, new Color(255, 200, 100), false, false, "Music Box", anchor);
 
-		public override string AssetRoot => "StarlightRiver/Assets/Tiles/MusicBox/";
+		public override string AssetRoot => "StarLightRiverZhSand/Assets/Tiles/MusicBox/";
 
 		public override void Load()
 		{

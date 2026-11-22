@@ -7,7 +7,7 @@ namespace StarlightRiver.Content.Biomes
 {
 	public class BossRushBiome : ModBiome
 	{
-		public override int Music => MusicLoader.GetMusicSlot("StarlightRiver/Sounds/Music/StarBird");
+		public override int Music => MusicLoader.GetMusicSlot("StarLightRiverZhSand/Sounds/Music/StarBird");
 
 		public override SceneEffectPriority Priority => SceneEffectPriority.BiomeHigh;
 

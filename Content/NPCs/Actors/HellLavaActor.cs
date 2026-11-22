@@ -102,7 +102,7 @@ namespace StarlightRiver.Content.NPCs.Actors
 
 		public override void PostDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor)
 		{
-			Texture2D tex = Request<Texture2D>("StarlightRiver/Assets/GlowTrailVertical").Value;
+			Texture2D tex = Request<Texture2D>("StarLightRiverZhSand/Assets/GlowTrailVertical").Value;
 
 			var target = new Rectangle(0, 0, 400, 200);
 			target.Offset((NPC.Center + new Vector2(-200, -196) - Main.screenPosition).ToPoint());
@@ -120,8 +120,8 @@ namespace StarlightRiver.Content.NPCs.Actors
 			effect.Parameters["primaryScaling"].SetValue(new Vector3(1, 1.5f, 1));
 			effect.Parameters["secondary"].SetValue(new Vector3(0.75f, 0.05f, 0.05f) * opacity);
 
-			effect.Parameters["sampleTexture"].SetValue(Request<Texture2D>("StarlightRiver/Assets/Noise/MiscNoise3").Value);
-			effect.Parameters["mapTexture"].SetValue(Request<Texture2D>("StarlightRiver/Assets/Noise/MiscNoise3").Value);
+			effect.Parameters["sampleTexture"].SetValue(Request<Texture2D>("StarLightRiverZhSand/Assets/Noise/MiscNoise3").Value);
+			effect.Parameters["mapTexture"].SetValue(Request<Texture2D>("StarLightRiverZhSand/Assets/Noise/MiscNoise3").Value);
 
 			spriteBatch.End();
 			spriteBatch.Begin(default, BlendState.Additive, default, default, Main.Rasterizer, effect, Main.GameViewMatrix.TransformationMatrix);
@@ -161,7 +161,7 @@ namespace StarlightRiver.Content.NPCs.Actors
 		{
 			SpriteBatch spriteBatch = Main.spriteBatch;
 
-			Texture2D tex = Request<Texture2D>("StarlightRiver/Assets/Misc/SpikeTell").Value;
+			Texture2D tex = Request<Texture2D>("StarLightRiverZhSand/Assets/Misc/SpikeTell").Value;
 
 			var frame = new Rectangle(59, 0, 59, 120);
 
@@ -178,8 +178,8 @@ namespace StarlightRiver.Content.NPCs.Actors
 			effect.Parameters["primaryScaling"].SetValue(new Vector3(1, 1.5f, 1));
 			effect.Parameters["secondary"].SetValue(new Vector3(0.75f, 0.45f, 0.05f) * opacity);
 
-			effect.Parameters["sampleTexture"].SetValue(Request<Texture2D>("StarlightRiver/Assets/Noise/MiscNoise3").Value);
-			effect.Parameters["mapTexture"].SetValue(Request<Texture2D>("StarlightRiver/Assets/Noise/MiscNoise3").Value);
+			effect.Parameters["sampleTexture"].SetValue(Request<Texture2D>("StarLightRiverZhSand/Assets/Noise/MiscNoise3").Value);
+			effect.Parameters["mapTexture"].SetValue(Request<Texture2D>("StarLightRiverZhSand/Assets/Noise/MiscNoise3").Value);
 
 			spriteBatch.End();
 			spriteBatch.Begin(default, BlendState.Additive, default, default, Main.Rasterizer, effect, Main.GameViewMatrix.TransformationMatrix);
@@ -273,7 +273,7 @@ namespace StarlightRiver.Content.NPCs.Actors
 				spriteBatch.End();
 				spriteBatch.Begin(default, BlendState.Additive, SamplerMode, default, RasterizerCullMode, default, Main.UIScaleMatrix);
 
-				Texture2D tex = Request<Texture2D>("StarlightRiver/Assets/Masks/GlowSoft").Value;
+				Texture2D tex = Request<Texture2D>("StarLightRiverZhSand/Assets/Masks/GlowSoft").Value;
 				spriteBatch.Draw(tex, position, null, new Color(255, 140, 60) * (HellLavaConversion.HellLavaItemGlow + (float)Math.Sin(StarlightWorld.visualTimer) * 0.2f), 0, tex.Size() / 2, 1, 0, 0);
 
 				spriteBatch.End();
@@ -307,7 +307,7 @@ namespace StarlightRiver.Content.NPCs.Actors
 				spriteBatch.End();
 				spriteBatch.Begin(default, BlendState.Additive, SamplerMode, default, RasterizerCullMode, default, Main.GameViewMatrix.TransformationMatrix);
 
-				Texture2D tex = Request<Texture2D>("StarlightRiver/Assets/Masks/GlowSoft").Value;
+				Texture2D tex = Request<Texture2D>("StarLightRiverZhSand/Assets/Masks/GlowSoft").Value;
 				spriteBatch.Draw(tex, Item.Center - Main.screenPosition, null, new Color(255, 140, 60), 0, tex.Size() / 2, 1, 0, 0);
 
 				spriteBatch.End();

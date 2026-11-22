@@ -9,7 +9,7 @@ namespace StarlightRiver.Content.Biomes
 		/// </summary>
 		public bool oldSmartCursor = false;
 
-		public override int Music => MusicLoader.GetMusicSlot("StarlightRiver/Sounds/Music/SquidArena");
+		public override int Music => MusicLoader.GetMusicSlot("StarLightRiverZhSand/Sounds/Music/SquidArena");
 
 		public override SceneEffectPriority Priority => SceneEffectPriority.BiomeHigh;
 

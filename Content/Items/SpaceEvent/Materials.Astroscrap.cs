@@ -4,7 +4,7 @@ namespace StarlightRiver.Content.Items.SpaceEvent
 {
 	class Astroscrap : ModItem
 	{
-		public override string Texture => "StarlightRiver/Assets/Items/SpaceEvent/Astroscrap";
+		public override string Texture => "StarLightRiverZhSand/Assets/Items/SpaceEvent/Astroscrap";
 
 		public override void SetStaticDefaults()
 		{

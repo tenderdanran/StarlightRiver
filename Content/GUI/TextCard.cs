@@ -13,7 +13,7 @@ namespace StarlightRiver.Content.GUI
 		private string message;
 
 		private float textScale = 1;
-		private string texturePath = "StarlightRiver/Assets/GUI/DefaultCard";
+		private string texturePath = "StarLightRiverZhSand/Assets/GUI/DefaultCard";
 		private bool reverse = false;
 
 		private int timer = 0;
@@ -134,7 +134,7 @@ namespace StarlightRiver.Content.GUI
 			textScale = 1;
 			endCondition = null;
 			ended = false;
-			SetTexture("StarlightRiver/Assets/GUI/DefaultCard");
+			SetTexture("StarLightRiverZhSand/Assets/GUI/DefaultCard");
 		}
 	}
 }

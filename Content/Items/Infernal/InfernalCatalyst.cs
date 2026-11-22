@@ -10,7 +10,7 @@ namespace StarlightRiver.Content.Items.Infernal
 	{
 		bool canTransform = true;
 
-		public override string Texture => "StarlightRiver/Assets/Items/Infernal/InfernalCatalyst";
+		public override string Texture => "StarLightRiverZhSand/Assets/Items/Infernal/InfernalCatalyst";
 
 		public InfernalCatalyst() : base("Infernal Catalyst", "Primes the lavas of hell for transmutation\nRequires a large body of lava\nItems that can be transmuted will glow in your inventory", 0, ItemRarityID.Orange) { }
 

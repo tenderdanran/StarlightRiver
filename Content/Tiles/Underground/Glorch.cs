@@ -18,7 +18,7 @@ namespace StarlightRiver.Content.Tiles.Underground
 		public static int savedX;
 		public static int savedY;
 
-		public override string Texture => "StarlightRiver/Assets/Tiles/Underground/Glorch";
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/Underground/Glorch";
 
 		public override void Load()
 		{
@@ -114,7 +114,7 @@ namespace StarlightRiver.Content.Tiles.Underground
 
 	public class GlorchItem : BaseTileItem
 	{
-		public GlorchItem() : base("Glorch", "Does a lamp give off light... or suck up the dark?\nReduces light nearby", "Glorch", ItemRarityID.Blue, "StarlightRiver/Assets/Tiles/Underground/") { }
+		public GlorchItem() : base("Glorch", "Does a lamp give off light... or suck up the dark?\nReduces light nearby", "Glorch", ItemRarityID.Blue, "StarLightRiverZhSand/Assets/Tiles/Underground/") { }
 
 		public override void AddRecipes()
 		{

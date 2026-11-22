@@ -28,11 +28,11 @@ namespace StarlightRiver.Content.NPCs.Vitric
 		public ref float Lifetime => ref NPC.ai[2];
 		public ref float TurnTimer => ref NPC.ai[3];
 
-		public override string Texture => "StarlightRiver/Assets/NPCs/Vitric/MagmitePassive";
+		public override string Texture => "StarLightRiverZhSand/Assets/NPCs/Vitric/MagmitePassive";
 
 		public override void Load()
 		{
-			//GoreLoader.AddGoreFromTexture<MagmiteGore>(StarlightRiver.Instance, "StarlightRiver/Assets/NPCs/Vitric/MagmiteGore");
+			//GoreLoader.AddGoreFromTexture<MagmiteGore>(StarlightRiver.Instance, "StarLightRiverZhSand/Assets/NPCs/Vitric/MagmiteGore");
 		}
 
 		public override void SetStaticDefaults()

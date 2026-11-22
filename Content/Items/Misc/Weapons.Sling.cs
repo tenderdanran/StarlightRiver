@@ -60,7 +60,7 @@ namespace StarlightRiver.Content.Items.Misc
 			Item.useAnimation = 55;
 			Item.noMelee = true;
 
-			Item.UseSound = new Terraria.Audio.SoundStyle("StarlightRiver/Sounds/Effects/Sling_Pullback") with { Volume = 0.65f, Pitch = 0.15f };
+			Item.UseSound = new Terraria.Audio.SoundStyle("StarLightRiverZhSand/Sounds/Effects/Sling_Pullback") with { Volume = 0.65f, Pitch = 0.15f };
 			Item.useStyle = ItemUseStyleID.Shoot;
 			Item.holdStyle = ItemHoldStyleID.HoldHeavy;
 

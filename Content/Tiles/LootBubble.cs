@@ -12,7 +12,7 @@ namespace StarlightRiver.Content.Tiles
 	{
 		public virtual List<Loot> GoldLootPool => null;
 
-		public virtual string BubbleTexture => "StarlightRiver/Assets/Tiles/Bubble";
+		public virtual string BubbleTexture => "StarLightRiverZhSand/Assets/Tiles/Bubble";
 
 		public override int DummyType => DummySystem.DummyType<LootBubbleDummy>();
 

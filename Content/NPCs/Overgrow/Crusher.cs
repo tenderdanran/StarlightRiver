@@ -12,7 +12,7 @@ namespace StarlightRiver.Content.NPCs.Overgrow
 	{
 		public Tile Parent;
 
-		public override string Texture => "StarlightRiver/Assets/NPCs/Overgrow/Crusher";
+		public override string Texture => "StarLightRiverZhSand/Assets/NPCs/Overgrow/Crusher";
 
 		public override void SetStaticDefaults()
 		{

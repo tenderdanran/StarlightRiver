@@ -4,7 +4,7 @@ namespace StarlightRiver.Compat.BossChecklist
 {
 	class AuroraclePortrait
 	{
-		private readonly static ParticleSystem auroracleSystem = new("StarlightRiver/Assets/Dusts/Aurora", n =>
+		private readonly static ParticleSystem auroracleSystem = new("StarLightRiverZhSand/Assets/Dusts/Aurora", n =>
 		{
 			n.Velocity *= 0.995f;
 			n.Position += n.Velocity;

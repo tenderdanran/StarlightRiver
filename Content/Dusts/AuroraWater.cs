@@ -4,7 +4,7 @@ namespace StarlightRiver.Content.Dusts
 {
 	public class AuroraWater : ModDust
 	{
-		public override string Texture => "StarlightRiver/Assets/Invisible";
+		public override string Texture => "StarLightRiverZhSand/Assets/Invisible";
 
 		public override void OnSpawn(Dust dust)
 		{

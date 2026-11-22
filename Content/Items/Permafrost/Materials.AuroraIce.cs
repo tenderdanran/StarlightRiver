@@ -7,7 +7,7 @@ namespace StarlightRiver.Content.Items.Permafrost
 {
 	class AuroraIceItem : BaseMaterial
 	{
-		public override string Texture => "StarlightRiver/Assets/Tiles/Permafrost/AuroraIceItem";
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/Permafrost/AuroraIceItem";
 
 		public AuroraIceItem() : base("Frozen Aurora Chunk", "A preserved piece of the night sky", Item.sellPrice(0, 0, 5, 0), ItemRarityID.White) { }
 
@@ -64,7 +64,7 @@ namespace StarlightRiver.Content.Items.Permafrost
 
 	class AuroraIceBar : BaseMaterial
 	{
-		public override string Texture => "StarlightRiver/Assets/Tiles/Permafrost/AuroraIceBar";
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/Permafrost/AuroraIceBar";
 
 		public AuroraIceBar() : base("Frozen Aurora Bar", "A preserved selection of the night sky", Item.sellPrice(0, 0, 25, 0), ItemRarityID.Blue) { }
 

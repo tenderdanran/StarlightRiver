@@ -24,7 +24,7 @@ namespace StarlightRiver.Content.Tiles.Underground
 		public const int COMBAT_SHRINE_TILE_HEIGHT = 6;
 		public override int DummyType => DummySystem.DummyType<CombatShrineDummy>();
 
-		public override string Texture => "StarlightRiver/Assets/Tiles/Underground/CombatShrine";
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/Underground/CombatShrine";
 
 		public override int ShrineTileWidth => COMBAT_SHRINE_TILE_WIDTH;
 

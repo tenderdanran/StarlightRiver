@@ -523,8 +523,8 @@ namespace StarlightRiver.Content.Items.Misc
 				effect.Parameters["primaryScaling"].SetValue(new Vector3(1, 1, 1));
 				effect.Parameters["secondary"].SetValue(new Vector3(1f, 0.2f, 0.05f) * pressureFade);
 
-				effect.Parameters["sampleTexture"].SetValue(ModContent.Request<Texture2D>("StarlightRiver/Assets/Noise/MiscNoise3").Value);
-				effect.Parameters["mapTexture"].SetValue(ModContent.Request<Texture2D>("StarlightRiver/Assets/Noise/MiscNoise3").Value);
+				effect.Parameters["sampleTexture"].SetValue(ModContent.Request<Texture2D>("StarLightRiverZhSand/Assets/Noise/MiscNoise3").Value);
+				effect.Parameters["mapTexture"].SetValue(ModContent.Request<Texture2D>("StarLightRiverZhSand/Assets/Noise/MiscNoise3").Value);
 
 				effect.CurrentTechnique.Passes[0].Apply();
 
@@ -537,8 +537,8 @@ namespace StarlightRiver.Content.Items.Misc
 				effect.Parameters["primaryScaling"].SetValue(new Vector3(1, 1, 1));
 				effect.Parameters["secondary"].SetValue(new Vector3(1f, 0.2f, 0.05f) * pressureFade);
 
-				effect.Parameters["sampleTexture"].SetValue(ModContent.Request<Texture2D>("StarlightRiver/Assets/Noise/MiscNoise3").Value);
-				effect.Parameters["mapTexture"].SetValue(ModContent.Request<Texture2D>("StarlightRiver/Assets/Noise/MiscNoise3").Value);
+				effect.Parameters["sampleTexture"].SetValue(ModContent.Request<Texture2D>("StarLightRiverZhSand/Assets/Noise/MiscNoise3").Value);
+				effect.Parameters["mapTexture"].SetValue(ModContent.Request<Texture2D>("StarLightRiverZhSand/Assets/Noise/MiscNoise3").Value);
 
 				effect.CurrentTechnique.Passes[0].Apply();
 
@@ -551,8 +551,8 @@ namespace StarlightRiver.Content.Items.Misc
 				effect.Parameters["primaryScaling"].SetValue(new Vector3(1, 1, 1));
 				effect.Parameters["secondary"].SetValue(new Vector3(1f, 0.2f, 0.05f) * pressureFade);
 
-				effect.Parameters["sampleTexture"].SetValue(ModContent.Request<Texture2D>("StarlightRiver/Assets/Noise/MiscNoise3").Value);
-				effect.Parameters["mapTexture"].SetValue(ModContent.Request<Texture2D>("StarlightRiver/Assets/Noise/MiscNoise3").Value);
+				effect.Parameters["sampleTexture"].SetValue(ModContent.Request<Texture2D>("StarLightRiverZhSand/Assets/Noise/MiscNoise3").Value);
+				effect.Parameters["mapTexture"].SetValue(ModContent.Request<Texture2D>("StarLightRiverZhSand/Assets/Noise/MiscNoise3").Value);
 
 				effect.CurrentTechnique.Passes[0].Apply();
 
@@ -868,8 +868,8 @@ namespace StarlightRiver.Content.Items.Misc
 				effect.Parameters["primaryScaling"].SetValue(new Vector3(1, 1, 1));
 				effect.Parameters["secondary"].SetValue(new Vector3(1f, 0.2f, 0.05f) * lerper);
 
-				effect.Parameters["sampleTexture"].SetValue(ModContent.Request<Texture2D>("StarlightRiver/Assets/Noise/MiscNoise3").Value);
-				effect.Parameters["mapTexture"].SetValue(ModContent.Request<Texture2D>("StarlightRiver/Assets/Noise/MiscNoise3").Value);
+				effect.Parameters["sampleTexture"].SetValue(ModContent.Request<Texture2D>("StarLightRiverZhSand/Assets/Noise/MiscNoise3").Value);
+				effect.Parameters["mapTexture"].SetValue(ModContent.Request<Texture2D>("StarLightRiverZhSand/Assets/Noise/MiscNoise3").Value);
 
 				effect.CurrentTechnique.Passes[0].Apply();
 
@@ -880,8 +880,8 @@ namespace StarlightRiver.Content.Items.Misc
 				effect.Parameters["primaryScaling"].SetValue(new Vector3(1, 1, 1));
 				effect.Parameters["secondary"].SetValue(new Vector3(1f, 0.2f, 0.05f) * lerper);
 
-				effect.Parameters["sampleTexture"].SetValue(ModContent.Request<Texture2D>("StarlightRiver/Assets/Noise/MiscNoise3").Value);
-				effect.Parameters["mapTexture"].SetValue(ModContent.Request<Texture2D>("StarlightRiver/Assets/Noise/MiscNoise3").Value);
+				effect.Parameters["sampleTexture"].SetValue(ModContent.Request<Texture2D>("StarLightRiverZhSand/Assets/Noise/MiscNoise3").Value);
+				effect.Parameters["mapTexture"].SetValue(ModContent.Request<Texture2D>("StarLightRiverZhSand/Assets/Noise/MiscNoise3").Value);
 
 				effect.CurrentTechnique.Passes[0].Apply();
 

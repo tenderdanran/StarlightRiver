@@ -8,7 +8,7 @@ namespace StarlightRiver.Content.Tiles.Permafrost
 {
 	class PermafrostIce : ModTile
 	{
-		public override string Texture => "StarlightRiver/Assets/Tiles/Permafrost/PermafrostIce";
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/Permafrost/PermafrostIce";
 
 		public override void SetStaticDefaults()
 		{
@@ -35,7 +35,7 @@ namespace StarlightRiver.Content.Tiles.Permafrost
 
 	class PermafrostIceItem : BaseTileItem
 	{
-		public override string Texture => "StarlightRiver/Assets/Tiles/Permafrost/PermafrostIceItem";
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/Permafrost/PermafrostIceItem";
 
 		public PermafrostIceItem() : base("Permafrost Ice", "", "PermafrostIce", ItemRarityID.White) { }
 	}

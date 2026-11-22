@@ -9,7 +9,7 @@ namespace StarlightRiver.Content.Abilities.Infusions
 	{
 		public override InfusionTier Tier => InfusionTier.Bronze;
 
-		public override string FrameTexture => "StarlightRiver/Assets/Abilities/DefaultFrame";
+		public override string FrameTexture => "StarLightRiverZhSand/Assets/Abilities/DefaultFrame";
 
 		public override bool Equippable => false;
 

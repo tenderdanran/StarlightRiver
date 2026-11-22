@@ -10,7 +10,7 @@ namespace StarlightRiver.Content.Tiles.Permafrost
 {
 	class AuroraIce : ModTile
 	{
-		public override string Texture => "StarlightRiver/Assets/Tiles/Permafrost/AuroraIce";
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/Permafrost/AuroraIce";
 
 		public override void SetStaticDefaults()
 		{

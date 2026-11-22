@@ -24,7 +24,7 @@ namespace StarlightRiver.Content.Tiles.Permafrost
 {
 	class Touchstone : DummyTile
 	{
-		public override string Texture => "StarlightRiver/Assets/Tiles/Permafrost/Touchstone";
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/Permafrost/Touchstone";
 
 		public override int DummyType => DummySystem.DummyType<TouchstoneDummy>();
 
@@ -401,7 +401,7 @@ namespace StarlightRiver.Content.Tiles.Permafrost
 
 	class TouchstoneWispBuff : SmartBuff
 	{
-		public override string Texture => "StarlightRiver/Assets/Buffs/ProtectiveShard";
+		public override string Texture => "StarLightRiverZhSand/Assets/Buffs/ProtectiveShard";
 
 		public TouchstoneWispBuff() : base("Aurora Curiosity", "What lies below?\nIncreased mining speed", false) { }
 

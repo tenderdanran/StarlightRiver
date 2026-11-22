@@ -22,7 +22,7 @@ namespace StarlightRiver.Content.NPCs.Starlight
 		public Player talkingTo;
 		public DialogManager manager;
 
-		public override string Texture => "StarlightRiver/Assets/NPCs/Starlight/Alican";
+		public override string Texture => "StarLightRiverZhSand/Assets/NPCs/Starlight/Alican";
 
 		public ref float Timer => ref NPC.ai[0];
 		public ref float State => ref NPC.ai[1];

@@ -27,10 +27,10 @@ namespace StarlightRiver.Content.GUI
 		public readonly CookingSlot SideSlot0 = new(IngredientType.Side);
 		public readonly CookingSlot SideSlot1 = new(IngredientType.Side);
 		public readonly CookingSlot SeasonSlot = new(IngredientType.Seasoning);
-		private readonly UIImageButton CookButton = new(Request<Texture2D>("StarlightRiver/Assets/GUI/CookPrep", ReLogic.Content.AssetRequestMode.ImmediateLoad));
-		private readonly UIImageButton ExitButton = new(Request<Texture2D>("StarlightRiver/Assets/GUI/CookExit", ReLogic.Content.AssetRequestMode.ImmediateLoad));
-		private readonly UIImage StatBack = new(Request<Texture2D>("StarlightRiver/Assets/GUI/CookStatWindow", ReLogic.Content.AssetRequestMode.ImmediateLoad).Value);
-		private readonly UIImage TopBar = new(Request<Texture2D>("StarlightRiver/Assets/GUI/CookTop", ReLogic.Content.AssetRequestMode.ImmediateLoad).Value);
+		private readonly UIImageButton CookButton = new(Request<Texture2D>("StarLightRiverZhSand/Assets/GUI/CookPrep", ReLogic.Content.AssetRequestMode.ImmediateLoad));
+		private readonly UIImageButton ExitButton = new(Request<Texture2D>("StarLightRiverZhSand/Assets/GUI/CookExit", ReLogic.Content.AssetRequestMode.ImmediateLoad));
+		private readonly UIImage StatBack = new(Request<Texture2D>("StarLightRiverZhSand/Assets/GUI/CookStatWindow", ReLogic.Content.AssetRequestMode.ImmediateLoad).Value);
+		private readonly UIImage TopBar = new(Request<Texture2D>("StarLightRiverZhSand/Assets/GUI/CookTop", ReLogic.Content.AssetRequestMode.ImmediateLoad).Value);
 
 		public static Vector2 Basepos = new(Main.screenWidth / 2 - 173, Main.screenHeight / 2 - 122);
 
@@ -129,14 +129,14 @@ namespace StarlightRiver.Content.GUI
 			spriteBatch.Draw(TextureAssets.MagicPixel.Value, backDims, new Color(25, 25, 25) * 0.5f);
 
 			base.Draw(spriteBatch);
-			Utils.DrawBorderString(spriteBatch, Language.GetTextValue("Mods.StarlightRiver.GUI.CookingUI.Ingredients"), Basepos + new Vector2(38, 8), Color.White, 0.8f);
-			Utils.DrawBorderString(spriteBatch, Language.GetTextValue("Mods.StarlightRiver.GUI.CookingUI.Info"), Basepos + new Vector2(202, 8), Color.White, 0.8f);
-			Utils.DrawBorderString(spriteBatch, Language.GetTextValue("Mods.StarlightRiver.GUI.CookingUI.Prepare"), Basepos + new Vector2(212, 210), Color.White, 1.1f);
+			Utils.DrawBorderString(spriteBatch, Language.GetTextValue("Mods.StarLightRiverZhSand.GUI.CookingUI.Ingredients"), Basepos + new Vector2(38, 8), Color.White, 0.8f);
+			Utils.DrawBorderString(spriteBatch, Language.GetTextValue("Mods.StarLightRiverZhSand.GUI.CookingUI.Info"), Basepos + new Vector2(202, 8), Color.White, 0.8f);
+			Utils.DrawBorderString(spriteBatch, Language.GetTextValue("Mods.StarLightRiverZhSand.GUI.CookingUI.Prepare"), Basepos + new Vector2(212, 210), Color.White, 1.1f);
 
 			int drawY = 0;
 			if (!Elements.Any(n => n is CookingSlot && !(n as CookingSlot).Item.IsAir && ((n as CookingSlot).Item.ModItem as Ingredient).ThisType == IngredientType.Main))
 			{
-				Utils.DrawBorderString(spriteBatch, Language.GetTextValue("Mods.StarlightRiver.GUI.CookingUI.Instructions"), Basepos + new Vector2(186, 54 + drawY), Color.White, 0.7f);
+				Utils.DrawBorderString(spriteBatch, Language.GetTextValue("Mods.StarLightRiverZhSand.GUI.CookingUI.Instructions"), Basepos + new Vector2(186, 54 + drawY), Color.White, 0.7f);
 			}
 			else
 			{
@@ -297,7 +297,7 @@ namespace StarlightRiver.Content.GUI
 				}
 				else
 				{
-					Main.hoverItemName = Language.GetText("Mods.StarlightRiver.GUI.CookingUI.SlotHover").Format(Ingredient.GetDescriptionColor(Type).Hex3(), Ingredient.GetDescription(Type));
+					Main.hoverItemName = Language.GetText("Mods.StarLightRiverZhSand.GUI.CookingUI.SlotHover").Format(Ingredient.GetDescriptionColor(Type).Hex3(), Ingredient.GetDescription(Type));
 				}
 			}
 

@@ -9,7 +9,7 @@ namespace StarlightRiver.Content.Tiles.Vitric.Temple
 {
 	public class TempleCeirosFountain : ModTile
 	{
-		public override string Texture => "StarlightRiver/Assets/Tiles/Vitric/TempleDecoration/" + Name;
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/Vitric/TempleDecoration/" + Name;
 
 		public override void SetStaticDefaults()
 		{
@@ -57,6 +57,6 @@ namespace StarlightRiver.Content.Tiles.Vitric.Temple
 
 	public class TempleCeirosFountainItem : BaseTileItem
 	{
-		public TempleCeirosFountainItem() : base("Temple Sentinel Fountain", "", "TempleCeirosFountain", ItemRarityID.White, "StarlightRiver/Assets/Tiles/Vitric/TempleDecoration/") { }
+		public TempleCeirosFountainItem() : base("Temple Sentinel Fountain", "", "TempleCeirosFountain", ItemRarityID.White, "StarLightRiverZhSand/Assets/Tiles/Vitric/TempleDecoration/") { }
 	}
 }

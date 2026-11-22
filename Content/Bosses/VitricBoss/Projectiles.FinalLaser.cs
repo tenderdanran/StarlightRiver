@@ -140,7 +140,7 @@ namespace StarlightRiver.Content.Bosses.VitricBoss
 
 						if (Player.active && !Player.dead && Helpers.CollisionHelper.CheckLinearCollision(Projectile.Center, endpoint, Player.Hitbox, out Vector2 point))
 						{
-							Player.Hurt(Terraria.DataStructures.PlayerDeathReason.ByCustomReason(NetworkText.FromKey("Mods.StarlightRiver.Deaths.CeirosLaser", Player.name)), Projectile.damage, 0, false, false, -1, false);
+							Player.Hurt(Terraria.DataStructures.PlayerDeathReason.ByCustomReason(NetworkText.FromKey("Mods.StarLightRiverZhSand.Deaths.CeirosLaser", Player.name)), Projectile.damage, 0, false, false, -1, false);
 							endpoint = point;
 							break;
 						}

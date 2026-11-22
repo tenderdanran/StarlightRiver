@@ -252,8 +252,8 @@ namespace StarlightRiver.Content.Abilities.Hint
 	class WellspringItem : InfusionItem<HintAbility, Wellspring>
 	{
 		public override InfusionTier Tier => InfusionTier.Bronze;
-		public override string Texture => "StarlightRiver/Assets/Abilities/Wellspring";
-		public override string FrameTexture => "StarlightRiver/Assets/Abilities/DefaultFrame";
+		public override string Texture => "StarLightRiverZhSand/Assets/Abilities/Wellspring";
+		public override string FrameTexture => "StarLightRiverZhSand/Assets/Abilities/DefaultFrame";
 
 		public override void SetStaticDefaults()
 		{

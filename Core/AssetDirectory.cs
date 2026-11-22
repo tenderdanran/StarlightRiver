@@ -2,7 +2,7 @@ namespace StarlightRiver.Core
 {
 	public static class AssetDirectory
 	{
-		public const string Assets = "StarlightRiver/Assets/";
+		public const string Assets = "StarLightRiverZhSand/Assets/";
 
 		public const string Archaeology = Assets + "Archaeology/";
 		public const string Biomes = Assets + "Biomes/";

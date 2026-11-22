@@ -12,7 +12,7 @@ namespace StarlightRiver.Content.Tiles.Permafrost
 {
 	class DoorBombShooter : ModTile
 	{
-		public override string Texture => "StarlightRiver/Assets/Tiles/Permafrost/DoorBombShooter";
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/Permafrost/DoorBombShooter";
 
 		public override void SetStaticDefaults()
 		{

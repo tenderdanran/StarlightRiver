@@ -4,7 +4,7 @@ namespace StarlightRiver.Compat.BossChecklist
 {
 	class CeirosPortrait
 	{
-		private readonly static ParticleSystem ceirosSystem = new("StarlightRiver/Assets/Masks/GlowSoft", n =>
+		private readonly static ParticleSystem ceirosSystem = new("StarLightRiverZhSand/Assets/Masks/GlowSoft", n =>
 		{
 			n.Velocity.X = (float)Math.Sin(n.Timer / 10f);
 			n.Velocity *= 0.975f;

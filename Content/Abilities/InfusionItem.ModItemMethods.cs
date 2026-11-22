@@ -6,12 +6,12 @@ namespace StarlightRiver.Content.Abilities
 {
 	public abstract partial class InfusionItem : ModItem
 	{
-		public override string Texture => "StarlightRiver/Assets/Invisible";
+		public override string Texture => "StarLightRiverZhSand/Assets/Invisible";
 		public virtual string FrameTexture => AssetDirectory.Debug;
 
 		public override bool PreDrawInInventory(SpriteBatch spriteBatch, Vector2 position, Rectangle frame, Color drawColor, Color ItemColor, Vector2 origin, float scale)
 		{
-			Texture2D back = Request<Texture2D>("StarlightRiver/Assets/Abilities/DefaultFrame", ReLogic.Content.AssetRequestMode.ImmediateLoad).Value;
+			Texture2D back = Request<Texture2D>("StarLightRiverZhSand/Assets/Abilities/DefaultFrame", ReLogic.Content.AssetRequestMode.ImmediateLoad).Value;
 			Draw(spriteBatch, position, 1, scale);
 			return false;
 		}

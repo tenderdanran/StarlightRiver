@@ -27,7 +27,7 @@ namespace StarlightRiver.Content.Tiles.UndergroundTemple
 	[SLRDebug]
 	class TestBubble : BaseTileItem
 	{
-		public override string Texture => "StarlightRiver/Assets/Tiles/Bubble";
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/Bubble";
 
 		public TestBubble() : base("Bubble", "{{Debug}} Item", "TempleLootBubble", 5, AssetDirectory.UndergroundTempleTile) { }
 	}

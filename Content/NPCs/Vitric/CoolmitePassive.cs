@@ -16,7 +16,7 @@ namespace StarlightRiver.Content.NPCs.Vitric
 		public float MeltingTransparency => (float)meltingTimer / 150;
 
 		public virtual int MagmaTransformToNPC => NPCType<MagmitePassive>();
-		public override string Texture => "StarlightRiver/Assets/NPCs/Vitric/CoolmitePassive";
+		public override string Texture => "StarLightRiverZhSand/Assets/NPCs/Vitric/CoolmitePassive";
 
 		public override void SetStaticDefaults()
 		{

@@ -11,7 +11,7 @@ namespace StarlightRiver.Content.Tiles.Mushroom
 {
 	class Lumishroom : ModTile
 	{
-		public override string Texture => "StarlightRiver/Assets/Tiles/Mushroom/" + Name;
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/Mushroom/" + Name;
 
 		public override void SetStaticDefaults()
 		{
@@ -45,6 +45,6 @@ namespace StarlightRiver.Content.Tiles.Mushroom
 
 	class LumishroomItem : BaseTileItem
 	{
-		public LumishroomItem() : base("Lumishroom", "Glowy...", "Lumishroom", 1, "StarlightRiver/Assets/Tiles/Mushroom/") { }
+		public LumishroomItem() : base("Lumishroom", "Glowy...", "Lumishroom", 1, "StarLightRiverZhSand/Assets/Tiles/Mushroom/") { }
 	}
 }

@@ -14,7 +14,7 @@ namespace StarlightRiver.Content.Items.Utility
 
 		public List<Item> Items = new();
 
-		public override string Texture => "StarlightRiver/Assets/Items/Utility/ArmorBag";
+		public override string Texture => "StarLightRiverZhSand/Assets/Items/Utility/ArmorBag";
 
 		public override void Load()
 		{

@@ -6,7 +6,7 @@ namespace StarlightRiver.Content.NPCs.BossRush
 {
 	internal class BossRushGoal : ModNPC
 	{
-		public override string Texture => "StarlightRiver/Assets/Items/Misc/JadeStopwatch";
+		public override string Texture => "StarLightRiverZhSand/Assets/Items/Misc/JadeStopwatch";
 
 		public override void SetDefaults()
 		{

@@ -11,7 +11,7 @@ namespace StarlightRiver.Content.NPCs.Vitric
 {
 	internal class DesertWisp : ModNPC
 	{
-		public override string Texture => "StarlightRiver/Assets/Invisible";
+		public override string Texture => "StarLightRiverZhSand/Assets/Invisible";
 
 		public override void SetStaticDefaults()
 		{
@@ -67,7 +67,7 @@ namespace StarlightRiver.Content.NPCs.Vitric
 	{
 		public Trail trail;
 
-		public override string Texture => "StarlightRiver/Assets/Invisible";
+		public override string Texture => "StarLightRiverZhSand/Assets/Invisible";
 
 		public override void SetStaticDefaults()
 		{

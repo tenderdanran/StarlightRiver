@@ -11,7 +11,7 @@ namespace StarlightRiver.Content.NPCs.Underground
 	{
 		public ref float Timer => ref NPC.ai[0];
 
-		public override string Texture => "StarlightRiver/Assets/NPCs/Underground/" + Name;
+		public override string Texture => "StarLightRiverZhSand/Assets/NPCs/Underground/" + Name;
 
 		public override float IdealDistance => 15;
 

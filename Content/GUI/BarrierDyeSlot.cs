@@ -120,7 +120,7 @@ namespace StarlightRiver.Content.GUI
 				}
 				else
 				{
-					Main.hoverItemName = Language.GetTextValue("Mods.StarlightRiver.GUI.BarrierDyeSlot.Name");
+					Main.hoverItemName = Language.GetTextValue("Mods.StarLightRiverZhSand.GUI.BarrierDyeSlot.Name");
 				}
 			}
 		}

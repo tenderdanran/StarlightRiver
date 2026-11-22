@@ -179,13 +179,13 @@ namespace StarlightRiver.Content.Abilities.ForbiddenWinds
 	class StellarRushItem : InfusionItem<Dash, StellarRush>
 	{
 		public override InfusionTier Tier => InfusionTier.Bronze;
-		public override string Texture => "StarlightRiver/Assets/Abilities/Astral";
-		public override string FrameTexture => "StarlightRiver/Assets/Abilities/DefaultFrame";
+		public override string Texture => "StarLightRiverZhSand/Assets/Abilities/Astral";
+		public override string FrameTexture => "StarLightRiverZhSand/Assets/Abilities/DefaultFrame";
 
 		public override void SetStaticDefaults()
 		{
 			DisplayName.SetDefault("Stellar Rush");
-			Tooltip.SetDefault("[i:StarlightRiver/WindsHover][c/99FFCC:Forbidden Winds] Infusion\nIncreases cost to[i:StarlightRiver/StarlightHover][c/AAF0FF:1.5] {{Starlight}}\nYour dash will travel farther and launch you more afterwards");
+			Tooltip.SetDefault("[i:StarLightRiverZhSand/WindsHover][c/99FFCC:Forbidden Winds] Infusion\nIncreases cost to[i:StarLightRiverZhSand/StarlightHover][c/AAF0FF:1.5] {{Starlight}}\nYour dash will travel farther and launch you more afterwards");
 		}
 
 		public override void SetDefaults()

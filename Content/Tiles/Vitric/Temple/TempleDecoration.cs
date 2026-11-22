@@ -6,7 +6,7 @@ namespace StarlightRiver.Content.Tiles.Vitric.Temple
 {
 	public class TempleDecoration : SimpleTileLoader
 	{
-		public override string AssetRoot => "StarlightRiver/Assets/Tiles/Vitric/TempleDecoration/";
+		public override string AssetRoot => "StarLightRiverZhSand/Assets/Tiles/Vitric/TempleDecoration/";
 
 		public override void Load()
 		{

@@ -4,7 +4,7 @@ namespace StarlightRiver.Content.Waters
 {
 	public class WaterVitric : ModWaterStyle
 	{
-		public override string Texture => "StarlightRiver/Assets/Waters/" + Name;
+		public override string Texture => "StarLightRiverZhSand/Assets/Waters/" + Name;
 
 		public override string BlockTexture => Texture + "_Block";
 
@@ -38,6 +38,6 @@ namespace StarlightRiver.Content.Waters
 
 	public class WaterfallVitric : ModWaterfallStyle
 	{
-		public override string Texture => "StarlightRiver/Assets/Waters/" + Name;
+		public override string Texture => "StarLightRiverZhSand/Assets/Waters/" + Name;
 	}
 }

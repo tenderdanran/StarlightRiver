@@ -24,7 +24,7 @@ namespace StarlightRiver.Content.NPCs.Vitric
 		private ref float Landed => ref NPC.ai[2];
 		private ref float State => ref NPC.ai[3];
 
-		public override string Texture => "StarlightRiver/Assets/NPCs/Vitric/KettleCreature";
+		public override string Texture => "StarLightRiverZhSand/Assets/NPCs/Vitric/KettleCreature";
 
 		public override void SetStaticDefaults()
 		{

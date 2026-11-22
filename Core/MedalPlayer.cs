@@ -104,7 +104,7 @@ namespace StarlightRiver.Core
 
 		public Texture2D GetMedalTexture(string name)
 		{
-			Texture2D tex = ModContent.Request<Texture2D>("StarlightRiver/Assets/Medals/" + name).Value;
+			Texture2D tex = ModContent.Request<Texture2D>("StarLightRiverZhSand/Assets/Medals/" + name).Value;
 
 			if (tex is null)
 				return Assets.Medals.Cheater.Value;

@@ -110,7 +110,7 @@ namespace StarlightRiver.Content.GUI
 				if (IsMouseHovering)
 				{
 					Tooltip.SetName(ability.Name.Value);
-					Tooltip.SetTooltip(Language.GetText("Mods.StarlightRiver.GUI.AbilityInventory.AbilityDisplay.Tooltip").Format(ability.ActivationCostDefault, ability.Tooltip));
+					Tooltip.SetTooltip(Language.GetText("Mods.StarLightRiverZhSand.GUI.AbilityInventory.AbilityDisplay.Tooltip").Format(ability.ActivationCostDefault, ability.Tooltip));
 				}
 			}
 		}

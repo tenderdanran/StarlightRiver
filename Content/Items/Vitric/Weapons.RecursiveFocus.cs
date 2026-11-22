@@ -482,7 +482,7 @@ namespace StarlightRiver.Content.Items.Vitric
 				}
 				else
 				{
-					SoundStyle laser = new("StarlightRiver/Sounds/Magic/RecursiveFocusLaserLooping")
+					SoundStyle laser = new("StarLightRiverZhSand/Sounds/Magic/RecursiveFocusLaserLooping")
 					{
 						IsLooped = true,
 						MaxInstances = 0
@@ -503,7 +503,7 @@ namespace StarlightRiver.Content.Items.Vitric
 					}
 					else
 					{
-						SoundStyle laser = new("StarlightRiver/Sounds/Magic/RecursiveFocusLaserLooping")
+						SoundStyle laser = new("StarLightRiverZhSand/Sounds/Magic/RecursiveFocusLaserLooping")
 						{
 							IsLooped = true,
 							MaxInstances = 0

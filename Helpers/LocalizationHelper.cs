@@ -16,7 +16,7 @@ namespace StarlightRiver.Helpers
 		/// <returns>the text should be displayed</returns>
 		public static string GetText(string key, params object[] args)
 		{
-			return Language.Exists($"Mods.StarlightRiver.{key}") ? Language.GetTextValue($"Mods.StarlightRiver.{key}", args) : key;
+			return Language.Exists($"Mods.StarLightRiverZhSand.{key}") ? Language.GetTextValue($"Mods.StarLightRiverZhSand.{key}", args) : key;
 		}
 
 		public static bool IsCjkPunctuation(char a)

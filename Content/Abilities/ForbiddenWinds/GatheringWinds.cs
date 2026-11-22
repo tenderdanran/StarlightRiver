@@ -369,13 +369,13 @@ namespace StarlightRiver.Content.Abilities.ForbiddenWinds
 	class GatheringWindsItem : InfusionItem<Dash, GatheringWinds>
 	{
 		public override InfusionTier Tier => InfusionTier.Bronze;
-		public override string Texture => "StarlightRiver/Assets/Abilities/Blink";
-		public override string FrameTexture => "StarlightRiver/Assets/Abilities/DefaultFrame";
+		public override string Texture => "StarLightRiverZhSand/Assets/Abilities/Blink";
+		public override string FrameTexture => "StarLightRiverZhSand/Assets/Abilities/DefaultFrame";
 
 		public override void SetStaticDefaults()
 		{
 			DisplayName.SetDefault("Gathering Winds");
-			Tooltip.SetDefault("[i:StarlightRiver/WindsHover][c/99FFCC:Forbidden Winds] Infusion\nDrains[i:StarlightRiver/StarlightHover][c/AAF0FF:2] {{Starlight}} per second while charging\nHold the dash key to hover and charge up a dash\nCharged dashes shatter enemy defense on contact\nYou must spend atleast 1 {{starlight}} to activate");
+			Tooltip.SetDefault("[i:StarLightRiverZhSand/WindsHover][c/99FFCC:Forbidden Winds] Infusion\nDrains[i:StarLightRiverZhSand/StarlightHover][c/AAF0FF:2] {{Starlight}} per second while charging\nHold the dash key to hover and charge up a dash\nCharged dashes shatter enemy defense on contact\nYou must spend atleast 1 {{starlight}} to activate");
 		}
 
 		public override void SetDefaults()

@@ -27,7 +27,7 @@ namespace StarlightRiver.Content.Lavas
 
 		public override bool SafeAutoload(ref string name, ref string texture, ref string blockTexture)
 		{
-			texture = "StarlightRiver/Assets/Waters/LavaVitric";
+			texture = "StarLightRiverZhSand/Assets/Waters/LavaVitric";
 			blockTexture = texture + "_Block";
 			return true;
 		}

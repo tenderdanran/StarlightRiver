@@ -8,7 +8,7 @@ namespace StarlightRiver.Content.Dusts
 {
 	public class Glow : ModDust
 	{
-		public override string Texture => "StarlightRiver/Assets/Masks/GlowSoft";
+		public override string Texture => "StarLightRiverZhSand/Assets/Masks/GlowSoft";
 
 		public override void OnSpawn(Dust dust)
 		{

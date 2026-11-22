@@ -16,7 +16,7 @@ namespace StarlightRiver.Content.Items.Infernal
 	{
 		public int combo;
 
-		public override string Texture => "StarlightRiver/Assets/Items/Infernal/GlowingObsidian";
+		public override string Texture => "StarLightRiverZhSand/Assets/Items/Infernal/GlowingObsidian";
 
 		public override void SetStaticDefaults()
 		{
@@ -82,7 +82,7 @@ namespace StarlightRiver.Content.Items.Infernal
 			_ => 20
 		};
 
-		public override string Texture => "StarlightRiver/Assets/Items/Infernal/GlowingObsidian";
+		public override string Texture => "StarLightRiverZhSand/Assets/Items/Infernal/GlowingObsidian";
 
 		public override void SetDefaults()
 		{
@@ -241,7 +241,7 @@ namespace StarlightRiver.Content.Items.Infernal
 				effect.Parameters["time"].SetValue(Main.GameUpdateCount);
 				effect.Parameters["repeats"].SetValue(1f);
 				effect.Parameters["transformMatrix"].SetValue(world * view * projection);
-				effect.Parameters["sampleTexture"].SetValue(ModContent.Request<Texture2D>("StarlightRiver/Assets/MotionTrail").Value);
+				effect.Parameters["sampleTexture"].SetValue(ModContent.Request<Texture2D>("StarLightRiverZhSand/Assets/MotionTrail").Value);
 				trail?.Render(effect);
 			}
 		}
@@ -249,7 +249,7 @@ namespace StarlightRiver.Content.Items.Infernal
 
 	internal class GlowingObsidianSpike : ModProjectile
 	{
-		public override string Texture => "StarlightRiver/Assets/Items/Infernal/GlowingObsidianSpike";
+		public override string Texture => "StarLightRiverZhSand/Assets/Items/Infernal/GlowingObsidianSpike";
 
 		public override void SetDefaults()
 		{

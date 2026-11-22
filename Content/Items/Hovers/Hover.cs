@@ -28,21 +28,21 @@ namespace StarlightRiver.Content.Items.Hovers
 
 	internal class StarlightHover : Hover
 	{
-		public StarlightHover() : base("StarlightRiver/Assets/GUI/Starlight") { }
+		public StarlightHover() : base("StarLightRiverZhSand/Assets/GUI/Starlight") { }
 	}
 
 	internal class GenericHover : Hover
 	{
-		public GenericHover() : base("StarlightRiver/Assets/Misc/Exclaim") { }
+		public GenericHover() : base("StarLightRiverZhSand/Assets/Misc/Exclaim") { }
 	}
 
 	internal class WindsHover : Hover
 	{
-		public WindsHover() : base("StarlightRiver/Assets/Abilities/ForbiddenWinds") { }
+		public WindsHover() : base("StarLightRiverZhSand/Assets/Abilities/ForbiddenWinds") { }
 	}
 
 	internal class FaeHover : Hover
 	{
-		public FaeHover() : base("StarlightRiver/Assets/Abilities/Faeflame") { }
+		public FaeHover() : base("StarLightRiverZhSand/Assets/Abilities/Faeflame") { }
 	}
 }

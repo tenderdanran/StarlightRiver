@@ -9,12 +9,12 @@ namespace StarlightRiver.Content.Backgrounds
 			if (Main.dedServ)
 				return;
 
-			BackgroundTextureLoader.AddBackgroundTexture(StarlightRiver.Instance, "StarlightRiver/Assets/Backgrounds/Blank");
+			BackgroundTextureLoader.AddBackgroundTexture(StarlightRiver.Instance, "StarLightRiverZhSand/Assets/Backgrounds/Blank");
 
-			BackgroundTextureLoader.AddBackgroundTexture(StarlightRiver.Instance, "StarlightRiver/Assets/Backgrounds/PermafrostBack");
+			BackgroundTextureLoader.AddBackgroundTexture(StarlightRiver.Instance, "StarLightRiverZhSand/Assets/Backgrounds/PermafrostBack");
 
-			BackgroundTextureLoader.AddBackgroundTexture(StarlightRiver.Instance, "StarlightRiver/Assets/Backgrounds/corruptjunglebackground");
-			BackgroundTextureLoader.AddBackgroundTexture(StarlightRiver.Instance, "StarlightRiver/Assets/Backgrounds/bloodyjunglebackground");
+			BackgroundTextureLoader.AddBackgroundTexture(StarlightRiver.Instance, "StarLightRiverZhSand/Assets/Backgrounds/corruptjunglebackground");
+			BackgroundTextureLoader.AddBackgroundTexture(StarlightRiver.Instance, "StarLightRiverZhSand/Assets/Backgrounds/bloodyjunglebackground");
 		}
 
 		void IOrderedLoadable.Unload() { }
@@ -25,7 +25,7 @@ namespace StarlightRiver.Content.Backgrounds
 		public override void FillTextureArray(int[] textureSlots)
 		{
 			for (int k = 0; k < textureSlots.Length; k++)
-				textureSlots[k] = BackgroundTextureLoader.GetBackgroundSlot("StarlightRiver/Assets/Backgrounds/Blank");
+				textureSlots[k] = BackgroundTextureLoader.GetBackgroundSlot("StarLightRiverZhSand/Assets/Backgrounds/Blank");
 		}
 	}
 
@@ -34,7 +34,7 @@ namespace StarlightRiver.Content.Backgrounds
 		public override void FillTextureArray(int[] textureSlots)
 		{
 			for (int k = 0; k < textureSlots.Length; k++)
-				textureSlots[k] = BackgroundTextureLoader.GetBackgroundSlot("StarlightRiver/Assets/Backgrounds/corruptjunglebackground");
+				textureSlots[k] = BackgroundTextureLoader.GetBackgroundSlot("StarLightRiverZhSand/Assets/Backgrounds/corruptjunglebackground");
 		}
 	}
 
@@ -43,7 +43,7 @@ namespace StarlightRiver.Content.Backgrounds
 		public override void FillTextureArray(int[] textureSlots)
 		{
 			for (int k = 0; k < textureSlots.Length; k++)
-				textureSlots[k] = BackgroundTextureLoader.GetBackgroundSlot("StarlightRiver/Assets/Backgrounds/bloodyjunglebackground");
+				textureSlots[k] = BackgroundTextureLoader.GetBackgroundSlot("StarLightRiverZhSand/Assets/Backgrounds/bloodyjunglebackground");
 		}
 	}
 
@@ -52,7 +52,7 @@ namespace StarlightRiver.Content.Backgrounds
 		public override void FillTextureArray(int[] textureSlots)
 		{
 			for (int k = 0; k < textureSlots.Length; k++)
-				textureSlots[k] = BackgroundTextureLoader.GetBackgroundSlot("StarlightRiver/Assets/Backgrounds/bloodyjunglebackground");
+				textureSlots[k] = BackgroundTextureLoader.GetBackgroundSlot("StarLightRiverZhSand/Assets/Backgrounds/bloodyjunglebackground");
 		}
 	}
 }

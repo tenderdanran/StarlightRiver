@@ -13,7 +13,7 @@ namespace StarlightRiver.Content.Tiles.Vitric
 	{
 		public override int DummyType => DummySystem.DummyType<RedBannerShortDummy>();
 
-		public override string Texture => "StarlightRiver/Assets/Tiles/Vitric/RedBanner";
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/Vitric/RedBanner";
 
 		public override void SetStaticDefaults()
 		{

@@ -26,7 +26,7 @@ namespace StarlightRiver.Content.GUI
 			var pos = new Vector2(Main.screenWidth / 2, Main.screenHeight / 2 - 120);
 			string split = Regex.Replace(name, "([a-z])([A-Z])", "$1 $2");
 
-			string message = Language.GetText("Mods.StarlightRiver.GUI.MasterDeathTicker.Deaths").Format(split, animationTimer < 60 ? (deaths - 1) : deaths);
+			string message = Language.GetText("Mods.StarLightRiverZhSand.GUI.MasterDeathTicker.Deaths").Format(split, animationTimer < 60 ? (deaths - 1) : deaths);
 
 			Color color = new Color(255, 100, 100) * (animationTimer > 420 ? 1 - (animationTimer - 420) / 60f : 1);
 
@@ -52,7 +52,7 @@ namespace StarlightRiver.Content.GUI
 
 			if (deaths % 10 == 0)
 			{
-				string teaseKey = $"Mods.StarlightRiver.GUI.MasterDeathTicker.Teases.{Main.rand.Next(14)}";
+				string teaseKey = $"Mods.StarLightRiverZhSand.GUI.MasterDeathTicker.Teases.{Main.rand.Next(14)}";
 				tease = Language.GetText(teaseKey).Value;
 			}
 		}

@@ -27,7 +27,7 @@ namespace StarlightRiver
 
 		public static LocalizedText DefaultText(string key, string english)
 		{
-			LocalizedText text = Language.GetOrRegister($"Mods.StarlightRiver.{key}", () => english);
+			LocalizedText text = Language.GetOrRegister($"Mods.StarLightRiverZhSand.{key}", () => english);
 			text.SetDefault(english);
 
 			return text;

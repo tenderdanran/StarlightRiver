@@ -112,7 +112,7 @@ namespace StarlightRiver.Content.Tiles.BaseTypes
 			if (Active)
 			{
 				bool mouseOver = DefaultDrawMapIcon(ref context, MapIcon, pylonInfo.PositionInTiles.ToVector2() + new Vector2(1.5f, 2f), drawColor, deselectedScale, selectedScale);
-				DefaultMapClickHandle(mouseOver, pylonInfo, $"Mods.StarlightRiver.Pylons.{ID}", ref mouseOverText);
+				DefaultMapClickHandle(mouseOver, pylonInfo, $"Mods.StarLightRiverZhSand.Pylons.{ID}", ref mouseOverText);
 			}
 		}
 

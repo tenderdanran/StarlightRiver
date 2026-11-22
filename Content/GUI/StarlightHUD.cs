@@ -28,7 +28,7 @@ namespace StarlightRiver.Content.GUI
 		public static Vector2 shardStartPos;
 		public static int shardTimer;
 		public const int SHARD_TIMER_MAX = 120;
-		public readonly ParticleSystem shardParticles = new("StarlightRiver/Assets/StarTexture", UpdateShardParticles, ParticleSystem.AnchorOptions.UI);
+		public readonly ParticleSystem shardParticles = new("StarLightRiverZhSand/Assets/StarTexture", UpdateShardParticles, ParticleSystem.AnchorOptions.UI);
 
 		/// <summary>
 		/// If the gain animation is currently playing
@@ -154,8 +154,8 @@ namespace StarlightRiver.Content.GUI
 				if (mp.ShardCount % 3 == 0)
 				{
 					TextCard.Display(
-						Language.GetTextValue("Mods.StarlightRiver.GUI.StarlightHUD.IncreaseMessage"),
-						Language.GetTextValue("Mods.StarlightRiver.GUI.StarlightHUD.IncreaseTooltip"),
+						Language.GetTextValue("Mods.StarLightRiverZhSand.GUI.StarlightHUD.IncreaseMessage"),
+						Language.GetTextValue("Mods.StarLightRiverZhSand.GUI.StarlightHUD.IncreaseTooltip"),
 						240, 1f);
 				}
 			}
@@ -197,7 +197,7 @@ namespace StarlightRiver.Content.GUI
 				AbilityHandler mp = Main.LocalPlayer.GetHandler();
 				double stamina = Math.Round(mp.Stamina, 1);
 				double staminaMax = Math.Round(mp.StaminaMax, 1);
-				string text = Language.GetText("Mods.StarlightRiver.GUI.StarlightHUD.Hover").Format(stamina, staminaMax);
+				string text = Language.GetText("Mods.StarLightRiverZhSand.GUI.StarlightHUD.Hover").Format(stamina, staminaMax);
 				Vector2 pos = Main.MouseScreen + Vector2.One * 16;
 				pos.X = Math.Min(Main.screenWidth - Terraria.GameContent.FontAssets.MouseText.Value.MeasureString(text).X - 6, pos.X);
 				Utils.DrawBorderString(spriteBatch, text, pos, Main.MouseTextColorReal);
@@ -277,9 +277,9 @@ namespace StarlightRiver.Content.GUI
 		/// <summary>
 		/// Particle system used for the gain animation
 		/// </summary>
-		private readonly ParticleSystem gainAnimationParticles = new("StarlightRiver/Assets/GUI/Sparkle", UpdateGainParticles, ParticleSystem.AnchorOptions.UI);
+		private readonly ParticleSystem gainAnimationParticles = new("StarLightRiverZhSand/Assets/GUI/Sparkle", UpdateGainParticles, ParticleSystem.AnchorOptions.UI);
 
-		public readonly ParticleSystem sparkleParticles = new("StarlightRiver/Assets/GUI/Sparkle", UpdateSparkleParticles, ParticleSystem.AnchorOptions.UI);
+		public readonly ParticleSystem sparkleParticles = new("StarLightRiverZhSand/Assets/GUI/Sparkle", UpdateSparkleParticles, ParticleSystem.AnchorOptions.UI);
 
 		/// <summary>
 		/// Draws this stamina bar as either the gain animation or standard depending on the animation state of the Stamina UIState

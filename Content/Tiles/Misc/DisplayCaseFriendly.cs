@@ -51,6 +51,6 @@ namespace StarlightRiver.Content.Tiles.Misc
 
 	class DisplayCaseFriendlyItem : BaseTileItem
 	{
-		public DisplayCaseFriendlyItem() : base("Display Case", "Can hold an Item for glamorous display", "DisplayCaseFriendly", 2, "StarlightRiver/Assets/Tiles/Misc/") { }
+		public DisplayCaseFriendlyItem() : base("Display Case", "Can hold an Item for glamorous display", "DisplayCaseFriendly", 2, "StarLightRiverZhSand/Assets/Tiles/Misc/") { }
 	}
 }

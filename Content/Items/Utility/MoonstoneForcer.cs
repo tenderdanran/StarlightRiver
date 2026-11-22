@@ -6,7 +6,7 @@ namespace StarlightRiver.Content.Items.Utility
 {
 	class MoonstoneForcer : ModItem
 	{
-		public override string Texture => "StarlightRiver/Assets/Items/Utility/" + Name;
+		public override string Texture => "StarLightRiverZhSand/Assets/Items/Utility/" + Name;
 
 		public override void SetStaticDefaults()
 		{

@@ -18,11 +18,11 @@ namespace StarlightRiver.Content.GUI
 
 		public static bool Open;
 
-		public ExtraDefenseInfoPanel DefensePanel = new(Assets.GUI.DefenseBG, 0, "Mods.StarlightRiver.GUI.ExtraDefenseStats.Panels.Defense");
-		public ExtraDefenseInfoPanel EndurancePanel = new(Assets.GUI.EnduranceBG, 1, "Mods.StarlightRiver.GUI.ExtraDefenseStats.Panels.Endurance");
-		public ExtraDefenseInfoPanel BarrierPanel = new(Assets.GUI.BarrierBG, 2, "Mods.StarlightRiver.GUI.ExtraDefenseStats.Panels.Barrier");
-		public ExtraDefenseInfoPanel LifePanel = new(Assets.GUI.LifeBG, 3, "Mods.StarlightRiver.GUI.ExtraDefenseStats.Panels.Life");
-		public ExtraDefenseInfoPanel DoTResistPanel = new(Assets.GUI.DoTResistBG, 4, "Mods.StarlightRiver.GUI.ExtraDefenseStats.Panels.Inoculation");
+		public ExtraDefenseInfoPanel DefensePanel = new(Assets.GUI.DefenseBG, 0, "Mods.StarLightRiverZhSand.GUI.ExtraDefenseStats.Panels.Defense");
+		public ExtraDefenseInfoPanel EndurancePanel = new(Assets.GUI.EnduranceBG, 1, "Mods.StarLightRiverZhSand.GUI.ExtraDefenseStats.Panels.Endurance");
+		public ExtraDefenseInfoPanel BarrierPanel = new(Assets.GUI.BarrierBG, 2, "Mods.StarLightRiverZhSand.GUI.ExtraDefenseStats.Panels.Barrier");
+		public ExtraDefenseInfoPanel LifePanel = new(Assets.GUI.LifeBG, 3, "Mods.StarLightRiverZhSand.GUI.ExtraDefenseStats.Panels.Life");
+		public ExtraDefenseInfoPanel DoTResistPanel = new(Assets.GUI.DoTResistBG, 4, "Mods.StarLightRiverZhSand.GUI.ExtraDefenseStats.Panels.Inoculation");
 
 		public override bool Visible => Main.playerInventory;
 
@@ -222,7 +222,7 @@ namespace StarlightRiver.Content.GUI
 				Main.spriteBatch.Draw(Assets.GUI.DefenseFlash.Value, vector, null, Color.White * flash, 0f, TextureAssets.Extra[ExtrasID.DefenseShield].Value.Size() / 2f, Main.inventoryScale, SpriteEffects.None, 0f);
 
 				if (Utils.CenteredRectangle(vector, TextureAssets.Extra[ExtrasID.DefenseShield].Value.Size()).Contains(new Point(Main.mouseX, Main.mouseY)) && !PlayerInput.IgnoreMouseInterface)
-					Main.hoverItemName += Language.GetTextValue("Mods.StarlightRiver.GUI.ExtraDefenseStats.Click");
+					Main.hoverItemName += Language.GetTextValue("Mods.StarLightRiverZhSand.GUI.ExtraDefenseStats.Click");
 			}
 		}
 	}

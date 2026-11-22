@@ -10,7 +10,7 @@ namespace StarlightRiver.Content.Tiles.Vitric.Temple
 {
 	public class TempleWallCandle : ModTile
 	{
-		public override string Texture => "StarlightRiver/Assets/Tiles/Vitric/TempleDecoration/" + Name;
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/Vitric/TempleDecoration/" + Name;
 
 		public override void SetStaticDefaults()
 		{
@@ -74,6 +74,6 @@ namespace StarlightRiver.Content.Tiles.Vitric.Temple
 
 	public class TempleWallCandleItem : BaseTileItem
 	{
-		public TempleWallCandleItem() : base("Temple Wall Candle", "", "TempleWallCandle", ItemRarityID.White, "StarlightRiver/Assets/Tiles/Vitric/TempleDecoration/") { }
+		public TempleWallCandleItem() : base("Temple Wall Candle", "", "TempleWallCandle", ItemRarityID.White, "StarLightRiverZhSand/Assets/Tiles/Vitric/TempleDecoration/") { }
 	}
 }

@@ -32,11 +32,11 @@ namespace StarlightRiver.Content.Biomes
 
 		public override string BestiaryIcon => AssetDirectory.Biomes + "VitricDesertIcon";
 
-		public override int Music => MusicLoader.GetMusicSlot("StarlightRiver/Sounds/Music/GlassPassive");
+		public override int Music => MusicLoader.GetMusicSlot("StarLightRiverZhSand/Sounds/Music/GlassPassive");
 
 		public override string MapBackground => AssetDirectory.MapBackgrounds + "GlassMap";
 
-		public override ModUndergroundBackgroundStyle UndergroundBackgroundStyle => ModContent.Find<ModUndergroundBackgroundStyle>("StarlightRiver/BlankBG");
+		public override ModUndergroundBackgroundStyle UndergroundBackgroundStyle => ModContent.Find<ModUndergroundBackgroundStyle>("StarLightRiverZhSand/BlankBG");
 
 		public override SceneEffectPriority Priority => SceneEffectPriority.BiomeHigh;
 
@@ -47,8 +47,8 @@ namespace StarlightRiver.Content.Biomes
 			if (Main.dedServ)
 				return;
 
-			ForegroundParticles = new ParticleSystem("StarlightRiver/Assets/GUI/HolyBig", UpdateForegroundBody, ParticleSystem.AnchorOptions.World);
-			BackgroundParticles = new ParticleSystem("StarlightRiver/Assets/GUI/Holy", UpdateBackgroundBody, ParticleSystem.AnchorOptions.World);
+			ForegroundParticles = new ParticleSystem("StarLightRiverZhSand/Assets/GUI/HolyBig", UpdateForegroundBody, ParticleSystem.AnchorOptions.World);
+			BackgroundParticles = new ParticleSystem("StarLightRiverZhSand/Assets/GUI/Holy", UpdateBackgroundBody, ParticleSystem.AnchorOptions.World);
 
 			if (ModLoader.TryGetMod("NotQuiteNitrate", out Mod nqn))
 				nqn.Call("ModifyDrawBlackThreshold", (Func<float, float>)NewThreshold);

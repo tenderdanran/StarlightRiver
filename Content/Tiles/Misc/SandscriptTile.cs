@@ -7,7 +7,7 @@ namespace StarlightRiver.Content.Tiles.Misc
 {
 	internal class SandscriptTile : ModTile
 	{
-		public override string Texture => "StarlightRiver/Assets/Tiles/Misc/" + Name;
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/Misc/" + Name;
 
 		public override void SetStaticDefaults()
 		{

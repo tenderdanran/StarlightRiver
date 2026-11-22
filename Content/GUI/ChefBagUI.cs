@@ -21,10 +21,10 @@ namespace StarlightRiver.Content.GUI
 		public static UIGrid grid = new();
 		public static UIScrollbar scroll = new();
 
-		public static UIImageButton SortButton = new(Request<Texture2D>("StarlightRiver/Assets/GUI/SortButton", ReLogic.Content.AssetRequestMode.ImmediateLoad));
+		public static UIImageButton SortButton = new(Request<Texture2D>("StarLightRiverZhSand/Assets/GUI/SortButton", ReLogic.Content.AssetRequestMode.ImmediateLoad));
 
-		public static UIImageButton IngredientTab = new(Request<Texture2D>("StarlightRiver/Assets/GUI/IngredientButton", ReLogic.Content.AssetRequestMode.ImmediateLoad));
-		public static UIImageButton RecipieTab = new(Request<Texture2D>("StarlightRiver/Assets/GUI/MealButton", ReLogic.Content.AssetRequestMode.ImmediateLoad));
+		public static UIImageButton IngredientTab = new(Request<Texture2D>("StarLightRiverZhSand/Assets/GUI/IngredientButton", ReLogic.Content.AssetRequestMode.ImmediateLoad));
+		public static UIImageButton RecipieTab = new(Request<Texture2D>("StarLightRiverZhSand/Assets/GUI/MealButton", ReLogic.Content.AssetRequestMode.ImmediateLoad));
 
 		public static string sortMode = "Rarity";
 

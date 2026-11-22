@@ -9,7 +9,7 @@ namespace StarlightRiver.Content.Tiles.Misc
 {
 	class DisplayCase : ModTile
 	{
-		public override string Texture => "StarlightRiver/Assets/Tiles/Misc/DisplayCase";
+		public override string Texture => "StarLightRiverZhSand/Assets/Tiles/Misc/DisplayCase";
 
 		public override void SetStaticDefaults()
 		{

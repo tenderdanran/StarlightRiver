@@ -12,7 +12,7 @@ namespace StarlightRiver.Core.Loaders.TileLoading
 	public abstract class FurnitureLoader : IOrderedLoadable
 	{
 		private readonly string name = "Nameless";
-		private readonly string path = "StarlightRiver/Tiles/Placeholders/";
+		private readonly string path = "StarLightRiverZhSand/Tiles/Placeholders/";
 
 		private readonly Color color = Color.White;
 		private readonly Color glowColor = Color.Blue;

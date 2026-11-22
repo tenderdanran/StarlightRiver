@@ -131,7 +131,7 @@ namespace StarlightRiver.Content.Pickups
 	[SLRDebug]
 	class StaminaShardTileItem : BaseTileItem
 	{
-		public override string Texture => "StarlightRiver/Assets/Abilities/Stamina1";
+		public override string Texture => "StarLightRiverZhSand/Assets/Abilities/Stamina1";
 
 		public StaminaShardTileItem() : base("Starlight Shard", "{{Debug}} Item", "StaminaShardTile", 1) { }
 	}

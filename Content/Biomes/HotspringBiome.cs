@@ -6,7 +6,7 @@ namespace StarlightRiver.Content.Biomes
 {
 	public class HotspringBiome : ModBiome
 	{
-		public override int Music => MusicLoader.GetMusicSlot("StarlightRiver/Sounds/Music/HotspringAmbient");
+		public override int Music => MusicLoader.GetMusicSlot("StarLightRiverZhSand/Sounds/Music/HotspringAmbient");
 
 		public override SceneEffectPriority Priority => SceneEffectPriority.BiomeMedium;
 

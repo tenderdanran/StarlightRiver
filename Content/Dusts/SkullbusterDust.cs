@@ -184,7 +184,7 @@ namespace StarlightRiver.Content.Dusts
 
 	class SkullbusterDustGlow : ModDust
 	{
-		public override string Texture => "StarlightRiver/Assets/Masks/GlowVerySoft";
+		public override string Texture => "StarLightRiverZhSand/Assets/Masks/GlowVerySoft";
 
 		public override Color? GetAlpha(Dust dust, Color lightColor)
 		{

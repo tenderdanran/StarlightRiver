@@ -42,7 +42,7 @@ namespace StarlightRiver.Content.NPCs.BossRush
 
 		public float CrackAnimationProgress => crackAnimationTimer / MAX_CRACK_ANIMATION;
 
-		public override string Texture => "StarlightRiver/Assets/NPCs/BossRush/BossRushOrb";
+		public override string Texture => "StarLightRiverZhSand/Assets/NPCs/BossRush/BossRushOrb";
 
 		public override void Load()
 		{
@@ -88,7 +88,7 @@ namespace StarlightRiver.Content.NPCs.BossRush
 		{
 			activeBossRushLocks.Add(this);
 			originalPos = NPC.Center;
-			starlight = new("StarlightRiver/Assets/Misc/DotTell", UpdateStars, ParticleSystem.AnchorOptions.World);
+			starlight = new("StarLightRiverZhSand/Assets/Misc/DotTell", UpdateStars, ParticleSystem.AnchorOptions.World);
 			starlightLines = new(AssetDirectory.Dust + "RoarLine", UpdateStars, ParticleSystem.AnchorOptions.World);
 		}
 
@@ -610,7 +610,7 @@ namespace StarlightRiver.Content.NPCs.BossRush
 	public class BossRushOrbEnvironment : ModSceneEffect
 	{
 		public override int Music => GetMusic();
-		public override ModUndergroundBackgroundStyle UndergroundBackgroundStyle => ModContent.Find<ModUndergroundBackgroundStyle>("StarlightRiver/BlankBG");
+		public override ModUndergroundBackgroundStyle UndergroundBackgroundStyle => ModContent.Find<ModUndergroundBackgroundStyle>("StarLightRiverZhSand/BlankBG");
 
 		public override SceneEffectPriority Priority => SceneEffectPriority.BossHigh;
 
@@ -636,7 +636,7 @@ namespace StarlightRiver.Content.NPCs.BossRush
 					return 0;
 			}
 
-			return MusicLoader.GetMusicSlot("StarlightRiver/Sounds/Music/OminousIdle");
+			return MusicLoader.GetMusicSlot("StarLightRiverZhSand/Sounds/Music/OminousIdle");
 		}
 	}
 }
