@@ -2,7 +2,7 @@
 	<Import Project="c:/tenderflow/tools/steam/steamapps/common/tModLoader/tMLMod.targets" />
 	<Import Project="Shader.targets" />
 	<PropertyGroup>
-		<AssemblyName>StarlightRiver</AssemblyName>
+		<AssemblyName>StarLightRiverZhSand</AssemblyName>
 		<TargetFramework>net8.0</TargetFramework>
 		<LangVersion>preview</LangVersion>
 		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
@@ -11,7 +11,7 @@
 	<ItemGroup>
 		<None Remove="AssGenConfig.txt" />
 		<None Remove="effects\source\RadialFill.fx" />
-		<None Remove="Localization\en-US_Mods.StarlightRiver.Deaths.hjson" />
+		<None Remove="Localization\en-US_Mods.StarLightRiverZhSand.Deaths.hjson" />
 	</ItemGroup>
   <ItemGroup>
     <PackageReference Include="BepInEx.AssemblyPublicizer.MSBuild" Version="0.4.2" PrivateAssets="all" />
@@ -31,7 +31,7 @@
 
 	</ItemGroup>
 	<ItemGroup>
-	  <AdditionalFiles Remove="Localization\en-US_Mods.StarlightRiver.Pylons.hjson" />
+	  <AdditionalFiles Remove="Localization\en-US_Mods.StarLightRiverZhSand.Pylons.hjson" />
 	</ItemGroup>
 
 	<ItemGroup>
