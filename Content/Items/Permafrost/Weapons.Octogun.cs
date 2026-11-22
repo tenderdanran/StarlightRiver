@@ -1,12 +1,12 @@
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using Terraria.DataStructures;
 using Terraria.Graphics.Effects;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Permafrost
+namespace StarLightRiverZhSand.Content.Items.Permafrost
 {
 	public class Octogun : ModItem
 	{

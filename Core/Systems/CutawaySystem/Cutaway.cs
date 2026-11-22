@@ -1,7 +1,7 @@
-using StarlightRiver.Core.Systems.LightingSystem;
+using StarLightRiverZhSand.Core.Systems.LightingSystem;
 using System;
 
-namespace StarlightRiver.Core.Systems.CutawaySystem
+namespace StarLightRiverZhSand.Core.Systems.CutawaySystem
 {
 	public class Cutaway
 	{

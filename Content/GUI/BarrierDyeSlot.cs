@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items.BarrierDye;
-using StarlightRiver.Core.Loaders.UILoading;
-using StarlightRiver.Core.Systems.BarrierSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Items.BarrierDye;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Helpers;
 using System.Collections.Generic;
 using Terraria.GameContent;
 using Terraria.GameContent.UI.Elements;
@@ -9,7 +9,7 @@ using Terraria.GameInput;
 using Terraria.ID;
 using Terraria.UI;
 
-namespace StarlightRiver.Content.GUI
+namespace StarLightRiverZhSand.Content.GUI
 {
 	class BarrierDyeSlot : SmartUIState
 	{

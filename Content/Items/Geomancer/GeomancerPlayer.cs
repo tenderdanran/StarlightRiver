@@ -1,12 +1,12 @@
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems;
-using StarlightRiver.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
 using System;
 using System.Collections.Generic;
 using Terraria.Graphics.Effects;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Geomancer
+namespace StarLightRiverZhSand.Content.Items.Geomancer
 {
 	public enum StoredGem
 	{

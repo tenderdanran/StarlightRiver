@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items.Food;
-using StarlightRiver.Content.Items.Food.Special;
-using StarlightRiver.Content.Items.Utility;
-using StarlightRiver.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Content.Items.Food;
+using StarLightRiverZhSand.Content.Items.Food.Special;
+using StarLightRiverZhSand.Content.Items.Utility;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.GameContent;
@@ -11,7 +11,7 @@ using Terraria.ModLoader.UI.Elements;
 using Terraria.UI;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.GUI
+namespace StarLightRiverZhSand.Content.GUI
 {
 	class ChefBagUI : SmartUIState
 	{

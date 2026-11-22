@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Physics;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Physics;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Helpers;
 using System;
 using Terraria.Graphics.Effects;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Bosses.VitricBoss
+namespace StarLightRiverZhSand.Content.Bosses.VitricBoss
 {
 	internal class VitricBossSwoosh
 	{

@@ -1,9 +1,9 @@
 using ReLogic.Threading;
-using StarlightRiver.Content.Configs;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.ScreenTargetSystem;
+using StarLightRiverZhSand.Content.Configs;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.ScreenTargetSystem;
 
-namespace StarlightRiver.Core.Systems.LightingSystem
+namespace StarLightRiverZhSand.Core.Systems.LightingSystem
 {
 	public class LightingBuffer : ILoadable
 	{

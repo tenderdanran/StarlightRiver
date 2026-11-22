@@ -1,9 +1,9 @@
-using StarlightRiver.Content.Configs;
+using StarLightRiverZhSand.Content.Configs;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.ID;
 
-namespace StarlightRiver.Core.Systems
+namespace StarLightRiverZhSand.Core.Systems
 {
 	internal class MaterialIndicatorSystem : ModSystem
 	{

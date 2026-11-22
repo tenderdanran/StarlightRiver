@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using Terraria.DataStructures;
 using Terraria.Enums;
 using Terraria.ID;
 using Terraria.ObjectData;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Vitric
+namespace StarLightRiverZhSand.Content.Tiles.Vitric
 {
 	internal class VitricRockItem : BaseTileItem
 	{

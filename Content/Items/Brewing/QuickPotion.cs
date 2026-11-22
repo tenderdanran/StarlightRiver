@@ -1,6 +1,6 @@
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Brewing
+namespace StarLightRiverZhSand.Content.Items.Brewing
 {
 	public abstract class QuickPotion : ModItem
 	{

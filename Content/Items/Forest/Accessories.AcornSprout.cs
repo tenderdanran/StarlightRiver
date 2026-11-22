@@ -1,9 +1,9 @@
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using System;
 using System.Linq;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Forest
+namespace StarLightRiverZhSand.Content.Items.Forest
 {
 	class AcornSprout : SmartAccessory
 	{

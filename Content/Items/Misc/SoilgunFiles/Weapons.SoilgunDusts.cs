@@ -1,7 +1,7 @@
-using StarlightRiver.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Misc.SoilgunFiles
+namespace StarLightRiverZhSand.Content.Items.Misc.SoilgunFiles
 {
 	//these could be moved to actual dust folder idk
 	public class MoltenGlassGravity : ModDust

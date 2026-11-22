@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace StarlightRiver.Core.Systems.DummyTileSystem
+namespace StarLightRiverZhSand.Core.Systems.DummyTileSystem
 {
 	internal class DummySystem : ModSystem
 	{

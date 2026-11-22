@@ -1,14 +1,14 @@
-using StarlightRiver.Content.Items.Vitric;
-using StarlightRiver.Content.Packets;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.PixelationSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Items.Vitric;
+using StarLightRiverZhSand.Content.Packets;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using Terraria.Graphics.Effects;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Bosses.VitricBoss
+namespace StarLightRiverZhSand.Content.Bosses.VitricBoss
 {
 	class FireRingHostile : ModProjectile, IDrawPrimitive
 	{

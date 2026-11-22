@@ -1,14 +1,14 @@
 /*using Mono.Cecil.Cil;
 using MonoMod.Cil;
-using StarlightRiver.Content.CustomHooks;
-using StarlightRiver.Content.GUI;
-using StarlightRiver.Content.NPCs.TownUpgrade;
-using StarlightRiver.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Content.CustomHooks;
+using StarLightRiverZhSand.Content.GUI;
+using StarLightRiverZhSand.Content.NPCs.TownUpgrade;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
 using System.Reflection;
 using Terraria.ID;
 using Terraria.Localization;
 
-namespace StarlightRiver.Core.Systems.NPCUpgradeSystem
+namespace StarLightRiverZhSand.Core.Systems.NPCUpgradeSystem
 {
 	class NPCUpgradeHook : HookGroup
 	{

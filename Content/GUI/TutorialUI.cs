@@ -1,12 +1,12 @@
 using ReLogic.Graphics;
-using StarlightRiver.Core.Loaders.UILoading;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Helpers;
 using System.Collections.Generic;
 using Terraria.UI;
 using Terraria.UI.Chat;
 using static System.Net.Mime.MediaTypeNames;
 
-namespace StarlightRiver.Content.GUI
+namespace StarLightRiverZhSand.Content.GUI
 {
 	public class TutorialUI : SmartUIState
 	{

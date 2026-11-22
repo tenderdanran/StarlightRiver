@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Core.Systems.InoculationSystem;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Core.Systems.InoculationSystem;
 using System.Collections.Generic;
 
-namespace StarlightRiver.Content.Prefixes.Accessory.Relic
+namespace StarLightRiverZhSand.Content.Prefixes.Accessory.Relic
 {
 	internal class Flawless : ModPrefix
 	{

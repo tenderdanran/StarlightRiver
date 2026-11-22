@@ -1,9 +1,9 @@
 using Microsoft.Xna.Framework.Graphics;
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Physics;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Physics;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -12,7 +12,7 @@ using Terraria.GameContent.Bestiary;
 using Terraria.Graphics.Effects;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.NPCs.Moonstone
+namespace StarLightRiverZhSand.Content.NPCs.Moonstone
 {
 	internal class Dreambeast : ModNPC
 	{

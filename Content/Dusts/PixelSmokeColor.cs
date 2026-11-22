@@ -1,6 +1,6 @@
-using StarlightRiver.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
 
-namespace StarlightRiver.Content.Dusts
+namespace StarLightRiverZhSand.Content.Dusts
 {
 	public class PixelSmokeColor : ModDust
 	{

@@ -3,7 +3,7 @@ using System;
 using System.Collections.Generic;
 using Terraria.ID;
 
-namespace StarlightRiver.Core.Systems
+namespace StarLightRiverZhSand.Core.Systems
 {
 	internal class DebugSystem : ModSystem
 	{

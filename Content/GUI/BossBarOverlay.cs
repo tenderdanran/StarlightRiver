@@ -1,10 +1,10 @@
-using StarlightRiver.Core.Loaders.UILoading;
-using StarlightRiver.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
 using System.Collections.Generic;
 using Terraria.UI;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.GUI
+namespace StarLightRiverZhSand.Content.GUI
 {
 	public class BossBarOverlay : SmartUIState
 	{

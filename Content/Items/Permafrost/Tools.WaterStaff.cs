@@ -1,7 +1,7 @@
-using StarlightRiver.Core.Systems.AuroraWaterSystem;
+using StarLightRiverZhSand.Core.Systems.AuroraWaterSystem;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Permafrost
+namespace StarLightRiverZhSand.Content.Items.Permafrost
 {
 	class WaterStaff : ModItem
 	{

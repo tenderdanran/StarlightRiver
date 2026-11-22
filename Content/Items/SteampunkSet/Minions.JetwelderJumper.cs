@@ -1,14 +1,14 @@
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Content.Items.Misc;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Content.Items.Misc;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.Graphics.Effects;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.SteampunkSet
+namespace StarLightRiverZhSand.Content.Items.SteampunkSet
 {
 	public class JetwelderJumper : ModProjectile
 	{

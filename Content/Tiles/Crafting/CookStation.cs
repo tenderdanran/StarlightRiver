@@ -1,13 +1,13 @@
-using StarlightRiver.Content.GUI;
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Items.Utility;
+using StarLightRiverZhSand.Content.GUI;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.Utility;
 using System.Linq;
 using Terraria.DataStructures;
 using Terraria.Enums;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Crafting
+namespace StarLightRiverZhSand.Content.Tiles.Crafting
 {
 	internal class CookStation : ModTile
 	{

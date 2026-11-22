@@ -1,7 +1,7 @@
-using StarlightRiver.Core.Loaders;
+using StarLightRiverZhSand.Core.Loaders;
 using Terraria.Graphics.Shaders;
 
-namespace StarlightRiver.Content.Items.Geomancer
+namespace StarLightRiverZhSand.Content.Items.Geomancer
 {
 	class GeoRainbowDust : ModDust
 	{

@@ -1,12 +1,12 @@
 using ReLogic.Content;
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Items.BaseTypes.Weapons;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes.Weapons;
 using System.Collections.Generic;
 using Terraria.DataStructures;
 using Terraria.GameContent;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Jungle
+namespace StarLightRiverZhSand.Content.Items.Jungle
 {
 	public class Slitherring : SmartAccessory
 	{

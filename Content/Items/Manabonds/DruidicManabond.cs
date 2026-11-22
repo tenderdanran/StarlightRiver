@@ -1,6 +1,6 @@
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Manabonds
+namespace StarLightRiverZhSand.Content.Items.Manabonds
 {
 	internal class DruidicManabond : Manabond
 	{

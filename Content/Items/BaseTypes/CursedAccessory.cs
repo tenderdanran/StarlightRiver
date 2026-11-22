@@ -1,6 +1,6 @@
-using StarlightRiver.Content.Items.Utility;
-using StarlightRiver.Content.Prefixes.Accessory.Cursed;
-using StarlightRiver.Core.Loaders;
+using StarLightRiverZhSand.Content.Items.Utility;
+using StarLightRiverZhSand.Content.Prefixes.Accessory.Cursed;
+using StarLightRiverZhSand.Core.Loaders;
 using System;
 using System.Collections.Generic;
 using Terraria.Audio;
@@ -10,7 +10,7 @@ using Terraria.ID;
 using Terraria.UI;
 using Terraria.Utilities;
 
-namespace StarlightRiver.Content.Items.BaseTypes
+namespace StarLightRiverZhSand.Content.Items.BaseTypes
 {
 	public abstract class CursedAccessory : SmartAccessory
 	{

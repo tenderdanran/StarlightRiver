@@ -1,6 +1,6 @@
-using StarlightRiver.Content.Tiles.Forest;
-using StarlightRiver.Content.Tiles.Palestone;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Tiles.Forest;
+using StarLightRiverZhSand.Content.Tiles.Palestone;
+using StarLightRiverZhSand.Helpers;
 using System;
 using Terraria.DataStructures;
 using Terraria.ID;
@@ -8,7 +8,7 @@ using Terraria.IO;
 using Terraria.WorldBuilding;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	public partial class StarlightWorld : ModSystem
 	{

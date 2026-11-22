@@ -1,6 +1,6 @@
 using Terraria.ID;
 
-namespace StarlightRiver.Helpers
+namespace StarLightRiverZhSand.Helpers
 {
 	public static class BuffHelper
 	{

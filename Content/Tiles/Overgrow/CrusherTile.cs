@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.NPCs.Overgrow;
-using StarlightRiver.Core.Systems;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.NPCs.Overgrow;
+using StarLightRiverZhSand.Core.Systems;
 using System.Linq;
 using Terraria.DataStructures;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Overgrow
+namespace StarLightRiverZhSand.Content.Tiles.Overgrow
 {
 	internal class CrusherTile : ModTile
 	{

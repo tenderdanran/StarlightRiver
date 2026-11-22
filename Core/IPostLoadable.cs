@@ -1,4 +1,4 @@
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	interface IPostLoadable
 	{

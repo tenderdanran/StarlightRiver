@@ -1,7 +1,7 @@
 using ReLogic.Content;
-using StarlightRiver.Content.Packets;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Content.Packets;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
 using System;
 using System.IO;
 using Terraria.DataStructures;
@@ -9,7 +9,7 @@ using Terraria.GameContent;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Bosses.GlassMiniboss
+namespace StarLightRiverZhSand.Content.Bosses.GlassMiniboss
 {
 	class GlassBubble : ModProjectile
 	{

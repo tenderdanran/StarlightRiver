@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Core.Systems;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Core.Systems;
 using Terraria.DataStructures;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Permafrost
+namespace StarLightRiverZhSand.Content.Tiles.Permafrost
 {
 	class AuroraBrick : ModTile
 	{

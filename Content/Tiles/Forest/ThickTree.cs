@@ -1,5 +1,5 @@
-using StarlightRiver.Core.Systems.DummyTileSystem;
-using StarlightRiver.Core.Systems.FoliageLayerSystem;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Core.Systems.FoliageLayerSystem;
 using System;
 using Terraria.DataStructures;
 using Terraria.Enums;
@@ -7,7 +7,7 @@ using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ObjectData;
 
-namespace StarlightRiver.Content.Tiles.Forest
+namespace StarLightRiverZhSand.Content.Tiles.Forest
 {
 	internal class ThickTree : DummyTile
 	{

@@ -54,7 +54,7 @@ using System.Runtime.CompilerServices;
 using FNLfloat = System.Single;
 //using FNLfloat = System.Double;
 
-namespace StarlightRiver.Content.Noise
+namespace StarLightRiverZhSand.Content.Noise
 {
 	public class FastNoiseLite
 	{

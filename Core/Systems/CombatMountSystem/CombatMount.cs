@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Prefixes.CombatMountPrefixes;
+using StarLightRiverZhSand.Content.Prefixes.CombatMountPrefixes;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.Utilities;
 
-namespace StarlightRiver.Core.Systems.CombatMountSystem
+namespace StarLightRiverZhSand.Core.Systems.CombatMountSystem
 {
 	public abstract class CombatMount
 	{

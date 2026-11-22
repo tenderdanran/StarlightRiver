@@ -1,4 +1,4 @@
-using StarlightRiver.Content.Dusts;
+using StarLightRiverZhSand.Content.Dusts;
 using System.Collections.Generic;
 using Terraria.Audio;
 using Terraria.DataStructures;
@@ -6,7 +6,7 @@ using Terraria.GameContent;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Vitric
+namespace StarLightRiverZhSand.Content.Items.Vitric
 {
 	public class MagmaArrow : ModItem
 	{

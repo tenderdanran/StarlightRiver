@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Core.Loaders.TileLoading;
-using StarlightRiver.Core.Systems;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Core.Loaders.TileLoading;
+using StarLightRiverZhSand.Core.Systems;
 
-namespace StarlightRiver.Content.Tiles.Vitric
+namespace StarLightRiverZhSand.Content.Tiles.Vitric
 {
 	internal class VitricLargeFountain : QuickFountain
 	{

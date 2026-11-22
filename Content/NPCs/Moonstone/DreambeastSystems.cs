@@ -1,11 +1,11 @@
 using NetEasy;
 using ReLogic.Utilities;
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Content.Buffs;
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Items.Misc;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.MetaballSystem;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Content.Buffs;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.Misc;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.MetaballSystem;
 using System;
 using System.Linq;
 using Terraria.Audio;
@@ -13,7 +13,7 @@ using Terraria.DataStructures;
 using Terraria.Graphics.Effects;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.NPCs.Moonstone
+namespace StarLightRiverZhSand.Content.NPCs.Moonstone
 {
 	internal class DreamBeastDrawSystem : ModSystem
 	{

@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.LightingSystem;
-using StarlightRiver.Core.Systems.MetaballSystem;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.LightingSystem;
+using StarLightRiverZhSand.Core.Systems.MetaballSystem;
 using System;
 
-namespace StarlightRiver.Content.Metaballs
+namespace StarLightRiverZhSand.Content.Metaballs
 {
 	internal class BloodMetaballs : MetaballActor
 	{

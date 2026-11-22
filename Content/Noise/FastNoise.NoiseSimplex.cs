@@ -4,7 +4,7 @@
 using System;
 using DECIMAL = System.Single;//using FN_DECIMAL = System.Double;
 
-namespace StarlightRiver.Noise
+namespace StarLightRiverZhSand.Noise
 {
 	public partial class FastNoise
 	{

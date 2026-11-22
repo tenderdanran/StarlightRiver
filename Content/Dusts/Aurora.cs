@@ -1,8 +1,8 @@
-using StarlightRiver.Content.NPCs.Actors;
-using StarlightRiver.Core.Loaders;
+using StarLightRiverZhSand.Content.NPCs.Actors;
+using StarLightRiverZhSand.Core.Loaders;
 using System;
 
-namespace StarlightRiver.Content.Dusts
+namespace StarLightRiverZhSand.Content.Dusts
 {
 	class Aurora : ModDust
 	{

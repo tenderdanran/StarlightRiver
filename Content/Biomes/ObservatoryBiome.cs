@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Abilities.Hint;
-using StarlightRiver.Content.Backgrounds;
-using StarlightRiver.Content.Bestiary;
-using StarlightRiver.Content.Events;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.LightingSystem;
-using StarlightRiver.Core.Systems.ScreenTargetSystem;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Abilities.Hint;
+using StarLightRiverZhSand.Content.Backgrounds;
+using StarLightRiverZhSand.Content.Bestiary;
+using StarLightRiverZhSand.Content.Events;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.LightingSystem;
+using StarLightRiverZhSand.Core.Systems.ScreenTargetSystem;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -15,7 +15,7 @@ using System.Threading.Tasks;
 using Terraria.Graphics.Effects;
 using Terraria.ModLoader.IO;
 
-namespace StarlightRiver.Content.Biomes
+namespace StarLightRiverZhSand.Content.Biomes
 {
 	internal class ObservatoryBiome : ModBiome
 	{

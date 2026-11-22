@@ -1,19 +1,19 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Packets;
-using StarlightRiver.Content.Tiles.Vitric.Temple.GearPuzzle;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems;
-using StarlightRiver.Core.Systems.DummyTileSystem;
-using StarlightRiver.Core.Systems.PixelationSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Packets;
+using StarLightRiverZhSand.Content.Tiles.Vitric.Temple.GearPuzzle;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.IO;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles.Vitric.Temple.LightPuzzle
+namespace StarLightRiverZhSand.Content.Tiles.Vitric.Temple.LightPuzzle
 {
 	class Reflector : DummyTile
 	{

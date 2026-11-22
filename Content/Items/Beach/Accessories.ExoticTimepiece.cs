@@ -1,9 +1,9 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Items.Magnet;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.Magnet;
 using System.Collections.Generic;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Beach
+namespace StarLightRiverZhSand.Content.Items.Beach
 {
 	public class ExoticTimepiece : SmartAccessory
 	{

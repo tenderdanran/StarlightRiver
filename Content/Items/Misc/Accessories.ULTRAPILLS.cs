@@ -1,12 +1,12 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Items.Gravedigger;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.Gravedigger;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Misc
+namespace StarLightRiverZhSand.Content.Items.Misc
 {
 	public class Ultrapills : CursedAccessory
 	{

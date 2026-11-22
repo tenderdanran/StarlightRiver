@@ -1,5 +1,5 @@
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Content.Items.Moonstone;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Content.Items.Moonstone;
 using System;
 using System.Linq;
 using Terraria;
@@ -12,7 +12,7 @@ using Terraria.ModLoader.IO;
 using Terraria.ObjectData;
 using Terraria.UI;
 
-namespace StarlightRiver.Content.Tiles.Moonstone
+namespace StarLightRiverZhSand.Content.Tiles.Moonstone
 {
 	class MoonstoneMonolith : ModTile
 	{

@@ -1,12 +1,12 @@
-using StarlightRiver.Content.Buffs;
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Core.Systems.ExposureSystem;
+using StarLightRiverZhSand.Content.Buffs;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Core.Systems.ExposureSystem;
 using System.Linq;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.UndergroundTemple
+namespace StarLightRiverZhSand.Content.Items.UndergroundTemple
 {
 	class TempleLensUpgrade : SmartAccessory
 	{

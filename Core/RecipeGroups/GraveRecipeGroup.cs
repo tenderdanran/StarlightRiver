@@ -1,7 +1,7 @@
 using Terraria.ID;
 using Terraria.Localization;
 
-namespace StarlightRiver.Core.RecipeGroups
+namespace StarLightRiverZhSand.Core.RecipeGroups
 {
 	class GraveRecipeGroup : IRecipeGroup
 	{

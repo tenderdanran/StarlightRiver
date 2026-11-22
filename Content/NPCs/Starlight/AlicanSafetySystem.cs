@@ -1,5 +1,5 @@
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Content.Bosses.GlassMiniboss;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Content.Bosses.GlassMiniboss;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 using Terraria.ID;
 using Terraria.ModLoader.IO;
 
-namespace StarlightRiver.Content.NPCs.Starlight
+namespace StarLightRiverZhSand.Content.NPCs.Starlight
 {
 	internal class AlicanSafetySystem : ModSystem
 	{

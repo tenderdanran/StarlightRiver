@@ -1,9 +1,9 @@
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using System;
 using Terraria.GameContent;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Permafrost
+namespace StarLightRiverZhSand.Content.Items.Permafrost
 {
 	class AuroraIceItem : BaseMaterial
 	{

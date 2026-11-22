@@ -1,9 +1,9 @@
 using NetEasy;
-using StarlightRiver.Content.Buffs.Summon;
-using StarlightRiver.Content.Items.BarrierDye;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.BarrierSystem;
-using StarlightRiver.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Content.Buffs.Summon;
+using StarLightRiverZhSand.Content.Items.BarrierDye;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -14,7 +14,7 @@ using Terraria.DataStructures;
 using Terraria.Graphics.Effects;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Haunted
+namespace StarLightRiverZhSand.Content.Items.Haunted
 {
 	public class HauntedDaggerStaff : ModItem
 	{

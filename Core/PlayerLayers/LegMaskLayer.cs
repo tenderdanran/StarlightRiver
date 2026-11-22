@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items;
+using StarLightRiverZhSand.Content.Items;
 using Terraria.DataStructures;
 
-namespace StarlightRiver.Core.PlayerLayers
+namespace StarLightRiverZhSand.Core.PlayerLayers
 {
 	public class LegMaskLayer : PlayerDrawLayer
 	{

@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Items.Vitric;
+using StarLightRiverZhSand.Content.Items.Vitric;
 using System;
 using Terraria.DataStructures;
 using Terraria.Enums;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.SteampunkSet
+namespace StarLightRiverZhSand.Content.Items.SteampunkSet
 {
 	public class Jetwelder : ModItem
 	{

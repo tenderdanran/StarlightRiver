@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 using Terraria.Audio;
 using Terraria.ID;
 
-namespace StarlightRiver.Helpers
+namespace StarLightRiverZhSand.Helpers
 {
 	public static class SoundHelper
 	{

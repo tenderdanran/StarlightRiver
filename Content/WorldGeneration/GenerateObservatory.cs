@@ -1,4 +1,4 @@
-using StarlightRiver.Content.Biomes;
+using StarLightRiverZhSand.Content.Biomes;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -9,7 +9,7 @@ using Terraria.ID;
 using Terraria.IO;
 using Terraria.WorldBuilding;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	public partial class StarlightWorld : ModSystem
 	{

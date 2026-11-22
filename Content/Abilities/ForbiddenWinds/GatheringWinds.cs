@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Abilities.Faewhip;
-using StarlightRiver.Content.Abilities.Infusions;
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Content.Items.Misc;
-using StarlightRiver.Content.Items.UndergroundTemple;
-using StarlightRiver.Content.Tiles.Vitric.Temple;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Abilities.Faewhip;
+using StarLightRiverZhSand.Content.Abilities.Infusions;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Content.Items.Misc;
+using StarLightRiverZhSand.Content.Items.UndergroundTemple;
+using StarLightRiverZhSand.Content.Tiles.Vitric.Temple;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -15,7 +15,7 @@ using Terraria.Audio;
 using Terraria.Graphics.Effects;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Abilities.ForbiddenWinds
+namespace StarLightRiverZhSand.Content.Abilities.ForbiddenWinds
 {
 	internal class GatheringWinds : Dash, IOrderedLoadable
 	{

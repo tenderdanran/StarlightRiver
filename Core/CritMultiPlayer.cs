@@ -1,4 +1,4 @@
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	class CritMultiPlayer : ModPlayer //TODO: Make compatible with new damage type hoo-hah
 	{

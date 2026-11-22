@@ -1,7 +1,7 @@
-using StarlightRiver.Core.Systems.ForegroundSystem;
+using StarLightRiverZhSand.Core.Systems.ForegroundSystem;
 using Terraria.GameContent;
 
-namespace StarlightRiver.Content.Foregrounds
+namespace StarLightRiverZhSand.Content.Foregrounds
 {
 	class CreepyVignette : Foreground
 	{

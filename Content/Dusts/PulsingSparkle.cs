@@ -1,11 +1,11 @@
-using StarlightRiver.Core.Loaders;
+using StarLightRiverZhSand.Core.Loaders;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace StarlightRiver.Content.Dusts
+namespace StarLightRiverZhSand.Content.Dusts
 {
 	internal class PulsingSparkle : ModDust
 	{

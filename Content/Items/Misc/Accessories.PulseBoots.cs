@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Items.SteampunkSet;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.SteampunkSet;
 using System;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Misc
+namespace StarLightRiverZhSand.Content.Items.Misc
 {
 	[AutoloadEquip(EquipType.Shoes)]
 	public class PulseBoots : SmartAccessory

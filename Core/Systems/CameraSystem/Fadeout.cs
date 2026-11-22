@@ -6,7 +6,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace StarlightRiver.Core.Systems.CameraSystem
+namespace StarLightRiverZhSand.Core.Systems.CameraSystem
 {
 	/// <summary>
 	/// Simple system that facilitates drawing a colored fadeout over the entire game. The static opacity

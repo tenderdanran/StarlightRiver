@@ -1,7 +1,7 @@
 using System;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.BuriedArtifacts
+namespace StarLightRiverZhSand.Content.Items.BuriedArtifacts
 {
 	public class WindTotemArtifactItem : ModItem
 	{

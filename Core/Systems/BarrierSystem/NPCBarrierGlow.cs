@@ -1,12 +1,12 @@
 using Microsoft.Xna.Framework.Graphics;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.LightingSystem;
-using StarlightRiver.Core.Systems.ScreenTargetSystem;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.LightingSystem;
+using StarLightRiverZhSand.Core.Systems.ScreenTargetSystem;
 using System;
 using Terraria.Graphics.Effects;
 using Terraria.ID;
 
-namespace StarlightRiver.Core.Systems.BarrierSystem
+namespace StarLightRiverZhSand.Core.Systems.BarrierSystem
 {
 	public class NPCBarrierGlow : ModSystem
 	{

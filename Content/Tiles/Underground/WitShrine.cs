@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Tiles.Underground.WitShrineGames;
-using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Tiles.Underground.WitShrineGames;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
 using System;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles.Underground
+namespace StarLightRiverZhSand.Content.Tiles.Underground
 {
 	class WitShrine : DummyTile
 	{

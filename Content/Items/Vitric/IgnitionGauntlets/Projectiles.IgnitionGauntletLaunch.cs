@@ -1,9 +1,9 @@
-using StarlightRiver.Core.Loaders;
+using StarLightRiverZhSand.Core.Loaders;
 using System;
 using Terraria.Graphics.Effects;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Vitric.IgnitionGauntlets
+namespace StarLightRiverZhSand.Content.Items.Vitric.IgnitionGauntlets
 {
 	public class IgnitionGauntletLaunch : ModProjectile
 	{

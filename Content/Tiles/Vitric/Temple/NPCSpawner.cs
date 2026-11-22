@@ -1,14 +1,14 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Abilities.ForbiddenWinds;
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.NPCs.Vitric.Gauntlet;
-using StarlightRiver.Core.Systems;
-using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Abilities.ForbiddenWinds;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.NPCs.Vitric.Gauntlet;
+using StarLightRiverZhSand.Core.Systems;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
 using System;
 using System.Linq;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles.Vitric.Temple
+namespace StarLightRiverZhSand.Content.Tiles.Vitric.Temple
 {
 	internal class NPCSpawner : DummyTile
 	{

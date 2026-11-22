@@ -1,6 +1,6 @@
 using System;
 
-namespace StarlightRiver.Content.Dusts
+namespace StarLightRiverZhSand.Content.Dusts
 {
 	internal class BioLumen : ModDust
 	{

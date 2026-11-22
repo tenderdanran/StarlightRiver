@@ -1,4 +1,4 @@
-namespace StarlightRiver.Core.Loaders
+namespace StarLightRiverZhSand.Core.Loaders
 {
 	class MiscDetourLoader : IOrderedLoadable
 	{

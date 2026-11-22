@@ -1,9 +1,9 @@
-using StarlightRiver.Core.Loaders;
+using StarLightRiverZhSand.Core.Loaders;
 using System;
 using System.IO;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Bosses.VitricBoss
+namespace StarLightRiverZhSand.Content.Bosses.VitricBoss
 {
 	class FinalLaser : ModProjectile
 	{

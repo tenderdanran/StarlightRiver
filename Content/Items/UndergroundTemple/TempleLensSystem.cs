@@ -1,9 +1,9 @@
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.ScreenTargetSystem;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.ScreenTargetSystem;
 using System.Linq;
 using Terraria.Graphics.Effects;
 
-namespace StarlightRiver.Content.Items.UndergroundTemple
+namespace StarLightRiverZhSand.Content.Items.UndergroundTemple
 {
 	public class TempleLensSystem : IOrderedLoadable
 	{

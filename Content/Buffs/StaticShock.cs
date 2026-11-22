@@ -1,7 +1,7 @@
 using System;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Buffs
+namespace StarLightRiverZhSand.Content.Buffs
 {
 	public class StaticShock : SmartBuff
 	{

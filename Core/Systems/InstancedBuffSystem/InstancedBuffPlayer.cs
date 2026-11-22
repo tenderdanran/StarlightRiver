@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
 
-namespace StarlightRiver.Core.Systems.InstancedBuffSystem
+namespace StarLightRiverZhSand.Core.Systems.InstancedBuffSystem
 {
 	internal class InstancedBuffPlayer : ModPlayer
 	{

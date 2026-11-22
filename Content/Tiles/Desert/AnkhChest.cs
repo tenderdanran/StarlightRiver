@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Core.Systems.DummyTileSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Helpers;
 using Terraria.Audio;
 using Terraria.DataStructures;
 using Terraria.Enums;
@@ -10,7 +10,7 @@ using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ObjectData;
 
-namespace StarlightRiver.Content.Tiles.Desert
+namespace StarLightRiverZhSand.Content.Tiles.Desert
 {
 	public class AnkhChest : DummyTile
 	{

@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items.SteampunkSet;
+using StarLightRiverZhSand.Content.Items.SteampunkSet;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.BuriedArtifacts
+namespace StarLightRiverZhSand.Content.Items.BuriedArtifacts
 {
 	public class ExoticGeodeArtifactItem : ModItem
 	{

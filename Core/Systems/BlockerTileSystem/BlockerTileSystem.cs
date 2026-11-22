@@ -1,9 +1,9 @@
-using StarlightRiver.Core.Loaders.TileLoading;
+using StarLightRiverZhSand.Core.Loaders.TileLoading;
 using System;
 using System.Collections.Generic;
 using Terraria.ID;
 
-namespace StarlightRiver.Core.Systems.BlockerTileSystem
+namespace StarLightRiverZhSand.Core.Systems.BlockerTileSystem
 {
 	internal class BlockerTileSystem : ModSystem
 	{

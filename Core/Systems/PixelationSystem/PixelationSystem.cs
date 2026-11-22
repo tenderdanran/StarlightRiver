@@ -1,5 +1,5 @@
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.ScreenTargetSystem;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.ScreenTargetSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -8,7 +8,7 @@ using Terraria.Graphics.Effects;
 // Modified from https://github.com/OliHeamon/TidesOfTime/tree/master/Common/Rendering
 // Shader credit to https://github.com/OliHeamon/TidesOfTime/blob/master/Assets/Effects/PaletteCorrection.fx
 
-namespace StarlightRiver.Core.Systems.PixelationSystem
+namespace StarLightRiverZhSand.Core.Systems.PixelationSystem
 {
 	public class PixelationSystem : ModSystem
 	{

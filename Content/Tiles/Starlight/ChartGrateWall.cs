@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using Terraria.Graphics;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles.Starlight
+namespace StarLightRiverZhSand.Content.Tiles.Starlight
 {
 	class ChartGrateWall : ModWall
 	{

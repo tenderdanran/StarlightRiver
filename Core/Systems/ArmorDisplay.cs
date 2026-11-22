@@ -10,7 +10,7 @@ using System.Threading;
 using System.Threading.Tasks;
 using Terraria.WorldBuilding;
 
-namespace StarlightRiver.Core.Systems
+namespace StarLightRiverZhSand.Core.Systems
 {
 	/*internal class ArmorDisplay : GlobalNPC
 	{

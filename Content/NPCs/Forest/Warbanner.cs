@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Buffs;
-using StarlightRiver.Content.Physics;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.PixelationSystem;
-using StarlightRiver.Core.VerletGenerators;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Buffs;
+using StarLightRiverZhSand.Content.Physics;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Core.VerletGenerators;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -12,7 +12,7 @@ using Terraria.GameContent.Bestiary;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.NPCs.Forest
+namespace StarLightRiverZhSand.Content.NPCs.Forest
 {
 	class Warbanner : ModNPC
 	{

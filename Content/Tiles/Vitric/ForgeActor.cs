@@ -1,12 +1,12 @@
-using StarlightRiver.Core.Systems.CutawaySystem;
-using StarlightRiver.Core.Systems.DummyTileSystem;
-using StarlightRiver.Core.Systems.LightingSystem;
+using StarLightRiverZhSand.Core.Systems.CutawaySystem;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Core.Systems.LightingSystem;
 using System;
 using System.Collections.Generic;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Vitric
+namespace StarLightRiverZhSand.Content.Tiles.Vitric
 {
 	class ForgeActor : DummyTile
 	{

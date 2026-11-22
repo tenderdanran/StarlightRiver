@@ -1,12 +1,12 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Configs;
-using StarlightRiver.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Configs;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
 using System;
 using System.Collections.Generic;
 using Terraria.UI;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.GUI
+namespace StarLightRiverZhSand.Content.GUI
 {
 	public class AbilityInventory : SmartUIState
 	{

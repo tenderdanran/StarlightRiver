@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Items.Underground;
-using StarlightRiver.Content.NPCs.BaseTypes;
+using StarLightRiverZhSand.Content.Items.Underground;
+using StarLightRiverZhSand.Content.NPCs.BaseTypes;
 using Terraria.GameContent.Bestiary;
 using Terraria.GameContent.ItemDropRules;
 using Terraria.Graphics.Light;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.NPCs.Underground
+namespace StarLightRiverZhSand.Content.NPCs.Underground
 {
 	internal class GloomSlime : Swarmer
 	{

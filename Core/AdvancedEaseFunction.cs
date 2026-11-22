@@ -1,8 +1,8 @@
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	public abstract class AdvancedEaseFunction
 	{

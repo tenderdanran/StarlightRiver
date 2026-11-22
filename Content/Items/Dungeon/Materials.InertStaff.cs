@@ -1,6 +1,6 @@
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Dungeon
+namespace StarLightRiverZhSand.Content.Items.Dungeon
 {
 	class InertStaff : ModItem
 	{

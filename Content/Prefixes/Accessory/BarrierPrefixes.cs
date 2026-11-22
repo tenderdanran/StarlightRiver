@@ -1,7 +1,7 @@
-using StarlightRiver.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
 using System.Collections.Generic;
 
-namespace StarlightRiver.Content.Prefixes.Accessory
+namespace StarLightRiverZhSand.Content.Prefixes.Accessory
 {
 	internal abstract class BarrierPrefix : ModPrefix
 	{

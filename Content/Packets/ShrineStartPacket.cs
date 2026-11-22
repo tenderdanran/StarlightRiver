@@ -1,5 +1,5 @@
 using NetEasy;
-using StarlightRiver.Content.Tiles.Underground;
+using StarLightRiverZhSand.Content.Tiles.Underground;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -7,7 +7,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Packets
+namespace StarLightRiverZhSand.Content.Packets
 {
 	/// <summary>
 	/// generalized packet for starting a shrine trial. should only be processed by a server or singleplayer client.

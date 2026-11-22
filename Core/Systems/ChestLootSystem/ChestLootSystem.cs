@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Tiles.Desert;
-using StarlightRiver.Content.Tiles.Misc;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Tiles.Desert;
+using StarLightRiverZhSand.Content.Tiles.Misc;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -9,7 +9,7 @@ using System.Reflection;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Core.Systems.ChestLootSystem
+namespace StarLightRiverZhSand.Core.Systems.ChestLootSystem
 {
 	public class ChestLootSystem : IPostLoadable
 	{

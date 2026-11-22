@@ -1,5 +1,5 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Buffs;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Buffs;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.Audio;
@@ -8,7 +8,7 @@ using Terraria.ID;
 using Terraria.ModLoader.Utilities;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.NPCs.Misc
+namespace StarLightRiverZhSand.Content.NPCs.Misc
 {
 	class Fogbinder : ModNPC
 	{

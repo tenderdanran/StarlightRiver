@@ -1,7 +1,7 @@
-using StarlightRiver.Core.DrawingRigs;
-using StarlightRiver.Core.Systems.DummyTileSystem;
-using StarlightRiver.Core.Systems.FoliageLayerSystem;
-using StarlightRiver.Core.Systems.LightingSystem;
+using StarLightRiverZhSand.Core.DrawingRigs;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Core.Systems.FoliageLayerSystem;
+using StarLightRiverZhSand.Core.Systems.LightingSystem;
 using System;
 using System.IO;
 using System.Text.Json;
@@ -11,7 +11,7 @@ using Terraria.ID;
 using Terraria.ObjectData;
 using Terraria.Utilities;
 
-namespace StarlightRiver.Content.Tiles.Forest
+namespace StarLightRiverZhSand.Content.Tiles.Forest
 {
 	internal class RiggedTree : DummyTile
 	{

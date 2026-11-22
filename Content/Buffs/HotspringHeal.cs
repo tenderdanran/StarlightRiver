@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Abilities;
+using StarLightRiverZhSand.Content.Abilities;
 using System.Linq;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Buffs
+namespace StarLightRiverZhSand.Content.Buffs
 {
 	class HotspringHeal : ModBuff
 	{

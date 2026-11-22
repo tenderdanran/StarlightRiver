@@ -2,7 +2,7 @@ using System;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Forest
+namespace StarLightRiverZhSand.Content.Items.Forest
 {
 	class MonkSpade : ModItem
 	{

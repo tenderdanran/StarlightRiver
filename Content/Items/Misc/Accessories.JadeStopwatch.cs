@@ -1,5 +1,5 @@
 using NetEasy;
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -8,7 +8,7 @@ using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader.IO;
 
-namespace StarlightRiver.Content.Items.Misc
+namespace StarLightRiverZhSand.Content.Items.Misc
 {
 	internal class JadeStopwatch : SmartAccessory
 	{

@@ -1,4 +1,4 @@
-namespace StarlightRiver.Content.Items.Starwood
+namespace StarLightRiverZhSand.Content.Items.Starwood
 {
 	public abstract class StarwoodItem : ModItem
 	{

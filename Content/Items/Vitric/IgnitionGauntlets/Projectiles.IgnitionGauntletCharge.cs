@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Vitric.IgnitionGauntlets
+namespace StarLightRiverZhSand.Content.Items.Vitric.IgnitionGauntlets
 {
 	public class IgnitionGauntletCharge : ModProjectile
 	{

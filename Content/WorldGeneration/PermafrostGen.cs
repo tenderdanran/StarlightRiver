@@ -1,7 +1,7 @@
 using log4net.Repository.Hierarchy;
-using StarlightRiver.Content.Tiles.Permafrost;
-using StarlightRiver.Core.Systems.AuroraWaterSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Tiles.Permafrost;
+using StarLightRiverZhSand.Core.Systems.AuroraWaterSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Linq;
 using Terraria.DataStructures;
@@ -9,7 +9,7 @@ using Terraria.ID;
 using Terraria.IO;
 using Terraria.WorldBuilding;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	public partial class StarlightWorld : ModSystem
 	{

@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
 
-namespace StarlightRiver.Content.Items.BaseTypes
+namespace StarLightRiverZhSand.Content.Items.BaseTypes
 {
 	public abstract class SmartAccessory : ModItem
 	{

@@ -1,9 +1,9 @@
-using StarlightRiver.Core.Systems;
-using StarlightRiver.Core.Systems.CombatMountSystem;
+using StarLightRiverZhSand.Core.Systems;
+using StarLightRiverZhSand.Core.Systems.CombatMountSystem;
 using System;
 using System.Linq;
 
-namespace StarlightRiver.Content.Items.Example
+namespace StarLightRiverZhSand.Content.Items.Example
 {
 	internal class ExampleCombatMount : CombatMount
 	{

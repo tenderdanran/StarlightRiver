@@ -2,7 +2,7 @@ using NetEasy;
 using System;
 using Terraria.DataStructures;
 
-namespace StarlightRiver.Content.Packets
+namespace StarLightRiverZhSand.Content.Packets
 {
 	[Serializable]
 	public class SpawnNPC : Module

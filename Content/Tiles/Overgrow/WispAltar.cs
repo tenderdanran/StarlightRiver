@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Core.Systems;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Core.Systems;
 using Terraria.ID;
 using Terraria.ObjectData;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Overgrow
+namespace StarLightRiverZhSand.Content.Tiles.Overgrow
 {
 	class WispAltarL : ModTile
 	{

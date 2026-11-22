@@ -1,8 +1,8 @@
-using StarlightRiver.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
 using System;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Bosses.SquidBoss
+namespace StarLightRiverZhSand.Content.Bosses.SquidBoss
 {
 	class SpewBlob : ModProjectile
 	{

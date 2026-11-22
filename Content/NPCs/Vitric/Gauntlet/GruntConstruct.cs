@@ -1,5 +1,5 @@
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Linq;
 using Terraria.Audio;
@@ -8,7 +8,7 @@ using Terraria.GameContent.Bestiary;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.NPCs.Vitric.Gauntlet
+namespace StarLightRiverZhSand.Content.NPCs.Vitric.Gauntlet
 {
 	internal class GruntConstruct : VitricConstructNPC
 	{

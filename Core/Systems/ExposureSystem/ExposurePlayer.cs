@@ -1,4 +1,4 @@
-namespace StarlightRiver.Core.Systems.ExposureSystem
+namespace StarLightRiverZhSand.Core.Systems.ExposureSystem
 {
 	public class ExposurePlayer : ModPlayer
 	{

@@ -1,6 +1,6 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Foregrounds;
-using StarlightRiver.Content.Items.EvilBiomes;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Foregrounds;
+using StarLightRiverZhSand.Content.Items.EvilBiomes;
 using System;
 using Terraria.Audio;
 using Terraria.DataStructures;
@@ -10,7 +10,7 @@ using Terraria.ID;
 using Terraria.ModLoader.Utilities;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.NPCs.Corruption
+namespace StarLightRiverZhSand.Content.NPCs.Corruption
 {
 	class Dweller : ModNPC
 	{

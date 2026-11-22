@@ -1,9 +1,9 @@
 using ReLogic.Content;
-using StarlightRiver.Content.Bosses.SquidBoss;
+using StarLightRiverZhSand.Content.Bosses.SquidBoss;
 using System;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Menus
+namespace StarLightRiverZhSand.Content.Menus
 {
 	internal class SquidMenu : ModMenu
 	{

@@ -1,10 +1,10 @@
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using Terraria.GameContent;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.SteampunkSet
+namespace StarLightRiverZhSand.Content.Items.SteampunkSet
 {
 	public class CogAmmoItem : ModItem
 	{

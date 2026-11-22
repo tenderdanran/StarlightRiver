@@ -2,7 +2,7 @@ using System;
 using System.IO;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.NPCs.Vitric.Gauntlet
+namespace StarLightRiverZhSand.Content.NPCs.Vitric.Gauntlet
 {
 	internal class GauntletSpawner : ConstructSpawner
 	{

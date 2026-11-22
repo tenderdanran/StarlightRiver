@@ -3,7 +3,7 @@ using Terraria.GameContent.UI;
 using Terraria.ID;
 using Terraria.ModLoader.IO;
 
-namespace StarlightRiver.Content.Items.Utility
+namespace StarLightRiverZhSand.Content.Items.Utility
 {
 	class ArmorBag : ModItem
 	{

@@ -1,4 +1,4 @@
-namespace StarlightRiver.Content.Physics
+namespace StarLightRiverZhSand.Content.Physics
 {
 	public class RopeSegment
 	{

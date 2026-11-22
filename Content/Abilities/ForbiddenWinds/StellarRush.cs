@@ -1,15 +1,15 @@
-using StarlightRiver.Content.Abilities.Infusions;
-using StarlightRiver.Content.Items.Misc;
-using StarlightRiver.Content.Tiles.Vitric.Temple;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Abilities.Infusions;
+using StarLightRiverZhSand.Content.Items.Misc;
+using StarLightRiverZhSand.Content.Tiles.Vitric.Temple;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using Terraria.Graphics.Effects;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Abilities.ForbiddenWinds
+namespace StarLightRiverZhSand.Content.Abilities.ForbiddenWinds
 {
 	class StellarRush : Dash, IOrderedLoadable
 	{

@@ -1,7 +1,7 @@
 using Microsoft.CodeAnalysis;
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Core.Systems.CutsceneSystem;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Core.Systems.CutsceneSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -9,7 +9,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Terraria.DataStructures;
 
-namespace StarlightRiver.Content.Tiles.Starlight
+namespace StarLightRiverZhSand.Content.Tiles.Starlight
 {
 	internal class StarlightPylonActivateCutsceneTrigger : GlobalNPC
 	{

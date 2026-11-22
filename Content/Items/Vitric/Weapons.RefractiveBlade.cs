@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Buffs;
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.ExposureSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Buffs;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.ExposureSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -12,7 +12,7 @@ using Terraria.Graphics.Effects;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Vitric
+namespace StarLightRiverZhSand.Content.Items.Vitric
 {
 	public class RefractiveBlade : ModItem
 	{

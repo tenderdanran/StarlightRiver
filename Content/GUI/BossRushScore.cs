@@ -1,10 +1,10 @@
-using StarlightRiver.Core.Loaders.UILoading;
-using StarlightRiver.Core.Systems.BossRushSystem;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Core.Systems.BossRushSystem;
 using System.Collections.Generic;
 using Terraria.GameContent.UI.Elements;
 using Terraria.UI;
 
-namespace StarlightRiver.Content.GUI
+namespace StarLightRiverZhSand.Content.GUI
 {
 	internal class BossRushScore : SmartUIState
 	{

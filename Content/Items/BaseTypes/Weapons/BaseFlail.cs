@@ -3,7 +3,7 @@ using System.IO;
 using Terraria.Audio;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.BaseTypes.Weapons
+namespace StarLightRiverZhSand.Content.Items.BaseTypes.Weapons
 {
 	public abstract class BaseFlailItem : ModItem
 	{

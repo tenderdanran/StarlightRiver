@@ -1,13 +1,13 @@
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Tiles.BaseTypes;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Tiles.BaseTypes;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace StarlightRiver.Content.Tiles.Permafrost
+namespace StarLightRiverZhSand.Content.Tiles.Permafrost
 {
 	internal class AuroraPylon : ProximityActivatedPylon
 	{

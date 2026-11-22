@@ -1,12 +1,12 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems;
-using StarlightRiver.Core.Systems.DummyTileSystem;
-using StarlightRiver.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
 using System;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles.Vitric.Temple.LightPuzzle
+namespace StarLightRiverZhSand.Content.Tiles.Vitric.Temple.LightPuzzle
 {
 	class Lens : Reflector
 	{

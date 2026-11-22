@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Items.Misc;
-using StarlightRiver.Content.Items.SteampunkSet;
-using StarlightRiver.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.Misc;
+using StarLightRiverZhSand.Content.Items.SteampunkSet;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
 using System;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Misc
+namespace StarLightRiverZhSand.Content.Items.Misc
 {
 	public class Ironheart : SmartAccessory
 	{
@@ -104,7 +104,7 @@ namespace StarlightRiver.Content.Items.Misc
 	}
 }
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	public partial class StarlightPlayer : ModPlayer
 	{

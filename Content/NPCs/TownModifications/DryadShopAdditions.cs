@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Items.Misc;
-using StarlightRiver.Content.Tiles.Forest;
+using StarLightRiverZhSand.Content.Items.Misc;
+using StarLightRiverZhSand.Content.Tiles.Forest;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.NPCs.TownModifications
+namespace StarLightRiverZhSand.Content.NPCs.TownModifications
 {
 	class DryadShopAdditions : GlobalNPC
 	{

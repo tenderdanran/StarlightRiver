@@ -1,10 +1,10 @@
 using NetEasy;
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using System;
 using System.Linq;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles.Underground
+namespace StarLightRiverZhSand.Content.Tiles.Underground
 {
 	class EvasionShrineBiome : ModBiome
 	{

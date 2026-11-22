@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Food
+namespace StarLightRiverZhSand.Content.Items.Food
 {
 	internal class FoodBuffHandler : ModPlayer
 	{

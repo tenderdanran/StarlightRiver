@@ -5,7 +5,7 @@ using System.Text.Json;
 using System.Text.RegularExpressions;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Abilities.Hint
+namespace StarLightRiverZhSand.Content.Abilities.Hint
 {
 	internal class HintLoader : ModSystem
 	{

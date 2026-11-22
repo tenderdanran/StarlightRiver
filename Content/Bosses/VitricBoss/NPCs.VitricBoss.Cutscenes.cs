@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Foregrounds;
-using StarlightRiver.Content.GUI;
-using StarlightRiver.Core.Loaders.UILoading;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Foregrounds;
+using StarLightRiverZhSand.Content.GUI;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -11,7 +11,7 @@ using Terraria.Graphics.Effects;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Bosses.VitricBoss
+namespace StarLightRiverZhSand.Content.Bosses.VitricBoss
 {
 	public sealed partial class VitricBoss : ModNPC
 	{

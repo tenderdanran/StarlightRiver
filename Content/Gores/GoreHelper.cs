@@ -1,7 +1,7 @@
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Gores
+namespace StarLightRiverZhSand.Content.Gores
 {
 	public abstract class QuickDrop : ModGore
 	{

@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Items.Vitric;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.Vitric;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Misc
+namespace StarLightRiverZhSand.Content.Items.Misc
 {
 	public class StaminaRing : SmartAccessory
 	{

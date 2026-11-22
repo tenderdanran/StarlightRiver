@@ -1,5 +1,5 @@
 using ReLogic.Content;
-using StarlightRiver.Content.Items.BaseTypes.Weapons;
+using StarLightRiverZhSand.Content.Items.BaseTypes.Weapons;
 using System.Collections.Generic;
 using System.Linq;
 using System.Reflection.Metadata;
@@ -8,7 +8,7 @@ using Terraria.DataStructures;
 using Terraria.GameContent.Creative;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.BuriedArtifacts
+namespace StarLightRiverZhSand.Content.Items.BuriedArtifacts
 {
 	public class ArchaeologistsWhip : ModItem
 	{

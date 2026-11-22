@@ -1,6 +1,6 @@
-using StarlightRiver.Content.Tiles.Vitric;
-using StarlightRiver.Core.Systems.DummyTileSystem;
-using StarlightRiver.Core.Systems.LightingSystem;
+using StarLightRiverZhSand.Content.Tiles.Vitric;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Core.Systems.LightingSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -8,7 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles.Starlight
+namespace StarLightRiverZhSand.Content.Tiles.Starlight
 {
 	internal class ObservatoryDoodad : DummyTile
 	{

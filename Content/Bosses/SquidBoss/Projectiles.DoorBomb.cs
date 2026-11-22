@@ -2,7 +2,7 @@ using System;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Bosses.SquidBoss
+namespace StarLightRiverZhSand.Content.Bosses.SquidBoss
 {
 	class DoorBomb : InteractiveProjectile
 	{

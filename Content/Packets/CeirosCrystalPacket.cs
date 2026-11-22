@@ -1,14 +1,14 @@
 using NetEasy;
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Bosses.VitricBoss;
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Bosses.VitricBoss;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
 using System;
 using Terraria.ID;
-using static StarlightRiver.Content.Bosses.VitricBoss.VitricBoss;
+using static StarLightRiverZhSand.Content.Bosses.VitricBoss.VitricBoss;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Packets
+namespace StarLightRiverZhSand.Content.Packets
 {
 	[Serializable]
 	public class CeirosCrystal : Module

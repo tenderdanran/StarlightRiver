@@ -1,12 +1,12 @@
 using Mono.Cecil.Cil;
 using MonoMod.Cil;
-using StarlightRiver.Content.Abilities.Hint;
-using StarlightRiver.Content.CustomHooks;
+using StarLightRiverZhSand.Content.Abilities.Hint;
+using StarLightRiverZhSand.Content.CustomHooks;
 using System;
 using System.Reflection;
 using Terraria.GameInput;
 
-namespace StarlightRiver.Core.Systems.BarrierSystem
+namespace StarLightRiverZhSand.Core.Systems.BarrierSystem
 {
 	class BarrierInterfaceSystem : ModSystem
 	{

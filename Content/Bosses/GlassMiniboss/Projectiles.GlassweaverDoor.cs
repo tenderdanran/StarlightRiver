@@ -1,8 +1,8 @@
-using StarlightRiver.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
 using System.Linq;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Bosses.GlassMiniboss
+namespace StarLightRiverZhSand.Content.Bosses.GlassMiniboss
 {
 	class GlassweaverDoor : ModProjectile
 	{

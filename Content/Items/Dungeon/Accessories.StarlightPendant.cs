@@ -1,9 +1,9 @@
-using StarlightRiver.Content.Items.Vitric;
-using StarlightRiver.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Content.Items.Vitric;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
 using System.Collections.Generic;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Dungeon
+namespace StarLightRiverZhSand.Content.Items.Dungeon
 {
 	public class StarlightPendant : ModItem
 	{

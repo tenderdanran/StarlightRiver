@@ -1,13 +1,13 @@
 using Microsoft.Xna.Framework.Graphics;
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Helpers;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.Graphics.Effects;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.NPCs.Vitric.Gauntlet
+namespace StarLightRiverZhSand.Content.NPCs.Vitric.Gauntlet
 {
 	public class ConstructSpawner : ModProjectile
 	{

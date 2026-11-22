@@ -1,15 +1,15 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Abilities.ForbiddenWinds;
-using StarlightRiver.Content.Abilities.Hint;
-using StarlightRiver.Content.GUI;
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Tiles.Overgrow;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Loaders.UILoading;
-using StarlightRiver.Core.Systems;
-using StarlightRiver.Core.Systems.DummyTileSystem;
-using StarlightRiver.Core.Systems.PixelationSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Abilities.ForbiddenWinds;
+using StarLightRiverZhSand.Content.Abilities.Hint;
+using StarLightRiverZhSand.Content.GUI;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Tiles.Overgrow;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Core.Systems;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using Terraria.Audio;
@@ -17,7 +17,7 @@ using Terraria.Graphics.Effects;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Pickups
+namespace StarLightRiverZhSand.Content.Pickups
 {
 	internal class ForbiddenWindsPickup : AbilityPickup, IDrawPrimitive
 	{

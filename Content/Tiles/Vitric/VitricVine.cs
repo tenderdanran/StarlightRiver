@@ -1,7 +1,7 @@
-using StarlightRiver.Core.Loaders.TileLoading;
+using StarLightRiverZhSand.Core.Loaders.TileLoading;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Vitric
+namespace StarLightRiverZhSand.Content.Tiles.Vitric
 {
 	internal class VitricVine : ModVine
 	{

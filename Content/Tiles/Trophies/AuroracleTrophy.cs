@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using System;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Trophies
+namespace StarLightRiverZhSand.Content.Tiles.Trophies
 {
 	class AuroracleTrophy : ModTile
 	{

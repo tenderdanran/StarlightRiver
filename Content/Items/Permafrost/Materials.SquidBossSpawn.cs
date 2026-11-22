@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Bosses.SquidBoss;
+using StarLightRiverZhSand.Content.Bosses.SquidBoss;
 using System.Linq;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Permafrost
+namespace StarLightRiverZhSand.Content.Items.Permafrost
 {
 	public class SquidBossSpawn : ModItem
 	{

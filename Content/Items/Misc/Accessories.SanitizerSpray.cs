@@ -1,9 +1,9 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Helpers;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace StarlightRiver.Content.Items.Misc
+namespace StarLightRiverZhSand.Content.Items.Misc
 {
 	public class SanitizerSpray : SmartAccessory
 	{

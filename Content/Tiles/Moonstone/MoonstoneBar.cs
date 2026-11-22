@@ -1,6 +1,6 @@
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Moonstone
+namespace StarLightRiverZhSand.Content.Tiles.Moonstone
 {
 	public class MoonstoneBar : ModTile
 	{

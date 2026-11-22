@@ -1,7 +1,7 @@
 using System;
 using System.Numerics;
 
-namespace StarlightRiver.Helpers
+namespace StarLightRiverZhSand.Helpers
 {
 	public static class StarlightMathHelper
 	{

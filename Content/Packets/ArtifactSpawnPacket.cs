@@ -1,11 +1,11 @@
 using NetEasy;
-using StarlightRiver.Content.Archaeology;
+using StarLightRiverZhSand.Content.Archaeology;
 using System;
 using System.Linq;
 using Terraria.DataStructures;
 using static Terraria.ModLoader.PlayerDrawLayer;
 
-namespace StarlightRiver.Content.Packets
+namespace StarLightRiverZhSand.Content.Packets
 {
 	/// <summary>
 	/// Sent from server to clients

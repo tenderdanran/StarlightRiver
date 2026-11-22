@@ -1,8 +1,8 @@
-using StarlightRiver.Core.Loaders.TileLoading;
+using StarLightRiverZhSand.Core.Loaders.TileLoading;
 using Terraria.ID;
-using static StarlightRiver.Helpers.ListHelper;
+using static StarLightRiverZhSand.Helpers.ListHelper;
 
-namespace StarlightRiver.Content.Tiles.Vitric.Temple
+namespace StarLightRiverZhSand.Content.Tiles.Vitric.Temple
 {
 	public class TempleDecoration : SimpleTileLoader
 	{

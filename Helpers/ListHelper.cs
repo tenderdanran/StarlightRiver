@@ -6,7 +6,7 @@ using Terraria.Audio;
 using Terraria.ID;
 using Terraria.Utilities;
 
-namespace StarlightRiver.Helpers
+namespace StarLightRiverZhSand.Helpers
 {
 	public static class ListHelper
 	{

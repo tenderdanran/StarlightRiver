@@ -1,12 +1,12 @@
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Core.Loaders;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Core.Loaders;
 using System;
 using System.Collections.Generic;
 using Terraria.GameInput;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Abilities.ForbiddenWinds
+namespace StarLightRiverZhSand.Content.Abilities.ForbiddenWinds
 {
 	public class Dash : CooldownAbility, IOrderedLoadable
 	{

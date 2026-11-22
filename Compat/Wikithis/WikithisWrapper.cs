@@ -1,4 +1,4 @@
-namespace StarlightRiver.Compat.Wikithis
+namespace StarLightRiverZhSand.Compat.Wikithis
 {
 	public static class WikithisWrapper
 	{

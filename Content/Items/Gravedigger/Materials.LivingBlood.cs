@@ -1,9 +1,9 @@
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using Terraria.DataStructures;
 using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Gravedigger
+namespace StarLightRiverZhSand.Content.Items.Gravedigger
 {
 	public class LivingBlood : BaseMaterial
 	{

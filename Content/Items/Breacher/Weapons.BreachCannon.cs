@@ -2,7 +2,7 @@ using System.Linq;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Breacher
+namespace StarLightRiverZhSand.Content.Items.Breacher
 {
 	class BreachCannon : ModItem
 	{

@@ -2,7 +2,7 @@ using Mono.Cecil.Cil;
 using MonoMod.Cil;
 using System;
 
-namespace StarlightRiver.Helpers
+namespace StarLightRiverZhSand.Helpers
 {
 	public static class ILHelper
 	{

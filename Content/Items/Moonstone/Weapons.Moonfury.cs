@@ -1,9 +1,9 @@
 using Microsoft.Xna.Framework.Graphics;
-using StarlightRiver.Content.Buffs;
-using StarlightRiver.Content.Items.Gravedigger;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Buffs;
+using StarLightRiverZhSand.Content.Items.Gravedigger;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using Terraria.DataStructures;
@@ -11,7 +11,7 @@ using Terraria.GameContent;
 using Terraria.Graphics.Effects;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Moonstone
+namespace StarLightRiverZhSand.Content.Items.Moonstone
 {
 	public class Moonfury : ModItem
 	{

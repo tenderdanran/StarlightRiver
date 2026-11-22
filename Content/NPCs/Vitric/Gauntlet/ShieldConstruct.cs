@@ -1,5 +1,5 @@
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Linq;
 using Terraria.Audio;
@@ -9,7 +9,7 @@ using Terraria.ID;
 using Terraria.WorldBuilding;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.NPCs.Vitric.Gauntlet
+namespace StarLightRiverZhSand.Content.NPCs.Vitric.Gauntlet
 {
 	internal class ShieldConstruct : VitricConstructNPC
 	{

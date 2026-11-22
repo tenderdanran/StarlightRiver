@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.ArmsDealer
+namespace StarLightRiverZhSand.Content.Items.ArmsDealer
 {
 	internal class ArtilleryLicense : SmartAccessory
 	{

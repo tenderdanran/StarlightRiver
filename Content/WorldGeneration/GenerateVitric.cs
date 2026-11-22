@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Tiles.Vitric;
-using StarlightRiver.Content.Tiles.Vitric.Temple.GearPuzzle;
-using StarlightRiver.Core.Systems.NoBuildingSystem;
-using StarlightRiver.Noise;
+using StarLightRiverZhSand.Content.Tiles.Vitric;
+using StarLightRiverZhSand.Content.Tiles.Vitric.Temple.GearPuzzle;
+using StarLightRiverZhSand.Core.Systems.NoBuildingSystem;
+using StarLightRiverZhSand.Noise;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -12,7 +12,7 @@ using Terraria.WorldBuilding;
 using static Terraria.ModLoader.ModContent;
 using static Terraria.WorldGen;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	public partial class StarlightWorld : ModSystem
 	{

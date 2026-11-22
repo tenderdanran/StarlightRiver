@@ -1,5 +1,5 @@
-using StarlightRiver.Content.Packets;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Packets;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -7,7 +7,7 @@ using Terraria.DataStructures;
 using Terraria.ModLoader.Exceptions;
 using Terraria.ModLoader.IO;
 
-namespace StarlightRiver.Content.Archaeology
+namespace StarLightRiverZhSand.Content.Archaeology
 {
 	//TODO: Manually load generic artifacts once manual loading for tile entities is supported
 	public abstract class Artifact : ModTileEntity

@@ -3,7 +3,7 @@ using System;
 
 // Credits to https://github.com/OliHeamon/TidesOfTime/tree/master/Common/Rendering
 
-namespace StarlightRiver.Core.Systems.PixelationSystem
+namespace StarLightRiverZhSand.Core.Systems.PixelationSystem
 {
 	public struct PixelPalette
 	{

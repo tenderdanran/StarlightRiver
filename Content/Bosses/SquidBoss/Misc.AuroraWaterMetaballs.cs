@@ -1,12 +1,12 @@
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.AuroraWaterSystem;
-using StarlightRiver.Core.Systems.LightingSystem;
-using StarlightRiver.Core.Systems.MetaballSystem;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.AuroraWaterSystem;
+using StarLightRiverZhSand.Core.Systems.LightingSystem;
+using StarLightRiverZhSand.Core.Systems.MetaballSystem;
 using System.Linq;
 using Terraria.Graphics.Effects;
 
-namespace StarlightRiver.Content.Bosses.SquidBoss
+namespace StarLightRiverZhSand.Content.Bosses.SquidBoss
 {
 	internal class AuroraWaterMetaballs : MetaballActor
 	{

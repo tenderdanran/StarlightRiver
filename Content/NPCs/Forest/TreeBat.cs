@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Linq;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.NPCs.Forest
+namespace StarLightRiverZhSand.Content.NPCs.Forest
 {
 	class TreeBat : ModNPC
 	{

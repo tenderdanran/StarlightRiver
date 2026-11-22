@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Tiles.Forest;
+using StarLightRiverZhSand.Content.Tiles.Forest;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Brewing
+namespace StarLightRiverZhSand.Content.Items.Brewing
 {
 	internal class PotionForest : QuickPotion
 	{

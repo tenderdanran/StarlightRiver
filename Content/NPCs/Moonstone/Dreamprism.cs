@@ -1,14 +1,14 @@
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using Terraria.DataStructures;
 using Terraria.GameContent.Bestiary;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.NPCs.Moonstone
+namespace StarLightRiverZhSand.Content.NPCs.Moonstone
 {
 	//bestiary needs to be done but there isnt a moonstone bestiary template thingy
 	public class Dreamprism : ModNPC

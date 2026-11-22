@@ -1,15 +1,15 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Items.Vitric;
-using StarlightRiver.Core.Systems;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Core.Systems.DummyTileSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.Vitric;
+using StarLightRiverZhSand.Core.Systems;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Helpers;
 using Terraria.DataStructures;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Vitric.Temple
+namespace StarLightRiverZhSand.Content.Tiles.Vitric.Temple
 {
 	class DoorVertical : ModTile
 	{

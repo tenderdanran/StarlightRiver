@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Buffs;
-using StarlightRiver.Content.Items.Vitric;
-using StarlightRiver.Content.Tiles.Forest;
-using StarlightRiver.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Content.Buffs;
+using StarLightRiverZhSand.Content.Items.Vitric;
+using StarLightRiverZhSand.Content.Tiles.Forest;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Potions
+namespace StarLightRiverZhSand.Content.Items.Potions
 {
 	public abstract class BarrierPotion : ModItem
 	{

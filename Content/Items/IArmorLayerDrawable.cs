@@ -1,6 +1,6 @@
 using Terraria.DataStructures;
 
-namespace StarlightRiver.Content.Items
+namespace StarLightRiverZhSand.Content.Items
 {
 	public interface IArmorLayerDrawable
 	{

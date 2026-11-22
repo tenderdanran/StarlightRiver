@@ -1,6 +1,6 @@
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Vanity
+namespace StarLightRiverZhSand.Content.Items.Vanity
 {
 	[AutoloadEquip(EquipType.Head)]
 	public class MechaHead : ModItem

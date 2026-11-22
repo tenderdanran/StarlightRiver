@@ -1,11 +1,11 @@
 using ReLogic.Content;
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.GUI;
-using StarlightRiver.Content.PersistentData;
-using StarlightRiver.Content.Tiles.Blockers;
-using StarlightRiver.Core.Loaders.UILoading;
-using StarlightRiver.Core.Systems.BarrierSystem;
-using StarlightRiver.Core.Systems.BossRushSystem;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.GUI;
+using StarLightRiverZhSand.Content.PersistentData;
+using StarLightRiverZhSand.Content.Tiles.Blockers;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Core.Systems.BossRushSystem;
 using System;
 using System.IO;
 using System.Linq;
@@ -13,7 +13,7 @@ using Terraria.GameContent.Bestiary;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Bosses.GlassMiniboss
+namespace StarLightRiverZhSand.Content.Bosses.GlassMiniboss
 {
 	[AutoloadBossHead]
 	public partial class Glassweaver : ModNPC

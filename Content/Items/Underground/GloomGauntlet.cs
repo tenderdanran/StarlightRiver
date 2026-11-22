@@ -1,4 +1,4 @@
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -6,7 +6,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Underground
+namespace StarLightRiverZhSand.Content.Items.Underground
 {
 	internal class GloomGauntlet : SmartAccessory
 	{

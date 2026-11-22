@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Items.Food;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.Food;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Beach
+namespace StarLightRiverZhSand.Content.Items.Beach
 {
 	class SaltCogs : SmartAccessory
 	{

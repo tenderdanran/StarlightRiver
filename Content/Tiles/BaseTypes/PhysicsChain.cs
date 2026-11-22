@@ -1,5 +1,5 @@
-using StarlightRiver.Content.Physics;
-using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Content.Physics;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -9,7 +9,7 @@ using Terraria.DataStructures;
 using Terraria.GameContent.Drawing;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles.BaseTypes
+namespace StarLightRiverZhSand.Content.Tiles.BaseTypes
 {
 	public abstract class PhysicsChain : DummyTile
 	{

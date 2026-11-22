@@ -1,13 +1,13 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Tiles.Permafrost;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Tiles.Permafrost;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using Terraria.Graphics.Effects;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Permafrost
+namespace StarLightRiverZhSand.Content.Items.Permafrost
 {
 	public class BookOfFrost : SmartAccessory
 	{

@@ -1,13 +1,13 @@
-using StarlightRiver.Content.Items;
-using StarlightRiver.Content.Items.Vanity;
-using StarlightRiver.Content.Packets;
+using StarLightRiverZhSand.Content.Items;
+using StarLightRiverZhSand.Content.Items.Vanity;
+using StarLightRiverZhSand.Content.Packets;
 using System;
 using System.Linq;
 using Terraria.DataStructures;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Starwood
+namespace StarLightRiverZhSand.Content.Items.Starwood
 {
 	[AutoloadEquip(EquipType.Head)]
 	public class StarwoodHat : StarwoodItem, IArmorLayerDrawable
@@ -233,7 +233,7 @@ namespace StarlightRiver.Content.Items.Starwood
 
 //modPlayer to handle empowerment
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	public partial class StarlightPlayer : ModPlayer
 	{

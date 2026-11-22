@@ -1,9 +1,9 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
 using System;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Misc
+namespace StarLightRiverZhSand.Content.Items.Misc
 {
 	public class SpikedMail : SmartAccessory
 	{

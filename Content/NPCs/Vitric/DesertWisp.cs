@@ -1,13 +1,13 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Helpers;
 using System;
 using Terraria.GameContent.Bestiary;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.NPCs.Vitric
+namespace StarLightRiverZhSand.Content.NPCs.Vitric
 {
 	internal class DesertWisp : ModNPC
 	{

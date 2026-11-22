@@ -1,9 +1,9 @@
-using StarlightRiver.Content.Tiles.Permafrost;
-using StarlightRiver.Core.Loaders;
+using StarLightRiverZhSand.Content.Tiles.Permafrost;
+using StarLightRiverZhSand.Core.Loaders;
 using System;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Permafrost
+namespace StarLightRiverZhSand.Content.Items.Permafrost
 {
 	internal class Frostball : ModItem
 	{

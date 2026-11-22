@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Palestone
+namespace StarLightRiverZhSand.Content.Tiles.Palestone
 {
 	internal class PalestoneItem : BaseTileItem
 	{

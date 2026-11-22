@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Helpers
+namespace StarLightRiverZhSand.Helpers
 {
 	public static class CollisionHelper
 	{

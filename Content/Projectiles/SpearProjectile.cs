@@ -3,7 +3,7 @@ using Terraria;
 using Terraria.GameContent;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Projectiles
+namespace StarLightRiverZhSand.Content.Projectiles
 {
 	public abstract class SpearProjectile : ModProjectile
 	{

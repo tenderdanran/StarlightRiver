@@ -1,9 +1,9 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Core.Systems.CutsceneSystem;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Core.Systems.CutsceneSystem;
 using System.Linq;
 
-namespace StarlightRiver.Content.NPCs.Starlight
+namespace StarLightRiverZhSand.Content.NPCs.Starlight
 {
 	internal class CrowCutsceneOne : Cutscene
 	{

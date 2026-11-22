@@ -5,7 +5,7 @@ using Terraria.DataStructures;
 using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Food.Special
+namespace StarLightRiverZhSand.Content.Items.Food.Special
 {
 	internal class ShrimpSandwich : BonusIngredient
 	{

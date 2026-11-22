@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Items.Utility;
+using StarLightRiverZhSand.Content.Items.Utility;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace StarlightRiver.Content.Items.Food.Special
+namespace StarLightRiverZhSand.Content.Items.Food.Special
 {
 	public static class FoodRecipieHandler //TODO: Maybe move this somewhere else layer?
 	{

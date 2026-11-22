@@ -1,6 +1,6 @@
 using Microsoft.Xna.Framework.Graphics.PackedVector;
-using StarlightRiver.Core.Loaders.UILoading;
-using StarlightRiver.Core.Systems;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Core.Systems;
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -11,7 +11,7 @@ using Terraria.UI.Chat;
 using static System.Net.Mime.MediaTypeNames;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.GUI
+namespace StarLightRiverZhSand.Content.GUI
 {
 	public class DialogUI : SmartUIState
 	{

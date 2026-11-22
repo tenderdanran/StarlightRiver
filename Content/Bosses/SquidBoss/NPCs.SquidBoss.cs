@@ -1,13 +1,13 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.DropRules;
-using StarlightRiver.Content.GUI;
-using StarlightRiver.Content.Items.Misc;
-using StarlightRiver.Content.Items.Permafrost;
-using StarlightRiver.Content.NPCs.BaseTypes;
-using StarlightRiver.Content.PersistentData;
-using StarlightRiver.Core.Systems.BossRushSystem;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.DropRules;
+using StarLightRiverZhSand.Content.GUI;
+using StarLightRiverZhSand.Content.Items.Misc;
+using StarLightRiverZhSand.Content.Items.Permafrost;
+using StarLightRiverZhSand.Content.NPCs.BaseTypes;
+using StarLightRiverZhSand.Content.PersistentData;
+using StarLightRiverZhSand.Core.Systems.BossRushSystem;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -16,7 +16,7 @@ using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Bosses.SquidBoss
+namespace StarLightRiverZhSand.Content.Bosses.SquidBoss
 {
 	[AutoloadBossHead]
 	public partial class SquidBoss : ModNPC, IUnderwater

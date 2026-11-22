@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Abilities.ForbiddenWinds;
-using StarlightRiver.Content.Abilities.Hint;
-using StarlightRiver.Content.GUI;
-using StarlightRiver.Content.Items.Vitric;
-using StarlightRiver.Content.Packets;
-using StarlightRiver.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Abilities.ForbiddenWinds;
+using StarLightRiverZhSand.Content.Abilities.Hint;
+using StarLightRiverZhSand.Content.GUI;
+using StarLightRiverZhSand.Content.Items.Vitric;
+using StarLightRiverZhSand.Content.Packets;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
 using System;
 using Terraria;
 using Terraria.GameContent.Bestiary;
@@ -12,7 +12,7 @@ using Terraria.ID;
 using Terraria.ModLoader.IO;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Bosses.GlassMiniboss
+namespace StarLightRiverZhSand.Content.Bosses.GlassMiniboss
 {
 	class GlassweaverFriendly : ModNPC
 	{

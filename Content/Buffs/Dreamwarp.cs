@@ -1,9 +1,9 @@
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Helpers;
 using System.Collections.Generic;
 using System.Linq;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Buffs
+namespace StarLightRiverZhSand.Content.Buffs
 {
 	class Dreamwarp : SmartBuff
 	{

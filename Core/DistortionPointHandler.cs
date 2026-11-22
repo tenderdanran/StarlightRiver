@@ -1,10 +1,10 @@
-using StarlightRiver.Core.Loaders;
+using StarLightRiverZhSand.Core.Loaders;
 using System.Collections.Generic;
 using Terraria.Graphics.Effects;
 using Terraria.Graphics.Shaders;
 using Terraria.ID;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	public delegate float DistortionIntensityFunction(float currentIntensity, int ticksPassed);
 

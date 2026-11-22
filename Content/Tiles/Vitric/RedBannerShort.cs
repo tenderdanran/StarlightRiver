@@ -1,13 +1,13 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Physics;
-using StarlightRiver.Core.Systems;
-using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Physics;
+using StarLightRiverZhSand.Core.Systems;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
 using System;
 using Terraria.ID;
 
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Vitric
+namespace StarLightRiverZhSand.Content.Tiles.Vitric
 {
 	class RedBannerShort : DummyTile
 	{

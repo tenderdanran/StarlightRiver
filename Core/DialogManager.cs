@@ -1,11 +1,11 @@
-using StarlightRiver.Content.GUI;
+using StarLightRiverZhSand.Content.GUI;
 using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Reflection;
 using System.Text.Json;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	internal class DialogManager
 	{

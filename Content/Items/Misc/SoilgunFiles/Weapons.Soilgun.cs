@@ -1,9 +1,9 @@
 using Microsoft.Xna.Framework.Graphics;
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Content.Items.BaseTypes.Weapons;
-using StarlightRiver.Content.Items.Vitric;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Content.Items.BaseTypes.Weapons;
+using StarLightRiverZhSand.Content.Items.Vitric;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using Terraria;
@@ -11,7 +11,7 @@ using Terraria.Audio;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Misc.SoilgunFiles
+namespace StarLightRiverZhSand.Content.Items.Misc.SoilgunFiles
 {
 	public class Soilgun : MultiAmmoWeapon
 	{

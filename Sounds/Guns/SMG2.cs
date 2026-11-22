@@ -1,6 +1,6 @@
 using Microsoft.Xna.Framework.Audio;
 
-namespace StarlightRiver.Sounds.Guns
+namespace StarLightRiverZhSand.Sounds.Guns
 {
 	interface SMG2
 	{

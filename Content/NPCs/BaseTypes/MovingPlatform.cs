@@ -8,7 +8,7 @@ using Terraria.GameContent.Bestiary;
 using Terraria.ID;
 using Terraria.ModLoader.IO;
 
-namespace StarlightRiver.Content.NPCs.BaseTypes
+namespace StarLightRiverZhSand.Content.NPCs.BaseTypes
 {
 	internal abstract class MovingPlatform : ModNPC
 	{

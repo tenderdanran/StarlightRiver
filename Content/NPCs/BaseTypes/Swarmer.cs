@@ -1,6 +1,6 @@
 using System;
 
-namespace StarlightRiver.Content.NPCs.BaseTypes
+namespace StarLightRiverZhSand.Content.NPCs.BaseTypes
 {
 	internal abstract class Swarmer : ModNPC
 	{

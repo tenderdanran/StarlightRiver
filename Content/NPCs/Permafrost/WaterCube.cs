@@ -1,8 +1,8 @@
-using StarlightRiver.Core.Systems.AuroraWaterSystem;
+using StarLightRiverZhSand.Core.Systems.AuroraWaterSystem;
 using Terraria.GameContent.Bestiary;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.NPCs.Permafrost
+namespace StarLightRiverZhSand.Content.NPCs.Permafrost
 {
 	internal class WaterCube : ModNPC
 	{

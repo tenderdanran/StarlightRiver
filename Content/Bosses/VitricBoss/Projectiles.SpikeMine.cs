@@ -1,8 +1,8 @@
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Helpers;
 using System;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Bosses.VitricBoss
+namespace StarLightRiverZhSand.Content.Bosses.VitricBoss
 {
 	internal class SpikeMine : ModProjectile
 	{

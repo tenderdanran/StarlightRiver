@@ -1,4 +1,4 @@
-using StarlightRiver.Content.Abilities.Hint;
+using StarLightRiverZhSand.Content.Abilities.Hint;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -8,7 +8,7 @@ using System.Text.Json;
 using System.Threading.Tasks;
 using Terraria.ID;
 
-namespace StarlightRiver.Core.Systems.KeywordSystem
+namespace StarLightRiverZhSand.Core.Systems.KeywordSystem
 {
 	internal class KeywordLoader : ModSystem
 	{

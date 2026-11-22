@@ -1,10 +1,10 @@
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.LightingSystem;
-using StarlightRiver.Core.Systems.MetaballSystem;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.LightingSystem;
+using StarLightRiverZhSand.Core.Systems.MetaballSystem;
 using System.Linq;
 using Terraria.Graphics.Effects;
 
-namespace StarlightRiver.Content.Items.Magnet
+namespace StarLightRiverZhSand.Content.Items.Magnet
 {
 	internal class GrayGooMetaballs : MetaballActor
 	{

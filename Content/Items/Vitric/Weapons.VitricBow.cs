@@ -1,7 +1,7 @@
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Vitric
+namespace StarLightRiverZhSand.Content.Items.Vitric
 {
 	public class VitricBow : ModItem
 	{

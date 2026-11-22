@@ -1,6 +1,6 @@
 using Mono.Cecil.Cil;
 using MonoMod.Cil;
-using StarlightRiver.Content.CustomHooks;
+using StarLightRiverZhSand.Content.CustomHooks;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -8,7 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Terraria.ID;
 
-namespace StarlightRiver.Core.Systems.WaterAddonSystem
+namespace StarLightRiverZhSand.Core.Systems.WaterAddonSystem
 {
 	class WaterAddonManager : ModSystem
 	{

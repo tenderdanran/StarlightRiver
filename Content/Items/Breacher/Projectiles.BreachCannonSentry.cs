@@ -1,5 +1,5 @@
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -9,7 +9,7 @@ using Terraria.Enums;
 using Terraria.Graphics.Effects;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Breacher
+namespace StarLightRiverZhSand.Content.Items.Breacher
 {
 	class BreacherLaserUpdater : ModSystem
 	{

@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Core.Systems.ChestLootSystem;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Core.Systems.ChestLootSystem;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Starwood
+namespace StarLightRiverZhSand.Content.Items.Starwood
 {
 	public class DormantScepter : BaseMaterial
 	{

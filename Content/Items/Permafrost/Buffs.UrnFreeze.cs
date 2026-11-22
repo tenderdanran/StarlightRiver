@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Buffs;
+using StarLightRiverZhSand.Content.Buffs;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Permafrost
+namespace StarLightRiverZhSand.Content.Items.Permafrost
 {
 	internal class UrnFreeze : SmartBuff
 	{

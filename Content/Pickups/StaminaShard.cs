@@ -1,14 +1,14 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.GUI;
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Tiles.Overgrow;
-using StarlightRiver.Core.Loaders.UILoading;
-using StarlightRiver.Core.Systems;
-using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.GUI;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Tiles.Overgrow;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Core.Systems;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
 using System;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Pickups
+namespace StarLightRiverZhSand.Content.Pickups
 {
 	class StaminaShardPickup : AbilityPickup
 	{

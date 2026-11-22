@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Abilities.Faewhip;
-using StarlightRiver.Content.Abilities.ForbiddenWinds;
+using StarLightRiverZhSand.Content.Abilities.Faewhip;
+using StarLightRiverZhSand.Content.Abilities.ForbiddenWinds;
 
-namespace StarlightRiver.Content.Abilities
+namespace StarLightRiverZhSand.Content.Abilities
 {
 	//This class serves to simplify implementing ability interactions
 	internal static class AbilityHelper

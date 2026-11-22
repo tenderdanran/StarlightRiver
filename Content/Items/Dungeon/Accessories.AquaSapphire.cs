@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Dungeon
+namespace StarLightRiverZhSand.Content.Items.Dungeon
 {
 	public class AquaSapphire : SmartAccessory
 	{

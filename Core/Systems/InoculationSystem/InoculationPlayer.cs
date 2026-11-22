@@ -2,7 +2,7 @@ using Mono.Cecil.Cil;
 using MonoMod.Cil;
 using System;
 
-namespace StarlightRiver.Core.Systems.InoculationSystem
+namespace StarLightRiverZhSand.Core.Systems.InoculationSystem
 {
 	class InoculationPlayer : ModPlayer
 	{

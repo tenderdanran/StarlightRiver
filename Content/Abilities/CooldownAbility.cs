@@ -1,4 +1,4 @@
-namespace StarlightRiver.Content.Abilities
+namespace StarLightRiverZhSand.Content.Abilities
 {
 	public abstract class CooldownAbility : Ability
 	{

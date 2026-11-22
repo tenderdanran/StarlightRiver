@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Terraria.ID;
 
-namespace StarlightRiver.Core.Systems.NoBuildingSystem
+namespace StarLightRiverZhSand.Core.Systems.NoBuildingSystem
 {
 	public class NoBuildGlobalProjectile : GlobalProjectile
 	{

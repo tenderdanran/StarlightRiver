@@ -1,7 +1,7 @@
-using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
 using System;
 
-namespace StarlightRiver.Content.Tiles.Underground
+namespace StarLightRiverZhSand.Content.Tiles.Underground
 {
 	public partial class EvasionShrineDummy : ShrineDummy
 	{

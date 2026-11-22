@@ -1,5 +1,5 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.NPCs.Actors;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.NPCs.Actors;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -7,7 +7,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Hell
+namespace StarLightRiverZhSand.Content.Items.Hell
 {
 	internal class FuryInABottle : SmartAccessory
 	{

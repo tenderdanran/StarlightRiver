@@ -1,6 +1,6 @@
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Waters
+namespace StarLightRiverZhSand.Content.Waters
 {
 	public class WaterVitric : ModWaterStyle
 	{

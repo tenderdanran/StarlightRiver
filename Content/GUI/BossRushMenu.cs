@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Backgrounds;
-using StarlightRiver.Content.Menus;
-using StarlightRiver.Content.PersistentData;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Loaders.UILoading;
-using StarlightRiver.Core.Systems.BossRushSystem;
-using StarlightRiver.Core.Systems.PersistentDataSystem;
+using StarLightRiverZhSand.Content.Backgrounds;
+using StarLightRiverZhSand.Content.Menus;
+using StarLightRiverZhSand.Content.PersistentData;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Core.Systems.BossRushSystem;
+using StarLightRiverZhSand.Core.Systems.PersistentDataSystem;
 using System;
 using System.Collections.Generic;
 using Terraria.Audio;
@@ -17,7 +17,7 @@ using Terraria.UI;
 using Terraria.UI.Chat;
 using static System.Net.Mime.MediaTypeNames;
 
-namespace StarlightRiver.Content.GUI
+namespace StarLightRiverZhSand.Content.GUI
 {
 	internal class BossRushButton : SmartUIState
 	{

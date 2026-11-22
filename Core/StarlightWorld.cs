@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Bosses.GlassMiniboss;
-using StarlightRiver.Content.Bosses.SquidBoss;
-using StarlightRiver.Content.GUI;
-using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Content.Bosses.GlassMiniboss;
+using StarLightRiverZhSand.Content.Bosses.SquidBoss;
+using StarLightRiverZhSand.Content.GUI;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
 using System;
 using System.IO;
 using System.Linq;
@@ -10,7 +10,7 @@ using Terraria.ID;
 using Terraria.ModLoader.IO;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	public partial class StarlightWorld : ModSystem
 	{

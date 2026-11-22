@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Threading;
 
-namespace StarlightRiver.Core.Systems.ScreenTargetSystem
+namespace StarLightRiverZhSand.Core.Systems.ScreenTargetSystem
 {
 	internal class ScreenTargetHandler : ModSystem, IOrderedLoadable
 	{

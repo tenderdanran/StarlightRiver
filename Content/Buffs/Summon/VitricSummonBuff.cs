@@ -1,9 +1,9 @@
-//using StarlightRiver.Content.Items.Vitric;
-//using StarlightRiver.Core;
+//using StarLightRiverZhSand.Content.Items.Vitric;
+//using StarLightRiverZhSand.Core;
 //using Terraria;
 //using Terraria.ModLoader;
 
-//namespace StarlightRiver.Content.Buffs.Summon
+//namespace StarLightRiverZhSand.Content.Buffs.Summon
 //{
 //	class VitricSummonBuff : SmartBuff
 //    {

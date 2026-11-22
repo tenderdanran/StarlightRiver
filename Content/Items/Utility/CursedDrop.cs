@@ -1,6 +1,6 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Prefixes.Accessory.Cursed;
-using StarlightRiver.Core.Loaders;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Prefixes.Accessory.Cursed;
+using StarLightRiverZhSand.Core.Loaders;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -9,7 +9,7 @@ using Terraria.Graphics.Effects;
 using Terraria.ID;
 using Terraria.UI;
 
-namespace StarlightRiver.Content.Items.Utility
+namespace StarLightRiverZhSand.Content.Items.Utility
 {
 	class CursedDrop : ModItem
 	{

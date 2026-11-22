@@ -1,13 +1,13 @@
-using StarlightRiver.Content.Buffs;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Buffs;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.IO;
 using Terraria.DataStructures;
 using Terraria.GameContent;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Gravedigger
+namespace StarLightRiverZhSand.Content.Items.Gravedigger
 {
 	public class GravediggerItem : ModItem
 	{

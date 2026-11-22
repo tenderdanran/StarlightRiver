@@ -1,7 +1,7 @@
-using StarlightRiver.Core.Systems.InoculationSystem;
+using StarLightRiverZhSand.Core.Systems.InoculationSystem;
 using System.Collections.Generic;
 
-namespace StarlightRiver.Content.Prefixes.Accessory
+namespace StarLightRiverZhSand.Content.Prefixes.Accessory
 {
 	internal abstract class DoTResistPrefix : ModPrefix
 	{

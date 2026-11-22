@@ -1,12 +1,12 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using Terraria.DataStructures;
 using Terraria.Enums;
 using Terraria.ID;
 using Terraria.ObjectData;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Underground
+namespace StarLightRiverZhSand.Content.Tiles.Underground
 {
 	class MagmiteShrine : ModTile
 	{

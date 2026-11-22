@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace StarlightRiver.Content.Items.BaseTypes
+namespace StarLightRiverZhSand.Content.Items.BaseTypes
 {
 	public abstract class BaseMaterial : ModItem
 	{

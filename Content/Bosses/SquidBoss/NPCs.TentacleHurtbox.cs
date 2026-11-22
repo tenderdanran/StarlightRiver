@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Abilities;
+using StarLightRiverZhSand.Content.Abilities;
 using System.IO;
 using Terraria.DataStructures;
 using Terraria.GameContent.Bestiary;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Bosses.SquidBoss
+namespace StarLightRiverZhSand.Content.Bosses.SquidBoss
 {
 	internal class TentacleHurtbox : ModNPC
 	{

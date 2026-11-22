@@ -1,12 +1,12 @@
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using Terraria.Audio;
 using Terraria.Graphics.Effects;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Vitric
+namespace StarLightRiverZhSand.Content.Items.Vitric
 {
 	public class CoachGunUpgradeShards : ModProjectile
 	{

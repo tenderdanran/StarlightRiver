@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Items.Misc;
-using StarlightRiver.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.Misc;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
 using System;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Snow
+namespace StarLightRiverZhSand.Content.Items.Snow
 {
 	public class AquamarinePendant : SmartAccessory
 	{

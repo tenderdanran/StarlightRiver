@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Buffs;
-using StarlightRiver.Content.Items.BaseTypes.Weapons;
-using StarlightRiver.Content.Items.Misc;
-using StarlightRiver.Core.Systems.InstancedBuffSystem;
+using StarLightRiverZhSand.Content.Buffs;
+using StarLightRiverZhSand.Content.Items.BaseTypes.Weapons;
+using StarLightRiverZhSand.Content.Items.Misc;
+using StarLightRiverZhSand.Core.Systems.InstancedBuffSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -9,7 +9,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Haunted
+namespace StarLightRiverZhSand.Content.Items.Haunted
 {
 	internal class SpiritSeal : BaseTalisman<SpiritSealProjectile, SpiritSealBuff>
 	{

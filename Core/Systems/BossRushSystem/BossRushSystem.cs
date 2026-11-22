@@ -1,18 +1,18 @@
 using Microsoft.Xna.Framework.Graphics;
-using StarlightRiver.Content.Backgrounds;
-using StarlightRiver.Content.Bosses.GlassMiniboss;
-using StarlightRiver.Content.Bosses.SquidBoss;
-using StarlightRiver.Content.Bosses.VitricBoss;
-using StarlightRiver.Content.GUI;
-using StarlightRiver.Content.Items.Permafrost;
-using StarlightRiver.Content.NPCs.BossRush;
-using StarlightRiver.Content.PersistentData;
-using StarlightRiver.Content.Tiles.Vitric;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Loaders.UILoading;
-using StarlightRiver.Core.Systems.DummyTileSystem;
-using StarlightRiver.Core.Systems.PersistentDataSystem;
-using StarlightRiver.Core.Systems.ScreenTargetSystem;
+using StarLightRiverZhSand.Content.Backgrounds;
+using StarLightRiverZhSand.Content.Bosses.GlassMiniboss;
+using StarLightRiverZhSand.Content.Bosses.SquidBoss;
+using StarLightRiverZhSand.Content.Bosses.VitricBoss;
+using StarLightRiverZhSand.Content.GUI;
+using StarLightRiverZhSand.Content.Items.Permafrost;
+using StarLightRiverZhSand.Content.NPCs.BossRush;
+using StarLightRiverZhSand.Content.PersistentData;
+using StarLightRiverZhSand.Content.Tiles.Vitric;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Core.Systems.PersistentDataSystem;
+using StarLightRiverZhSand.Core.Systems.ScreenTargetSystem;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -25,7 +25,7 @@ using Terraria.IO;
 using Terraria.ModLoader.IO;
 using Terraria.WorldBuilding;
 
-namespace StarlightRiver.Core.Systems.BossRushSystem
+namespace StarLightRiverZhSand.Core.Systems.BossRushSystem
 {
 	internal enum VisibleShape
 	{

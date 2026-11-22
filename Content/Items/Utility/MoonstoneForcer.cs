@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Content.CustomHooks;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Content.CustomHooks;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Utility
+namespace StarLightRiverZhSand.Content.Items.Utility
 {
 	class MoonstoneForcer : ModItem
 	{

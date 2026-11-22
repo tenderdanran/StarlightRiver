@@ -1,12 +1,12 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Core.Systems.CombatMountSystem;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Core.Systems.CombatMountSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace StarlightRiver.Content.Items.BuriedArtifacts
+namespace StarLightRiverZhSand.Content.Items.BuriedArtifacts
 {
 	public class WarriorKingsCrown : CursedAccessory
 	{

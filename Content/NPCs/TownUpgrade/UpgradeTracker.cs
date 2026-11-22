@@ -1,7 +1,7 @@
-using StarlightRiver.Core.Systems.NPCUpgradeSystem;
+using StarLightRiverZhSand.Core.Systems.NPCUpgradeSystem;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.NPCs.TownUpgrade
+namespace StarLightRiverZhSand.Content.NPCs.TownUpgrade
 {
 	class UpgradeTracker : GlobalNPC
 	{

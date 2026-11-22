@@ -1,10 +1,10 @@
-using StarlightRiver.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
 using System;
 using System.Collections.Generic;
 using Terraria.UI;
 using Terraria.UI.Chat;
 
-namespace StarlightRiver.Content.GUI
+namespace StarLightRiverZhSand.Content.GUI
 {
 	/// <summary>
 	/// Draws the popup tooltip when various elements of the UI are hovered over.

@@ -1,8 +1,8 @@
-using StarlightRiver.Content.NPCs.BaseTypes;
+using StarLightRiverZhSand.Content.NPCs.BaseTypes;
 using Terraria.GameContent.Bestiary;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.NPCs.Corruption
+namespace StarLightRiverZhSand.Content.NPCs.Corruption
 {
 	internal class SoulNibbler : Swarmer
 	{

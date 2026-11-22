@@ -2,7 +2,7 @@ using System;
 using System.IO;
 using Terraria.DataStructures;
 
-namespace StarlightRiver.Content.Tiles.Underground.EvasionShrineBullets
+namespace StarLightRiverZhSand.Content.Tiles.Underground.EvasionShrineBullets
 {
 	class Spear : EvasionProjectile
 	{

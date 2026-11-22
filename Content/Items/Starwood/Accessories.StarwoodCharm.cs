@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Starwood
+namespace StarLightRiverZhSand.Content.Items.Starwood
 {
 	class StarwoodCharm : SmartAccessory
 	{

@@ -1,4 +1,4 @@
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using System;
 using System.Collections.Generic;
 using Terraria.Audio;
@@ -8,7 +8,7 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ObjectData;
 
-namespace StarlightRiver.Content.Tiles.Herbology.Crops
+namespace StarLightRiverZhSand.Content.Tiles.Herbology.Crops
 {
 	//todo finish this (hover Item, etc) and abstract it for other crops
 	public abstract class Crop : ModTile

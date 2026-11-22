@@ -1,11 +1,11 @@
 using NetEasy;
-using StarlightRiver.Content.Items.BarrierDye;
+using StarLightRiverZhSand.Content.Items.BarrierDye;
 using System;
 using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader.IO;
 
-namespace StarlightRiver.Core.Systems.BarrierSystem
+namespace StarLightRiverZhSand.Core.Systems.BarrierSystem
 {
 	public class BarrierPlayer : ModPlayer //yay we have to duplicate a ton of code because terraria has no base entity class that Players and NPCs share
 	{

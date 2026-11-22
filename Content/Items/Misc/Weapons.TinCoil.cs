@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Items.BaseTypes.Weapons;
+using StarLightRiverZhSand.Content.Items.BaseTypes.Weapons;
 using System.Linq;
 using Terraria.DataStructures;
 using Terraria.GameContent.Creative;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Misc
+namespace StarLightRiverZhSand.Content.Items.Misc
 {
 	public class TinCoil : ModItem
 	{

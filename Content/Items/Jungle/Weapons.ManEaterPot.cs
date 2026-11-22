@@ -1,12 +1,12 @@
-using StarlightRiver.Content.Buffs;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Buffs;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.IO;
 using Terraria.Audio;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Jungle
+namespace StarLightRiverZhSand.Content.Items.Jungle
 {
 	internal class ManEaterPot : ModItem
 	{

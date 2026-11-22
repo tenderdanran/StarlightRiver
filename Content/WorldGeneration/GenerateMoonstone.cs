@@ -1,15 +1,15 @@
 using Mono.Cecil.Cil;
 using MonoMod.Cil;
-using StarlightRiver.Content.Noise;
-using StarlightRiver.Content.Tiles.Moonstone;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Noise;
+using StarLightRiverZhSand.Content.Tiles.Moonstone;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using System.Reflection;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.WorldGeneration
+namespace StarLightRiverZhSand.Content.WorldGeneration
 {
 	public class GenerateMoonstone : ILoadable
 	{

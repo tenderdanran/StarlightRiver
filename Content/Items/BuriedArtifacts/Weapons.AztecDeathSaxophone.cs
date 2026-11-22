@@ -1,13 +1,13 @@
-using StarlightRiver.Content.Items.Gravedigger;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Items.Gravedigger;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using Terraria.Audio;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.BuriedArtifacts
+namespace StarLightRiverZhSand.Content.Items.BuriedArtifacts
 {
 	public class AztecDeathSaxophone : ModItem
 	{

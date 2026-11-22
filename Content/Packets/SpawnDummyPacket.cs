@@ -1,9 +1,9 @@
 using NetEasy;
-using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
 using System;
 using Terraria.DataStructures;
 
-namespace StarlightRiver.Content.Packets
+namespace StarLightRiverZhSand.Content.Packets
 {
 	[Serializable]
 	public class SpawnDummy : Module

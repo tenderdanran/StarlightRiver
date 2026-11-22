@@ -1,9 +1,9 @@
-using StarlightRiver.Content.Buffs;
+using StarLightRiverZhSand.Content.Buffs;
 using System;
 using System.Linq;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Gravedigger
+namespace StarLightRiverZhSand.Content.Items.Gravedigger
 {
 	internal class StaffOfSelfDisassembly : ModItem
 	{

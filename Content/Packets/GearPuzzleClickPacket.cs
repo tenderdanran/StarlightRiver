@@ -1,11 +1,11 @@
 using NetEasy;
-using StarlightRiver.Content.Tiles.Vitric.Temple.GearPuzzle;
-using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Content.Tiles.Vitric.Temple.GearPuzzle;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
 using System;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Packets
+namespace StarLightRiverZhSand.Content.Packets
 {
 	/// <summary>
 	/// Tells the other clients and server to resize and update a specific gear in the puzzle. Note that it does not assign a size but rather increments for all

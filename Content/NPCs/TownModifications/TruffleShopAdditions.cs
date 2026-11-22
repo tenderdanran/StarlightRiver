@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Tiles.Mushroom;
+using StarLightRiverZhSand.Content.Tiles.Mushroom;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.NPCs.TownModifications
+namespace StarLightRiverZhSand.Content.NPCs.TownModifications
 {
 	class TruffleShopAdditions : GlobalNPC
 	{

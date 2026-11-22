@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace StarlightRiver.Core.Systems.PersistentDataSystem
+namespace StarLightRiverZhSand.Core.Systems.PersistentDataSystem
 {
 	internal class PersistentDataStoreSystem
 	{

@@ -1,12 +1,12 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Items.Potions;
-using StarlightRiver.Core.Systems;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.Potions;
+using StarLightRiverZhSand.Core.Systems;
 using System.Collections.Generic;
 using Terraria.ID;
 using Terraria.ObjectData;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.UndergroundTemple
+namespace StarLightRiverZhSand.Content.Tiles.UndergroundTemple
 {
 	class TempleChestSimple : LootChest
 	{

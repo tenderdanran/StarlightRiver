@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using Terraria.ID;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	public static class Pathfinding
 	{

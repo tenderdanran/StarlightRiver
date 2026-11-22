@@ -3,7 +3,7 @@ using MonoMod.Cil;
 using System.Reflection;
 using Terraria.ID;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	public partial class StarlightNPC : GlobalNPC
 	{

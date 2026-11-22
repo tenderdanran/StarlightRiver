@@ -1,6 +1,6 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Items.Misc;
-using StarlightRiver.Content.Items.Underground;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.Misc;
+using StarLightRiverZhSand.Content.Items.Underground;
 using System;
 using System.Collections.Generic;
 using System.Reflection;
@@ -10,7 +10,7 @@ using Terraria.Graphics.Light;
 using Terraria.ID;
 using Terraria.ObjectData;
 
-namespace StarlightRiver.Content.Tiles.Underground
+namespace StarLightRiverZhSand.Content.Tiles.Underground
 {
 	internal class Glorch : ModTile
 	{

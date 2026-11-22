@@ -2,7 +2,7 @@ using ReLogic.Content;
 using System;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Bosses.GlassMiniboss
+namespace StarLightRiverZhSand.Content.Bosses.GlassMiniboss
 {
 	class Whirlwind : ModProjectile
 	{

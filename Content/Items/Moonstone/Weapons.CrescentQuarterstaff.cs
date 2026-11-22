@@ -1,8 +1,8 @@
 using Microsoft.Xna.Framework.Graphics;
-using StarlightRiver.Content.Items.Gravedigger;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Items.Gravedigger;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -14,7 +14,7 @@ using Terraria.Graphics.Effects;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 //TODO: sfx
-namespace StarlightRiver.Content.Items.Moonstone
+namespace StarLightRiverZhSand.Content.Items.Moonstone
 {
 	public class CrescentQuarterstaff : ModItem
 	{

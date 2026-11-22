@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Haunted
+namespace StarLightRiverZhSand.Content.Items.Haunted
 {
 	public class HauntedAmethyst : SmartAccessory
 	{

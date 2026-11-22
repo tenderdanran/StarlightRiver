@@ -1,11 +1,11 @@
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Helpers;
 using System.Linq;
 using Terraria.DataStructures;
 using Terraria.GameContent;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Vitric
+namespace StarLightRiverZhSand.Content.Tiles.Vitric
 {
 	internal class SandstoneDoor : ModTile
 	{

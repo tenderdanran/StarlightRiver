@@ -1,10 +1,10 @@
-using StarlightRiver.Core.Systems.InstancedBuffSystem;
+using StarLightRiverZhSand.Core.Systems.InstancedBuffSystem;
 using System;
 using System.Linq;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Misc
+namespace StarLightRiverZhSand.Content.Items.Misc
 {
 	internal class HeartStatueSentryItem : ModItem
 	{

@@ -2,7 +2,7 @@ using System;
 using Terraria.DataStructures;
 using Terraria.ModLoader.IO;
 
-namespace StarlightRiver.Core.Systems.BossRushSystem
+namespace StarLightRiverZhSand.Core.Systems.BossRushSystem
 {
 	/// <summary>
 	/// Object to represent one stage of the boss rush mode

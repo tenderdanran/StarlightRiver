@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Terraria.DataStructures;
 
-namespace StarlightRiver.Core.Systems.BossRushSystem
+namespace StarLightRiverZhSand.Core.Systems.BossRushSystem
 {
 	internal class BossRushFrailtyAddon : ModSystem
 	{

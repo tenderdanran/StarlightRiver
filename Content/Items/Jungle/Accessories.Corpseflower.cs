@@ -1,9 +1,9 @@
 using Mono.Cecil.Cil;
 using MonoMod.Cil;
 using MonoMod.RuntimeDetour;
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Core.Systems.InstancedBuffSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Core.Systems.InstancedBuffSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.IO;
 using System.Reflection;
@@ -11,7 +11,7 @@ using Terraria.ID;
 using Terraria.Localization;
 using static Humanizer.In;
 
-namespace StarlightRiver.Content.Items.Jungle
+namespace StarLightRiverZhSand.Content.Items.Jungle
 {
 	public class Corpseflower : CursedAccessory
 	{

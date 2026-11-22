@@ -3,7 +3,7 @@ using Terraria.GameContent.Bestiary;
 using Terraria.GameContent.UI.Elements;
 using Terraria.UI;
 
-namespace StarlightRiver.Content.Bestiary
+namespace StarLightRiverZhSand.Content.Bestiary
 {
 	public class ModBiomeSpawnCondition : IFilterInfoProvider, IProvideSearchFilterString, IBestiaryInfoElement, IBestiaryBackgroundImagePathAndColorProvider, IBestiaryPrioritizedElement
 	{

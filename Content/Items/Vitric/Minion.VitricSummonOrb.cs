@@ -1,8 +1,8 @@
 //using Microsoft.Xna.Framework;
 //using Microsoft.Xna.Framework.Graphics;
-//using StarlightRiver.Content.Buffs.Summon;
-//using StarlightRiver.Core;
-//using StarlightRiver.Helpers;
+//using StarLightRiverZhSand.Content.Buffs.Summon;
+//using StarLightRiverZhSand.Core;
+//using StarLightRiverZhSand.Helpers;
 //using System;
 //using System.Collections.Generic;
 //using System.IO;
@@ -11,7 +11,7 @@
 //using Terraria.ID;
 //using Terraria.ModLoader;
 
-//namespace StarlightRiver.Content.Items.Vitric
+//namespace StarLightRiverZhSand.Content.Items.Vitric
 //{
 //	internal class VKnife
 //    {

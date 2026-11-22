@@ -1,4 +1,4 @@
-using StarlightRiver.Core.Systems.PersistentDataSystem;
+using StarLightRiverZhSand.Core.Systems.PersistentDataSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -6,7 +6,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Terraria.ModLoader.IO;
 
-namespace StarlightRiver.Content.PersistentData
+namespace StarLightRiverZhSand.Content.PersistentData
 {
 	internal class TutorialDataStore : PersistentDataStore
 	{

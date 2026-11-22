@@ -1,22 +1,22 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.GUI;
-using StarlightRiver.Content.Items.Breacher;
-using StarlightRiver.Content.Packets;
-using StarlightRiver.Content.PersistentData;
-using StarlightRiver.Content.Tiles.Vitric;
-using StarlightRiver.Core.Loaders.UILoading;
-using StarlightRiver.Core.Systems.BossRushSystem;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Core.Systems.DummyTileSystem;
-using StarlightRiver.Core.Systems.PersistentDataSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.GUI;
+using StarLightRiverZhSand.Content.Items.Breacher;
+using StarLightRiverZhSand.Content.Packets;
+using StarLightRiverZhSand.Content.PersistentData;
+using StarLightRiverZhSand.Content.Tiles.Vitric;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Core.Systems.BossRushSystem;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Core.Systems.PersistentDataSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	public partial class StarlightPlayer : ModPlayer
 	{

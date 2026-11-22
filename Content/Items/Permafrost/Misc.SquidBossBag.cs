@@ -1,12 +1,12 @@
-using StarlightRiver.Content.DropRules;
-using StarlightRiver.Content.Items.Misc;
+using StarLightRiverZhSand.Content.DropRules;
+using StarLightRiverZhSand.Content.Items.Misc;
 using Terraria.GameContent;
 using Terraria.GameContent.Creative;
 using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Permafrost
+namespace StarLightRiverZhSand.Content.Items.Permafrost
 {
 	class SquidBossBag : ModItem
 	{

@@ -1,4 +1,4 @@
-namespace StarlightRiver.Content.Dusts
+namespace StarLightRiverZhSand.Content.Dusts
 {
 	public class Gas : ModDust
 	{

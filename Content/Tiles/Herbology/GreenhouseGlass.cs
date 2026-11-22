@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Items.Moonstone;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.Moonstone;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles.Herbology
+namespace StarLightRiverZhSand.Content.Tiles.Herbology
 {
 	public class GreenhouseGlass : ModTile
 	{

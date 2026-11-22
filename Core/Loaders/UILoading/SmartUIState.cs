@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using Terraria.UI;
 
-namespace StarlightRiver.Core.Loaders.UILoading
+namespace StarLightRiverZhSand.Core.Loaders.UILoading
 {
 	/// <summary>
 	/// An auto-loaded UI State, that knows information about its own visibility.

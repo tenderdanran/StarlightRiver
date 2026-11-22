@@ -1,6 +1,6 @@
 //using Microsoft.Xna.Framework;
 //using Microsoft.Xna.Framework.Graphics;
-//using StarlightRiver.Core;
+//using StarLightRiverZhSand.Core;
 //using System;
 //using System.IO;
 //using Terraria;
@@ -8,7 +8,7 @@
 //using Terraria.ID;
 //using Terraria.ModLoader;
 
-//namespace StarlightRiver.Content.Items.Vitric
+//namespace StarLightRiverZhSand.Content.Items.Vitric
 //{
 //	public class VitricSummonSword : VitricSummonHammer
 //    {

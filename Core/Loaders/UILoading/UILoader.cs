@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using Terraria.UI;
 
-namespace StarlightRiver.Core.Loaders.UILoading
+namespace StarLightRiverZhSand.Core.Loaders.UILoading
 {
 	/// <summary>
 	/// Automatically loads SmartUIStates ala IoC.

@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using System.Collections.Generic;
 
-namespace StarlightRiver.Content.Prefixes.Accessory.Relic
+namespace StarLightRiverZhSand.Content.Prefixes.Accessory.Relic
 {
 	internal class Starborn : ModPrefix
 	{

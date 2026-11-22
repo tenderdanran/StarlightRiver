@@ -1,6 +1,6 @@
-using StarlightRiver.Core.Systems.ForegroundSystem;
+using StarLightRiverZhSand.Core.Systems.ForegroundSystem;
 
-namespace StarlightRiver.Content.Foregrounds
+namespace StarLightRiverZhSand.Content.Foregrounds
 {
 	class Vignette : Foreground
 	{

@@ -1,8 +1,8 @@
-using StarlightRiver.Core.Systems.PersistentDataSystem;
+using StarLightRiverZhSand.Core.Systems.PersistentDataSystem;
 using System;
 using Terraria.ModLoader.IO;
 
-namespace StarlightRiver.Content.PersistentData
+namespace StarLightRiverZhSand.Content.PersistentData
 {
 	[Flags]
 	internal enum BossrushUnlockFlag : int

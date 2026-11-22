@@ -1,5 +1,5 @@
-using StarlightRiver.Content.Buffs;
-using StarlightRiver.Content.Buffs.Summon;
+using StarLightRiverZhSand.Content.Buffs;
+using StarLightRiverZhSand.Content.Buffs.Summon;
 using System;
 using System.IO;
 using System.Linq;
@@ -7,7 +7,7 @@ using Terraria.Audio;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Starwood
+namespace StarLightRiverZhSand.Content.Items.Starwood
 {
 	public class StarwoodScepter : StarwoodItem
 	{

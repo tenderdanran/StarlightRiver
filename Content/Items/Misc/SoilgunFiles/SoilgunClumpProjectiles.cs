@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Core.Systems.PixelationSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -12,7 +12,7 @@ using Terraria.Graphics.Effects;
 using Terraria.ID;
 using static Humanizer.In;
 
-namespace StarlightRiver.Content.Items.Misc.SoilgunFiles
+namespace StarLightRiverZhSand.Content.Items.Misc.SoilgunFiles
 {
 	public abstract class SoilClumpProjectile : ModProjectile
 	{

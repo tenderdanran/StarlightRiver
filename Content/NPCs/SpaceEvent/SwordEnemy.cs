@@ -1,8 +1,8 @@
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Helpers;
 using Terraria.GameContent.Bestiary;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.NPCs.SpaceEvent
+namespace StarLightRiverZhSand.Content.NPCs.SpaceEvent
 {
 	class SwordEnemy : ModNPC
 	{

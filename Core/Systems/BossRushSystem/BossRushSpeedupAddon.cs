@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace StarlightRiver.Core.Systems.BossRushSystem
+namespace StarLightRiverZhSand.Core.Systems.BossRushSystem
 {
 	internal class BossRushSpeedupAddon : ModSystem
 	{

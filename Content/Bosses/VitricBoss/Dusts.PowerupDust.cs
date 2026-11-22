@@ -1,7 +1,7 @@
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
 
-namespace StarlightRiver.Content.Bosses.VitricBoss
+namespace StarLightRiverZhSand.Content.Bosses.VitricBoss
 {
 	class PowerupDust : ModDust
 	{

@@ -1,14 +1,14 @@
 //using Microsoft.Xna.Framework;
 //using Microsoft.Xna.Framework.Graphics;
-//using StarlightRiver.Core;
-//using StarlightRiver.Helpers;
+//using StarLightRiverZhSand.Core;
+//using StarLightRiverZhSand.Helpers;
 //using System;
 //using Terraria;
 //using Terraria.GameContent;
 //using Terraria.ID;
 //using static Terraria.ModLoader.ModContent;
 
-//namespace StarlightRiver.Content.Items.Vitric
+//namespace StarLightRiverZhSand.Content.Items.Vitric
 //{
 //	public class VitricSummonJavelin : VitricSummonHammer
 //    {

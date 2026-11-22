@@ -1,6 +1,6 @@
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Food
+namespace StarLightRiverZhSand.Content.Items.Food
 {
 	internal class CoffeeBeans : Ingredient
 	{

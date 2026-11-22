@@ -1,4 +1,4 @@
-using StarlightRiver.Core.Systems;
+using StarLightRiverZhSand.Core.Systems;
 using System.Collections.Generic;
 using System.IO;
 using Terraria.Audio;
@@ -6,7 +6,7 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader.IO;
 
-namespace StarlightRiver.Content.Items.ArmsDealer
+namespace StarLightRiverZhSand.Content.Items.ArmsDealer
 {
 	internal class DefenseSystem : ModItem
 	{

@@ -1,6 +1,6 @@
-using StarlightRiver.Content.Buffs;
+using StarLightRiverZhSand.Content.Buffs;
 
-namespace StarlightRiver.Content.Bosses.GlassMiniboss
+namespace StarLightRiverZhSand.Content.Bosses.GlassMiniboss
 {
 	internal class BurningGround : ModProjectile, IDrawOverTiles
 	{

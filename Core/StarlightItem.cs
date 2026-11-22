@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Prefixes;
+using StarLightRiverZhSand.Content.Prefixes;
 using System.Collections.Generic;
 using Terraria.Utilities;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	internal partial class StarlightItem : GlobalItem
 	{

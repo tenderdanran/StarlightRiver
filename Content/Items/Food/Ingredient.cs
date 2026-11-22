@@ -1,9 +1,9 @@
-using StarlightRiver.Content.Items.Utility;
+using StarLightRiverZhSand.Content.Items.Utility;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Food
+namespace StarLightRiverZhSand.Content.Items.Food
 {
 	public enum IngredientType
 	{

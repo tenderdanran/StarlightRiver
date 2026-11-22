@@ -1,10 +1,10 @@
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.IO;
 using Terraria.GameContent;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Haunted
+namespace StarLightRiverZhSand.Content.Items.Haunted
 {
 	class PoltergeistMinion : ModProjectile
 	{

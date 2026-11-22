@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Items.Misc;
-using StarlightRiver.Core.Systems.BossRushSystem;
+using StarLightRiverZhSand.Content.Items.Misc;
+using StarLightRiverZhSand.Core.Systems.BossRushSystem;
 using Terraria.GameContent.Bestiary;
 
-namespace StarlightRiver.Content.NPCs.BossRush
+namespace StarLightRiverZhSand.Content.NPCs.BossRush
 {
 	internal class BossRushGoal : ModNPC
 	{

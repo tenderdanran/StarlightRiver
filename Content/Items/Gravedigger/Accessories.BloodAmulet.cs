@@ -1,6 +1,6 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -8,7 +8,7 @@ using Terraria.Graphics.Effects;
 using Terraria.ID;
 using static Humanizer.In;
 
-namespace StarlightRiver.Content.Items.Gravedigger
+namespace StarLightRiverZhSand.Content.Items.Gravedigger
 {
 	public class BloodAmulet : SmartAccessory
 	{

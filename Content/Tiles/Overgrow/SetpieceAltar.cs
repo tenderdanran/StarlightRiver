@@ -1,6 +1,6 @@
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles.Overgrow
+namespace StarLightRiverZhSand.Content.Tiles.Overgrow
 {
 	internal class SetpieceAltar : ModTile
 	{

@@ -1,4 +1,4 @@
-namespace StarlightRiver.Content.Biomes
+namespace StarLightRiverZhSand.Content.Biomes
 {
 	public class OvergrowBiome : ModBiome
 	{

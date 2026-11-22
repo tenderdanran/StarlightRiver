@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Items.Gravedigger;
-using StarlightRiver.Content.Items.Misc;
-using StarlightRiver.Core.Systems.InoculationSystem;
-using StarlightRiver.Core.Systems.InstancedBuffSystem;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.Gravedigger;
+using StarLightRiverZhSand.Content.Items.Misc;
+using StarLightRiverZhSand.Core.Systems.InoculationSystem;
+using StarLightRiverZhSand.Core.Systems.InstancedBuffSystem;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.RatKing
+namespace StarLightRiverZhSand.Content.Items.RatKing
 {
 	class BloodCrystal : CursedAccessory
 	{

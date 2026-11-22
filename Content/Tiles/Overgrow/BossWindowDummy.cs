@@ -1,10 +1,10 @@
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
 using System;
 using System.Collections.Generic;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Overgrow
+namespace StarLightRiverZhSand.Content.Tiles.Overgrow
 {
 	internal class BossWindowDummy : Dummy
 	{

@@ -1,10 +1,10 @@
 using Microsoft.Xna.Framework.Graphics;
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Content.Bosses.VitricBoss;
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Content.Items.Misc;
-using StarlightRiver.Core.Systems.PixelationSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Content.Bosses.VitricBoss;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Content.Items.Misc;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using Terraria.Audio;
@@ -13,7 +13,7 @@ using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.NPCs.Vitric
+namespace StarLightRiverZhSand.Content.NPCs.Vitric
 {
 	internal class BoomBug : ModNPC
 	{

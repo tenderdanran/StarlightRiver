@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Terraria.ModLoader.IO;
 
-namespace StarlightRiver.Content.Abilities.Hint
+namespace StarLightRiverZhSand.Content.Abilities.Hint
 {
 	internal class HintPlayer : ModPlayer
 	{

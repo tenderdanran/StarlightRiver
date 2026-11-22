@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items.BuriedArtifacts;
+using StarLightRiverZhSand.Content.Items.BuriedArtifacts;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Archaeology.BuriedArtifacts
+namespace StarLightRiverZhSand.Content.Archaeology.BuriedArtifacts
 {
 	public class WindTotemArtifact : JungleArtifact
 	{

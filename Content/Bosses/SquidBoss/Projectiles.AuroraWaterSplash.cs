@@ -1,6 +1,6 @@
-using StarlightRiver.Core.Systems.AuroraWaterSystem;
+using StarLightRiverZhSand.Core.Systems.AuroraWaterSystem;
 
-namespace StarlightRiver.Content.Bosses.SquidBoss
+namespace StarLightRiverZhSand.Content.Bosses.SquidBoss
 {
 	internal class AuroraWaterSplash : ModProjectile
 	{

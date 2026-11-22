@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	public class RecipeGroupLoader : ModSystem
 	{

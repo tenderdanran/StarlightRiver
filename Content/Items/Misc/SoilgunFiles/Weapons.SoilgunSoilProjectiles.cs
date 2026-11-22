@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Buffs;
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Core.Systems.ExposureSystem;
-using StarlightRiver.Core.Systems.PixelationSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Buffs;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Core.Systems.ExposureSystem;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -14,7 +14,7 @@ using Terraria.Graphics.Effects;
 using Terraria.ID;
 using Terraria.Utilities;
 
-namespace StarlightRiver.Content.Items.Misc.SoilgunFiles
+namespace StarLightRiverZhSand.Content.Items.Misc.SoilgunFiles
 {
 	public abstract class SoilProjectile : ModProjectile
 	{

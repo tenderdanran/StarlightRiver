@@ -1,6 +1,6 @@
 using ReLogic.Graphics;
-using StarlightRiver.Content.Abilities.Faewhip;
-using StarlightRiver.Content.Abilities.ForbiddenWinds;
+using StarLightRiverZhSand.Content.Abilities.Faewhip;
+using StarLightRiverZhSand.Content.Abilities.ForbiddenWinds;
 using System;
 using System.Collections.Generic;
 using System.Text.RegularExpressions;
@@ -8,7 +8,7 @@ using Terraria.GameContent;
 using Terraria.GameInput;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Abilities.Hint
+namespace StarLightRiverZhSand.Content.Abilities.Hint
 {
 	internal class HintAbility : CooldownAbility, IOrderedLoadable
 	{

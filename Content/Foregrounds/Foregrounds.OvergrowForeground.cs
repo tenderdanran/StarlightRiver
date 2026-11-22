@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Core.Systems.ForegroundSystem;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Core.Systems.ForegroundSystem;
 
-namespace StarlightRiver.Content.Foregrounds
+namespace StarLightRiverZhSand.Content.Foregrounds
 {
 	class OvergrowForeground : Foreground
 	{

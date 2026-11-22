@@ -3,7 +3,7 @@ using System.Linq;
 using Terraria;
 using Terraria.ID;
 
-namespace StarlightRiver.Core.Systems.InstancedBuffSystem
+namespace StarLightRiverZhSand.Core.Systems.InstancedBuffSystem
 {
 	internal static class BuffInflictor
 	{

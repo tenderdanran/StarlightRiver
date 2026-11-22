@@ -1,12 +1,12 @@
-using StarlightRiver.Content.Abilities.Faewhip;
-using StarlightRiver.Content.Abilities.ForbiddenWinds;
-using StarlightRiver.Content.Abilities.Hint;
-using StarlightRiver.Content.Packets;
+using StarLightRiverZhSand.Content.Abilities.Faewhip;
+using StarLightRiverZhSand.Content.Abilities.ForbiddenWinds;
+using StarLightRiverZhSand.Content.Abilities.Hint;
+using StarLightRiverZhSand.Content.Packets;
 using Terraria.DataStructures;
 using Terraria.GameInput;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Abilities
+namespace StarLightRiverZhSand.Content.Abilities
 {
 	public abstract class Ability
 	{

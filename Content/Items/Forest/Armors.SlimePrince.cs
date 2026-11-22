@@ -1,11 +1,11 @@
-using StarlightRiver.Content.GUI;
-using StarlightRiver.Core.Systems.ExposureSystem;
+using StarLightRiverZhSand.Content.GUI;
+using StarLightRiverZhSand.Core.Systems.ExposureSystem;
 using Terraria.Audio;
 using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Forest
+namespace StarLightRiverZhSand.Content.Items.Forest
 {
 	[AutoloadEquip(EquipType.Head)]
 	public class SlimePrinceHead : ModItem

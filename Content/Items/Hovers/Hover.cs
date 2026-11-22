@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Hovers
+namespace StarLightRiverZhSand.Content.Items.Hovers
 {
 	internal abstract class Hover : ModItem
 	{

@@ -1,13 +1,13 @@
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Content.Tiles.Permafrost;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.ScreenTargetSystem;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Content.Tiles.Permafrost;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.ScreenTargetSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.DataStructures;
 
-namespace StarlightRiver.Core.Systems.CutawaySystem
+namespace StarLightRiverZhSand.Core.Systems.CutawaySystem
 {
 	internal class CutawayHandler : ModSystem
 	{

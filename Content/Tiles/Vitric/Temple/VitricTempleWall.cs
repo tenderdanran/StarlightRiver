@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Core.Systems;
-using StarlightRiver.Core.Systems.NoBuildingSystem;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Core.Systems;
+using StarLightRiverZhSand.Core.Systems.NoBuildingSystem;
 using Terraria.Graphics;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Vitric.Temple
+namespace StarLightRiverZhSand.Content.Tiles.Vitric.Temple
 {
 	class VitricTempleWall : ModWall
 	{

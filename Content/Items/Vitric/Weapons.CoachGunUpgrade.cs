@@ -1,16 +1,16 @@
-using StarlightRiver.Content.Buffs;
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Content.Items.Misc;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Core.Systems.ExposureSystem;
-using StarlightRiver.Core.Systems.PixelationSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Buffs;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Content.Items.Misc;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Core.Systems.ExposureSystem;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.DataStructures;
 using Terraria.ID;
-namespace StarlightRiver.Content.Items.Vitric
+namespace StarLightRiverZhSand.Content.Items.Vitric
 {
 	public class CoachGunUpgrade : ModItem
 	{

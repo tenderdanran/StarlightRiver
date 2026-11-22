@@ -1,7 +1,7 @@
 using System;
 using Terraria.DataStructures;
 
-namespace StarlightRiver.Content.CustomHooks
+namespace StarLightRiverZhSand.Content.CustomHooks
 {
 	class PlayerLayerManipulation : ModSystem
 	{

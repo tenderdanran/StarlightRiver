@@ -1,12 +1,12 @@
-using StarlightRiver.Content.Buffs.Summon;
-using StarlightRiver.Content.Tiles.Palestone;
+using StarLightRiverZhSand.Content.Buffs.Summon;
+using StarLightRiverZhSand.Content.Tiles.Palestone;
 using System;
 using System.Linq;
 using Terraria.DataStructures;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Palestone
+namespace StarLightRiverZhSand.Content.Items.Palestone
 {
 	public class PalestoneNail : ModItem
 	{

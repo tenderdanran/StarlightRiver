@@ -1,10 +1,10 @@
-using StarlightRiver.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
 using System;
 using Terraria.GameContent.UI.Elements;
 using Terraria.UI;
 using Terraria.UI.Chat;
 
-namespace StarlightRiver.Content.GUI
+namespace StarLightRiverZhSand.Content.GUI
 {
 	internal class KeybindHelperManager : ModSystem
 	{

@@ -1,6 +1,6 @@
-using StarlightRiver.Content.Tiles.Permafrost;
+using StarLightRiverZhSand.Content.Tiles.Permafrost;
 
-namespace StarlightRiver.Content.Biomes
+namespace StarLightRiverZhSand.Content.Biomes
 {
 	public class PermafrostTempleBiome : ModBiome
 	{

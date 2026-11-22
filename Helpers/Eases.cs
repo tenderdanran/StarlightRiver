@@ -1,6 +1,6 @@
 using System;
 
-namespace StarlightRiver.Helpers
+namespace StarLightRiverZhSand.Helpers
 {
 	public static class Eases
 	{

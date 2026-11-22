@@ -1,12 +1,12 @@
-using StarlightRiver.Content.Buffs;
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Core.Systems.ExposureSystem;
-using StarlightRiver.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Content.Buffs;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Core.Systems.ExposureSystem;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
 using System;
 using System.Linq;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.MechBoss
+namespace StarLightRiverZhSand.Content.Items.MechBoss
 {
 	internal class PlasmaCutter : ModItem
 	{

@@ -1,7 +1,7 @@
-using StarlightRiver.Content.NPCs.Misc;
+using StarLightRiverZhSand.Content.NPCs.Misc;
 using Terraria.DataStructures;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	public partial class StarlightWorld : ModSystem
 	{

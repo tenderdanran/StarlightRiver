@@ -1,5 +1,5 @@
-using StarlightRiver.Core.Systems.BarrierSystem;
-using StarlightRiver.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -7,7 +7,7 @@ using Terraria.GameContent;
 using Terraria.ID;
 using static tModPorter.ProgressUpdate;
 
-namespace StarlightRiver.Content.Items.Geomancer
+namespace StarLightRiverZhSand.Content.Items.Geomancer
 {
 	public class EmeraldHeart : ModItem
 	{

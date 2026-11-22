@@ -1,6 +1,6 @@
 using System;
 
-namespace StarlightRiver.Compat.BossChecklist
+namespace StarLightRiverZhSand.Compat.BossChecklist
 {
 	class AuroraclePortrait
 	{

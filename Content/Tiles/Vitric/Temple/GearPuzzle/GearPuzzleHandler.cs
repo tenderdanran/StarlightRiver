@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
 using System;
 using System.IO;
 using Terraria.DataStructures;
 using Terraria.ModLoader.IO;
 
-namespace StarlightRiver.Content.Tiles.Vitric.Temple.GearPuzzle
+namespace StarLightRiverZhSand.Content.Tiles.Vitric.Temple.GearPuzzle
 {
 	class GearPuzzleHandler : ModSystem
 	{

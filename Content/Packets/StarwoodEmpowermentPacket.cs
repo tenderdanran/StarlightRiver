@@ -1,12 +1,12 @@
 using NetEasy;
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Content.Items;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Content.Items;
 using System;
 using Terraria.DataStructures;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Packets
+namespace StarLightRiverZhSand.Content.Packets
 {
 	[Serializable]
 	public class StarwoodEmpowermentPacket : Module

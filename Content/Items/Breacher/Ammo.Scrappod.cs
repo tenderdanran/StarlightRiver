@@ -1,8 +1,8 @@
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Helpers;
 using Terraria.Audio;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Breacher
+namespace StarLightRiverZhSand.Content.Items.Breacher
 {
 	public class ScrappodItem : ModItem
 	{

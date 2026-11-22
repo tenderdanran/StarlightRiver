@@ -4,7 +4,7 @@ using Terraria.DataStructures;
 using Terraria.Map;
 using Terraria.UI;
 
-namespace StarlightRiver.Content.Archaeology
+namespace StarLightRiverZhSand.Content.Archaeology
 {
 	public class ArchaeologyHandler : ModSystem
 	{

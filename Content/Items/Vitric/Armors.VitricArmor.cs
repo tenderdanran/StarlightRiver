@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.GUI;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.GUI;
+using StarLightRiverZhSand.Helpers;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Vitric
+namespace StarLightRiverZhSand.Content.Items.Vitric
 {
 	[AutoloadEquip(EquipType.Head)]
 	public class VitricHead : ModItem

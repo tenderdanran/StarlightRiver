@@ -1,6 +1,6 @@
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -10,7 +10,7 @@ using Terraria.Graphics.Effects;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Dungeon
+namespace StarLightRiverZhSand.Content.Items.Dungeon
 {
 	class TwistSword : ModItem
 	{

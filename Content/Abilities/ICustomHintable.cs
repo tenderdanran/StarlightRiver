@@ -1,4 +1,4 @@
-namespace StarlightRiver.Content.Abilities
+namespace StarLightRiverZhSand.Content.Abilities
 {
 	/// <summary>
 	/// To be implemented by NPCs, Projectiles, and Tiles which should give hints when the hint ability is used

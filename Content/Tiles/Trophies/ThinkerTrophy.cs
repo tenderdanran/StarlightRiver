@@ -1,6 +1,6 @@
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 
-namespace StarlightRiver.Content.Tiles.Trophies
+namespace StarLightRiverZhSand.Content.Tiles.Trophies
 {
 	class ThinkerTrophy : ModTile
 	{

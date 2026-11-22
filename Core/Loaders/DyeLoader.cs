@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Items.Geomancer;
+using StarLightRiverZhSand.Content.Items.Geomancer;
 using Terraria.Graphics.Effects;
 using Terraria.Graphics.Shaders;
 
-namespace StarlightRiver.Core.Loaders
+namespace StarLightRiverZhSand.Core.Loaders
 {
 	class DyeLoader : IOrderedLoadable
 	{

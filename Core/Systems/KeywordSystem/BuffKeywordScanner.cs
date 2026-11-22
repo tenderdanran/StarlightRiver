@@ -1,5 +1,5 @@
-using StarlightRiver.Content.Configs;
-using StarlightRiver.Core.Systems.InstancedBuffSystem;
+using StarLightRiverZhSand.Content.Configs;
+using StarLightRiverZhSand.Core.Systems.InstancedBuffSystem;
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
@@ -9,7 +9,7 @@ using System.Text.RegularExpressions;
 using Terraria.ID;
 using Terraria.UI.Chat;
 
-namespace StarlightRiver.Core.Systems.KeywordSystem
+namespace StarLightRiverZhSand.Core.Systems.KeywordSystem
 {
 	internal class BuffKeywordScanner : GlobalItem
 	{

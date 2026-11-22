@@ -1,4 +1,4 @@
-namespace StarlightRiver.Content.Dusts.ArtifactSparkles
+namespace StarLightRiverZhSand.Content.Dusts.ArtifactSparkles
 {
 	abstract class ArtifactSparkle : ModDust
 	{

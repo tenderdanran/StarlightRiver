@@ -1,8 +1,8 @@
-using StarlightRiver.Content.NPCs.TownUpgrade;
-using StarlightRiver.Content.Tiles;
-using StarlightRiver.Core.Loaders.UILoading;
-using StarlightRiver.Core.Systems.NPCUpgradeSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.NPCs.TownUpgrade;
+using StarLightRiverZhSand.Content.Tiles;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Core.Systems.NPCUpgradeSystem;
+using StarLightRiverZhSand.Helpers;
 using System.Collections.Generic;
 using Terraria.GameContent;
 using Terraria.GameContent.UI.Elements;
@@ -10,7 +10,7 @@ using Terraria.ID;
 using Terraria.UI;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.GUI
+namespace StarLightRiverZhSand.Content.GUI
 {
 	class TownQuestList : SmartUIState
 	{

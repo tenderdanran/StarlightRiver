@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Abilities.Faewhip;
-using StarlightRiver.Content.Abilities.Hint;
-using StarlightRiver.Content.GUI;
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.NPCs.Starlight;
-using StarlightRiver.Core.Systems;
-using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Abilities.Faewhip;
+using StarLightRiverZhSand.Content.Abilities.Hint;
+using StarLightRiverZhSand.Content.GUI;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.NPCs.Starlight;
+using StarLightRiverZhSand.Core.Systems;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -15,7 +15,7 @@ using Terraria.Audio;
 using Terraria.Graphics.Effects;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Pickups
+namespace StarLightRiverZhSand.Content.Pickups
 {
 	internal class StarsightPickup : AbilityPickup
 	{

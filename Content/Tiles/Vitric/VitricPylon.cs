@@ -1,5 +1,5 @@
 using ReLogic.Content;
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using Terraria.DataStructures;
 using Terraria.GameContent;
 using Terraria.ID;
@@ -7,7 +7,7 @@ using Terraria.Map;
 using Terraria.ModLoader.Default;
 using Terraria.ObjectData;
 
-namespace StarlightRiver.Content.Tiles.Vitric
+namespace StarLightRiverZhSand.Content.Tiles.Vitric
 {
 	public class VitricPylon : ModPylon
 	{

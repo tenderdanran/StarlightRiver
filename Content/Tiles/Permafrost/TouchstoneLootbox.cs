@@ -1,12 +1,12 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Items.Permafrost;
-using StarlightRiver.Core.Systems;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.Permafrost;
+using StarLightRiverZhSand.Core.Systems;
 using System.Collections.Generic;
 using Terraria.ID;
 using Terraria.ObjectData;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Permafrost
+namespace StarLightRiverZhSand.Content.Tiles.Permafrost
 {
 	class TouchstoneLootbox : LootChest
 	{

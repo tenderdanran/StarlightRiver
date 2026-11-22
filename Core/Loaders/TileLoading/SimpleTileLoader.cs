@@ -1,9 +1,9 @@
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using Terraria.Audio;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Core.Loaders.TileLoading
+namespace StarLightRiverZhSand.Core.Loaders.TileLoading
 {
 	public abstract class SimpleTileLoader : IOrderedLoadable, IPostLoadable
 	{

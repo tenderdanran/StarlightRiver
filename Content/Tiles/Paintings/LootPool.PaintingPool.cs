@@ -1,6 +1,6 @@
-using StarlightRiver.Core.Systems.ChestLootSystem;
+using StarLightRiverZhSand.Core.Systems.ChestLootSystem;
 
-namespace StarlightRiver.Content.Tiles.Paintings
+namespace StarLightRiverZhSand.Content.Tiles.Paintings
 {
 	public class PaintingPool : LootPool
 	{

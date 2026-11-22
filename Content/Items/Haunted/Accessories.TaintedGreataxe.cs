@@ -1,15 +1,15 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Items.Gravedigger;
-using StarlightRiver.Content.Items.Misc;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.Gravedigger;
+using StarLightRiverZhSand.Content.Items.Misc;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Haunted
+namespace StarLightRiverZhSand.Content.Items.Haunted
 {
 	public class TaintedGreataxe : CursedAccessory
 	{

@@ -1,6 +1,6 @@
-using StarlightRiver.Content.Items.BuriedArtifacts;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Content.Items.BuriedArtifacts;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
 using System;
 using System.Collections.Generic;
 using Terraria.DataStructures;
@@ -8,7 +8,7 @@ using Terraria.Graphics.Effects;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Geomancer
+namespace StarLightRiverZhSand.Content.Items.Geomancer
 {
 	[AutoloadEquip(EquipType.Head)]
 	public class GeomancerHood : ModItem, IArmorLayerDrawable

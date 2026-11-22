@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Physics;
-using StarlightRiver.Core.Systems.DummyTileSystem;
-using StarlightRiver.Core.VerletGenerators;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Physics;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Core.VerletGenerators;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Vitric.Temple
+namespace StarLightRiverZhSand.Content.Tiles.Vitric.Temple
 {
 	class LowWindBanner : DummyTile
 	{

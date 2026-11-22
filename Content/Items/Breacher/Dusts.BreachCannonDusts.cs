@@ -1,6 +1,6 @@
-using StarlightRiver.Core.Loaders;
+using StarLightRiverZhSand.Core.Loaders;
 
-namespace StarlightRiver.Content.Items.Breacher
+namespace StarLightRiverZhSand.Content.Items.Breacher
 {
 	public class BreachImpactGlow : Dusts.Glow
 	{

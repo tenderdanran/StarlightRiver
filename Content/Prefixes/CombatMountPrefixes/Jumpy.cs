@@ -1,7 +1,7 @@
-using StarlightRiver.Core.Systems.CombatMountSystem;
+using StarLightRiverZhSand.Core.Systems.CombatMountSystem;
 using System.Collections.Generic;
 
-namespace StarlightRiver.Content.Prefixes.CombatMountPrefixes
+namespace StarLightRiverZhSand.Content.Prefixes.CombatMountPrefixes
 {
 	public class Jumpy : CombatMountPrefix
 	{

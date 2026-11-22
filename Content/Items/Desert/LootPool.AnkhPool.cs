@@ -1,7 +1,7 @@
-using StarlightRiver.Core.Systems.ChestLootSystem;
+using StarLightRiverZhSand.Core.Systems.ChestLootSystem;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Desert
+namespace StarLightRiverZhSand.Content.Items.Desert
 {
 	public class AnkhPool : LootPool
 	{

@@ -1,13 +1,13 @@
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
 using System.Collections.Generic;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Magnet
+namespace StarLightRiverZhSand.Content.Items.Magnet
 {
 	public class UnstableCapacitator : SmartAccessory
 	{

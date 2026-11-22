@@ -5,7 +5,7 @@ using Terraria.DataStructures;
 using Terraria.GameContent.Drawing;
 using Terraria.Graphics.Renderers;
 
-namespace StarlightRiver.Core.Systems.FoliageLayerSystem
+namespace StarLightRiverZhSand.Core.Systems.FoliageLayerSystem
 {
 	internal class FoliageLayerSystem : ModSystem
 	{

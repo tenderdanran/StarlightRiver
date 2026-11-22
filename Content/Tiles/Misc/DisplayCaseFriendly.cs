@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using Terraria.DataStructures;
 
-namespace StarlightRiver.Content.Tiles.Misc
+namespace StarLightRiverZhSand.Content.Tiles.Misc
 {
 	class DisplayCaseFriendly : DisplayCase
 	{

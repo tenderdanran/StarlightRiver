@@ -1,5 +1,5 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Helpers;
 using System;
 using Terraria.DataStructures;
 using Terraria.Enums;
@@ -7,7 +7,7 @@ using Terraria.ID;
 using Terraria.ObjectData;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Mushroom
+namespace StarLightRiverZhSand.Content.Tiles.Mushroom
 {
 	class Vibeshroom : ModTile
 	{

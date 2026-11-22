@@ -1,7 +1,7 @@
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
 
 using System;
 using System.Collections.Generic;
@@ -11,7 +11,7 @@ using Terraria.GameContent;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Moonstone
+namespace StarLightRiverZhSand.Content.Items.Moonstone
 {
 	public class Datsuzei : ModItem
 	{

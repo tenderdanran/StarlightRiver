@@ -1,4 +1,4 @@
-using StarlightRiver.Content.NPCs.BaseTypes;
+using StarLightRiverZhSand.Content.NPCs.BaseTypes;
 using System;
 using System.Linq;
 using Terraria.DataStructures;
@@ -6,7 +6,7 @@ using Terraria.GameContent.Bestiary;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Bosses.SquidBoss
+namespace StarLightRiverZhSand.Content.Bosses.SquidBoss
 {
 	public class Tentacle : ModNPC, IUnderwater
 	{

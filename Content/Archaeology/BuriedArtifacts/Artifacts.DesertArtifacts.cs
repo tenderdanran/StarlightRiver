@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items.BuriedArtifacts;
-using StarlightRiver.Content.Items.Desert;
+using StarLightRiverZhSand.Content.Items.BuriedArtifacts;
+using StarLightRiverZhSand.Content.Items.Desert;
 
-namespace StarlightRiver.Content.Archaeology.BuriedArtifacts
+namespace StarLightRiverZhSand.Content.Archaeology.BuriedArtifacts
 {
 	public class WhipArtifact : DesertArtifact
 	{

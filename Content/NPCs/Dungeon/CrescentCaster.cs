@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.BarrierSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -10,7 +10,7 @@ using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 using Terraria.ModLoader.Utilities;
 
-namespace StarlightRiver.Content.NPCs.Dungeon
+namespace StarLightRiverZhSand.Content.NPCs.Dungeon
 {
 	internal class CrescentCaster : ModNPC, IDrawPrimitive
 	{

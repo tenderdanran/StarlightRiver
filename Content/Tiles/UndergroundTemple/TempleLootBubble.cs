@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Items.UndergroundTemple;
-using StarlightRiver.Core.Systems;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.UndergroundTemple;
+using StarLightRiverZhSand.Core.Systems;
 using System.Collections.Generic;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.UndergroundTemple
+namespace StarLightRiverZhSand.Content.Tiles.UndergroundTemple
 {
 	class TempleLootBubble : LootBubble
 	{

@@ -1,7 +1,7 @@
 using NetEasy;
 using System;
 
-namespace StarlightRiver.Content.Packets
+namespace StarLightRiverZhSand.Content.Packets
 {
 	[Serializable]
 	public class OnPlayerHitNPCPacket : Module

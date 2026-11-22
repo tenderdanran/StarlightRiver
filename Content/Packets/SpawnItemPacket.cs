@@ -1,11 +1,11 @@
 using NetEasy;
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Content.Tiles.Forest;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Content.Tiles.Forest;
 using System;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Packets
+namespace StarLightRiverZhSand.Content.Packets
 {
 	[Serializable]
 	public class SpawnItemPacket : Module

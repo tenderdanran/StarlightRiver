@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Items.Utility;
-using StarlightRiver.Content.Tiles.Moonstone;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Core.Systems.ScreenTargetSystem;
+using StarLightRiverZhSand.Content.Items.Utility;
+using StarLightRiverZhSand.Content.Tiles.Moonstone;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Core.Systems.ScreenTargetSystem;
 using System;
 using System.Linq;
 using System.Reflection;
@@ -12,7 +12,7 @@ using Terraria.Graphics.Shaders;
 using Terraria.ID;
 using Terraria.ModLoader.IO;
 
-namespace StarlightRiver.Content.Biomes
+namespace StarLightRiverZhSand.Content.Biomes
 {
 	public class MoonstoneBiome : ModBiome
 	{

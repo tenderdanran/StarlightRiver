@@ -1,8 +1,8 @@
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.ScreenTargetSystem;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.ScreenTargetSystem;
 using Terraria.Graphics.Effects;
 
-namespace StarlightRiver.Core.Systems.MetaballSystem
+namespace StarLightRiverZhSand.Core.Systems.MetaballSystem
 {
 	public abstract class MetaballActor : IOrderedLoadable
 	{

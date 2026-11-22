@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Content.Items.Moonstone;
-using StarlightRiver.Core.Systems.BarrierSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Content.Items.Moonstone;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.IO;
 using Terraria.DataStructures;
@@ -9,7 +9,7 @@ using Terraria.GameContent.Bestiary;
 using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.NPCs.Moonstone
+namespace StarLightRiverZhSand.Content.NPCs.Moonstone
 {
 	//bestiary needs to be done but there isnt a moonstone bestiary template thingy
 	public class AngryCrescent : ModNPC

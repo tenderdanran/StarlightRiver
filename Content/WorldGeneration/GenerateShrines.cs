@@ -1,11 +1,11 @@
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Helpers;
 using System.Collections.Generic;
 using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.IO;
 using Terraria.WorldBuilding;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	public partial class StarlightWorld
 	{

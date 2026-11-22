@@ -1,5 +1,5 @@
-using StarlightRiver.Content.Tiles.CrashTech;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Tiles.CrashTech;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using Terraria;
@@ -8,7 +8,7 @@ using Terraria.ID;
 using Terraria.Utilities;
 using static Terraria.ModLoader.PlayerDrawLayer;
 
-namespace StarlightRiver.Content.Items.Food.Special
+namespace StarLightRiverZhSand.Content.Items.Food.Special
 {
 	internal class JungleSalad : BonusIngredient
 	{

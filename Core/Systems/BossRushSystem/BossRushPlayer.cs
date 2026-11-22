@@ -1,9 +1,9 @@
-using StarlightRiver.Content.GUI;
-using StarlightRiver.Core.Loaders.UILoading;
-using StarlightRiver.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Content.GUI;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
 using Terraria.ID;
 
-namespace StarlightRiver.Core.Systems.BossRushSystem
+namespace StarLightRiverZhSand.Core.Systems.BossRushSystem
 {
 	/// <summary>
 	/// Handles score penalty on getting hit

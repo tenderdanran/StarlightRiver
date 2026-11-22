@@ -1,10 +1,10 @@
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Helpers;
 using System;
 using Terraria.DataStructures;
 using Terraria.GameContent;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Misc
+namespace StarLightRiverZhSand.Content.Items.Misc
 {
 	public class Gunchucks : ModItem
 	{

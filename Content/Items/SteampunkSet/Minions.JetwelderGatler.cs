@@ -2,7 +2,7 @@ using System;
 using System.Linq;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.SteampunkSet
+namespace StarLightRiverZhSand.Content.Items.SteampunkSet
 {
 	public class JetwelderGatler : ModProjectile
 	{

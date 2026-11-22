@@ -1,8 +1,8 @@
-using StarlightRiver.Content.GUI.Config;
+using StarLightRiverZhSand.Content.GUI.Config;
 using System.ComponentModel;
 using Terraria.ModLoader.Config;
 
-namespace StarlightRiver.Content.Configs
+namespace StarLightRiverZhSand.Content.Configs
 {
 	public enum OverlayState
 	{

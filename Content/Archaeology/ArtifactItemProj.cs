@@ -2,7 +2,7 @@ using System;
 using System.IO;
 using Terraria.DataStructures;
 
-namespace StarlightRiver.Content.Archaeology
+namespace StarLightRiverZhSand.Content.Archaeology
 {
 	public class ArtifactItemProj : ModProjectile
 	{

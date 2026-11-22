@@ -1,8 +1,8 @@
-using StarlightRiver.Core.Systems;
-using StarlightRiver.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Core.Systems;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
 using System;
 
-namespace StarlightRiver.Content.Items.BarrierDye
+namespace StarLightRiverZhSand.Content.Items.BarrierDye
 {
 	public abstract class BarrierDye : ModItem
 	{

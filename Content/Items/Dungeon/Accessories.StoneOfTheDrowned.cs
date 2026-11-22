@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Items.Haunted;
-using StarlightRiver.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.Haunted;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
 using System;
 using System.Reflection;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Dungeon
+namespace StarLightRiverZhSand.Content.Items.Dungeon
 {
 	public class StoneOfTheDrowned : SmartAccessory
 	{

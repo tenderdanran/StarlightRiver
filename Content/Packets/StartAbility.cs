@@ -1,8 +1,8 @@
 using NetEasy;
-using StarlightRiver.Content.Abilities;
+using StarLightRiverZhSand.Content.Abilities;
 using System;
 
-namespace StarlightRiver.Content.Packets
+namespace StarLightRiverZhSand.Content.Packets
 {
 	[Serializable]
 	public class StartAbility : Module

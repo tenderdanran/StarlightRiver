@@ -1,13 +1,13 @@
 using ReLogic.Graphics;
-using StarlightRiver.Core.Loaders.UILoading;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using Terraria.GameContent.UI.Elements;
 using Terraria.UI;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.GUI
+namespace StarLightRiverZhSand.Content.GUI
 {
 	public class MessageBox : SmartUIState
 	{

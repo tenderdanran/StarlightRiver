@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items.Utility;
-using StarlightRiver.Core.Systems.ChestLootSystem;
+using StarLightRiverZhSand.Content.Items.Utility;
+using StarLightRiverZhSand.Core.Systems.ChestLootSystem;
 
-namespace StarlightRiver.Content.Items.Dungeon
+namespace StarLightRiverZhSand.Content.Items.Dungeon
 {
 	public class DungeonPool : LootPool
 	{

@@ -1,6 +1,6 @@
 using System.Collections.Generic;
 
-namespace StarlightRiver.Helpers
+namespace StarLightRiverZhSand.Helpers
 {
 	public static class MinionTargetingHelper
 	{

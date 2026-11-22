@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Helpers;
 using System;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Forest
+namespace StarLightRiverZhSand.Content.Tiles.Forest
 {
 	public class LeafWall : ModWall
 	{

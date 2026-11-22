@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Items.Food;
-using StarlightRiver.Content.Items.Food.Special;
-using StarlightRiver.Content.Items.Utility;
-using StarlightRiver.Core.Loaders.UILoading;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Items.Food;
+using StarLightRiverZhSand.Content.Items.Food.Special;
+using StarLightRiverZhSand.Content.Items.Utility;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Helpers;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.GameContent;
@@ -12,7 +12,7 @@ using Terraria.ID;
 using Terraria.UI;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.GUI
+namespace StarLightRiverZhSand.Content.GUI
 {
 	public class CookingUI : SmartUIState
 	{

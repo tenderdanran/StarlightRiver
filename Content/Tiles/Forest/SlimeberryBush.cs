@@ -1,5 +1,5 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Packets;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Packets;
 using Terraria.DataStructures;
 using Terraria.Enums;
 using Terraria.GameContent.ItemDropRules;
@@ -7,7 +7,7 @@ using Terraria.ID;
 using Terraria.ObjectData;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Forest
+namespace StarLightRiverZhSand.Content.Tiles.Forest
 {
 	public class SlimeberryBush : ModTile
 	{

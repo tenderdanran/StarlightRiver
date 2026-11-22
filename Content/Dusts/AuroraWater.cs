@@ -1,6 +1,6 @@
-using StarlightRiver.Core.Systems.AuroraWaterSystem;
+using StarLightRiverZhSand.Core.Systems.AuroraWaterSystem;
 
-namespace StarlightRiver.Content.Dusts
+namespace StarLightRiverZhSand.Content.Dusts
 {
 	public class AuroraWater : ModDust
 	{

@@ -1,12 +1,12 @@
 /*using Microsoft.Xna.Framework;
-using StarlightRiver.Content.Buffs.Summon;
-using StarlightRiver.Core;
+using StarLightRiverZhSand.Content.Buffs.Summon;
+using StarLightRiverZhSand.Core;
 using Terraria;
 using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-namespace StarlightRiver.Content.Items.Vitric
+namespace StarLightRiverZhSand.Content.Items.Vitric
 {
 	public class VitricSummon : ModItem
 	{

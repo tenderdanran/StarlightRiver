@@ -1,7 +1,7 @@
 using ReLogic.Peripherals.RGB;
-using StarlightRiver.Content.Items.Hell;
-using StarlightRiver.Content.Items.Infernal;
-using StarlightRiver.Core.Loaders;
+using StarLightRiverZhSand.Content.Items.Hell;
+using StarLightRiverZhSand.Content.Items.Infernal;
+using StarLightRiverZhSand.Core.Loaders;
 using System;
 using System.Collections.Generic;
 using Terraria.GameContent.Bestiary;
@@ -9,7 +9,7 @@ using Terraria.Graphics.Effects;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.NPCs.Actors
+namespace StarLightRiverZhSand.Content.NPCs.Actors
 {
 	internal class HellLavaActor : ModNPC
 	{

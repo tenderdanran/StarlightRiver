@@ -1,11 +1,11 @@
 using Microsoft.Xna.Framework.Graphics;
-using StarlightRiver.Content.Items.Vitric;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.MetaballSystem;
+using StarLightRiverZhSand.Content.Items.Vitric;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.MetaballSystem;
 using System.Linq;
 using Terraria.Graphics.Effects;
 
-namespace StarlightRiver.Content.Items.Misc
+namespace StarLightRiverZhSand.Content.Items.Misc
 {
 	internal class MagmaMetaballs : MetaballActor
 	{

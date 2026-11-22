@@ -1,11 +1,11 @@
-using StarlightRiver.Content.NPCs.TownUpgrade;
+using StarLightRiverZhSand.Content.NPCs.TownUpgrade;
 using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using Terraria.ModLoader.IO;
 
-namespace StarlightRiver.Core.Systems.NPCUpgradeSystem
+namespace StarLightRiverZhSand.Core.Systems.NPCUpgradeSystem
 {
 	internal class NPCUpgradeSystem : ModSystem
 	{

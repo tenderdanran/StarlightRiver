@@ -1,14 +1,14 @@
 using Microsoft.Xna.Framework.Graphics;
-using StarlightRiver.Content.Backgrounds;
-using StarlightRiver.Content.GUI;
-using StarlightRiver.Content.PersistentData;
-using StarlightRiver.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Content.Backgrounds;
+using StarLightRiverZhSand.Content.GUI;
+using StarLightRiverZhSand.Content.PersistentData;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
 using System;
 using Terraria.Audio;
 using Terraria.GameContent.UI.States;
 using Terraria.ID;
 
-namespace StarlightRiver.Core.Systems.BossRushSystem
+namespace StarLightRiverZhSand.Core.Systems.BossRushSystem
 {
 	internal class BossRushGUIHack : ModSystem
 	{

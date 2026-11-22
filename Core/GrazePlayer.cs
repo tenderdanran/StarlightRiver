@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Helpers;
 using System.Collections.Generic;
 using Terraria.Audio;
 using Terraria.ID;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	/// <summary>
 	/// A ModPlayer containing all logic for "grazing" effects of enemy projectiles (near misses)

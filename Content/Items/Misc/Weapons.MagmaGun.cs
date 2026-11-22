@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Items.Vitric;
+using StarLightRiverZhSand.Content.Items.Vitric;
 using System;
 using System.Collections.Generic;
 using Terraria.DataStructures;
 using Terraria.Enums;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Misc
+namespace StarLightRiverZhSand.Content.Items.Misc
 {
 	public class MagmaGun : ModItem
 	{

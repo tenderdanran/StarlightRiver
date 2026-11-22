@@ -7,7 +7,7 @@ using Terraria.ModLoader.IO;
 using Terraria.UI.Chat;
 using Terraria.Utilities;
 
-namespace StarlightRiver.Content.Items.BaseTypes
+namespace StarLightRiverZhSand.Content.Items.BaseTypes
 {
 	class RelicItem : GlobalItem
 	{

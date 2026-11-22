@@ -1,4 +1,4 @@
-namespace StarlightRiver.Content.NPCs.TownUpgrade
+namespace StarLightRiverZhSand.Content.NPCs.TownUpgrade
 {
 	class MerchantUpgrade : TownUpgrade
 	{

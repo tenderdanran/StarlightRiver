@@ -1,6 +1,6 @@
 using Terraria.DataStructures;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	internal interface IGlowingItem
 	{

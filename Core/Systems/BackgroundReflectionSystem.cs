@@ -1,8 +1,8 @@
 using Microsoft.Xna.Framework.Graphics;
-using StarlightRiver.Content.Bosses.SquidBoss;
-using StarlightRiver.Content.Configs;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.ScreenTargetSystem;
+using StarLightRiverZhSand.Content.Bosses.SquidBoss;
+using StarLightRiverZhSand.Content.Configs;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.ScreenTargetSystem;
 using System;
 using System.Reflection;
 using Terraria.DataStructures;
@@ -11,7 +11,7 @@ using Terraria.Graphics.Effects;
 using Terraria.Graphics.Shaders;
 using Terraria.ID;
 
-namespace StarlightRiver.Core.Systems
+namespace StarLightRiverZhSand.Core.Systems
 {
 	class BackgroundReflectionSystem : ModSystem
 	{

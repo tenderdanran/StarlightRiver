@@ -1,7 +1,7 @@
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Magnet
+namespace StarLightRiverZhSand.Content.Items.Magnet
 {
 	class UnchargedMagnet : ModItem
 	{

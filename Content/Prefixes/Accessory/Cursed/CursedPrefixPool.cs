@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace StarlightRiver.Content.Prefixes.Accessory.Cursed
+namespace StarLightRiverZhSand.Content.Prefixes.Accessory.Cursed
 {
 	internal static class CursedPrefixPool
 	{

@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Buffs;
+using StarLightRiverZhSand.Content.Buffs;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.SteampunkSet
+namespace StarLightRiverZhSand.Content.Items.SteampunkSet
 {
 	public class Cogwheel : ModItem
 	{

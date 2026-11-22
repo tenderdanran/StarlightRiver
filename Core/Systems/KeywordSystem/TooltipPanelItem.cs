@@ -6,7 +6,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Terraria.UI.Chat;
 
-namespace StarlightRiver.Core.Systems.KeywordSystem
+namespace StarLightRiverZhSand.Core.Systems.KeywordSystem
 {
 	internal class PanelDraw
 	{

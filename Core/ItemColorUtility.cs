@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using Terraria.ID;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	internal static class ItemColorUtility
 	{

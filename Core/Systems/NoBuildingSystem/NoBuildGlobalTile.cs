@@ -1,5 +1,5 @@
-using StarlightRiver.Content.Bosses.SquidBoss;
-using StarlightRiver.Content.Tiles.Permafrost;
+using StarLightRiverZhSand.Content.Bosses.SquidBoss;
+using StarLightRiverZhSand.Content.Tiles.Permafrost;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -7,7 +7,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Terraria.ID;
 
-namespace StarlightRiver.Core.Systems.NoBuildingSystem
+namespace StarLightRiverZhSand.Core.Systems.NoBuildingSystem
 {
 	class NoBuildGlobalTile : GlobalTile
 	{

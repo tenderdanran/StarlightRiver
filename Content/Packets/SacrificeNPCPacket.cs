@@ -4,7 +4,7 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.Localization;
 
-namespace StarlightRiver.Content.Packets
+namespace StarLightRiverZhSand.Content.Packets
 {
 	/// <summary>
 	/// We use this to exchange one NPC for another. This is useful for NPCs that switch to different types of themselves, and so on.

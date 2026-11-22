@@ -6,7 +6,7 @@ using System.Text;
 using System.Threading.Tasks;
 using static Terraria.GameContent.Biomes.DunesBiome;
 
-namespace StarlightRiver.Core.Systems.ArmatureSystem
+namespace StarLightRiverZhSand.Core.Systems.ArmatureSystem
 {
 	internal struct ArmSegment
 	{

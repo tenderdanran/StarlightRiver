@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items.ArmsDealer;
+using StarLightRiverZhSand.Content.Items.ArmsDealer;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.NPCs.TownModifications
+namespace StarLightRiverZhSand.Content.NPCs.TownModifications
 {
 	internal class ArmsDealerShopAdditions : GlobalNPC
 	{

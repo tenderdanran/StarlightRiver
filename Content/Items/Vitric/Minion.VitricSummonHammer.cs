@@ -1,8 +1,8 @@
 //using Microsoft.Xna.Framework;
 //using Microsoft.Xna.Framework.Graphics;
-//using StarlightRiver.Content.Buffs.Summon;
-//using StarlightRiver.Core;
-//using StarlightRiver.Helpers;
+//using StarLightRiverZhSand.Content.Buffs.Summon;
+//using StarLightRiverZhSand.Core;
+//using StarLightRiverZhSand.Helpers;
 //using System;
 //using Terraria;
 //using Terraria.DataStructures;
@@ -10,7 +10,7 @@
 //using Terraria.ID;
 //using Terraria.ModLoader;
 
-//namespace StarlightRiver.Content.Items.Vitric //TODO: Rewrite this entire file its a hot mess
+//namespace StarLightRiverZhSand.Content.Items.Vitric //TODO: Rewrite this entire file its a hot mess
 //{
 //	public class VitricSummonHammer : ModProjectile
 //    {

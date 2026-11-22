@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Tiles.Underground;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Tiles.Underground;
+using StarLightRiverZhSand.Helpers;
 using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.IO;
 using Terraria.WorldBuilding;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	public partial class StarlightWorld
 	{

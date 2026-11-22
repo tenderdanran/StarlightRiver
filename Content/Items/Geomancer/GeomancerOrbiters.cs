@@ -1,7 +1,7 @@
 using System;
 using Terraria.GameContent;
 
-namespace StarlightRiver.Content.Items.Geomancer
+namespace StarLightRiverZhSand.Content.Items.Geomancer
 {
 	public abstract class GeoProj : ModProjectile
 	{

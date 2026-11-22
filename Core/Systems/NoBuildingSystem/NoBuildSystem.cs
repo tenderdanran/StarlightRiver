@@ -1,12 +1,12 @@
-using StarlightRiver.Content.Bosses.SquidBoss;
-using StarlightRiver.Content.Tiles.Permafrost;
+using StarLightRiverZhSand.Content.Bosses.SquidBoss;
+using StarLightRiverZhSand.Content.Tiles.Permafrost;
 using System.Collections.Generic;
 using System.IO;
 using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader.IO;
 
-namespace StarlightRiver.Core.Systems.NoBuildingSystem
+namespace StarLightRiverZhSand.Core.Systems.NoBuildingSystem
 {
 	public class NoBuildSystem : ModSystem
 	{

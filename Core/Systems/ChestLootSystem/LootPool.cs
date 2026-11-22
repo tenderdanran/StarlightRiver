@@ -1,7 +1,7 @@
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Helpers;
 using System.Collections.Generic;
 
-namespace StarlightRiver.Core.Systems.ChestLootSystem
+namespace StarLightRiverZhSand.Core.Systems.ChestLootSystem
 {
 	public abstract class LootPool
 	{

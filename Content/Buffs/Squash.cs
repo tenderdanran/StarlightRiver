@@ -1,4 +1,4 @@
-namespace StarlightRiver.Content.Buffs
+namespace StarLightRiverZhSand.Content.Buffs
 {
 	class Squash : ModBuff
 	{

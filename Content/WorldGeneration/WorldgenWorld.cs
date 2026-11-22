@@ -1,11 +1,11 @@
-using StarlightRiver.Core.Systems.ChestLootSystem;
+using StarLightRiverZhSand.Core.Systems.ChestLootSystem;
 using System;
 using System.Collections.Generic;
 using Terraria.GameContent.Generation;
 using Terraria.IO;
 using Terraria.WorldBuilding;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	public partial class StarlightWorld : ModSystem
 	{

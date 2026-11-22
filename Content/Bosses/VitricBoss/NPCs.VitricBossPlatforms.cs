@@ -1,8 +1,8 @@
-using StarlightRiver.Content.NPCs.BaseTypes;
+using StarLightRiverZhSand.Content.NPCs.BaseTypes;
 using System.Linq;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Bosses.VitricBoss
+namespace StarLightRiverZhSand.Content.Bosses.VitricBoss
 {
 	internal class VitricBossPlatformUp : MovingPlatform
 	{

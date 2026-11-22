@@ -1,14 +1,14 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Physics;
-using StarlightRiver.Core.Systems;
-using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Physics;
+using StarLightRiverZhSand.Core.Systems;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
 using Terraria.DataStructures;
 using Terraria.Enums;
 using Terraria.ID;
 using Terraria.ObjectData;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles
+namespace StarLightRiverZhSand.Content.Tiles
 {
 	class VerletBanner : DummyTile
 	{

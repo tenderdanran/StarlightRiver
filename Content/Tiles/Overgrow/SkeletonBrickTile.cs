@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles.Overgrow
+namespace StarLightRiverZhSand.Content.Tiles.Overgrow
 {
 	public class SkeletonBrickTile : ModTile
 	{

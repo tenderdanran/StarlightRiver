@@ -1,9 +1,9 @@
-using StarlightRiver.Content.Items.Misc;
-using StarlightRiver.Content.Tiles.Vitric.Temple;
+using StarLightRiverZhSand.Content.Items.Misc;
+using StarLightRiverZhSand.Content.Tiles.Vitric.Temple;
 using System;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Abilities.Infusions
+namespace StarLightRiverZhSand.Content.Abilities.Infusions
 {
 	class BasicInfusion : InfusionItem
 	{

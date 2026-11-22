@@ -1,4 +1,4 @@
-using StarlightRiver.Core.Systems.AuroraWaterSystem;
+using StarLightRiverZhSand.Core.Systems.AuroraWaterSystem;
 using StructureHelper.Core;
 using System;
 using System.Collections.Generic;
@@ -6,7 +6,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace StarlightRiver.Compat.StructureHelper
+namespace StarLightRiverZhSand.Compat.StructureHelper
 {
 	internal class RegisterData : ModSystem
 	{

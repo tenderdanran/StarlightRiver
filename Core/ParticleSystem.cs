@@ -1,10 +1,10 @@
 using ReLogic.Threading;
-using StarlightRiver.Content.Configs;
+using StarLightRiverZhSand.Content.Configs;
 using System;
 using System.Collections.Generic;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	public class ParticleSystem
 	{

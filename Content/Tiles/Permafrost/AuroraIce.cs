@@ -1,12 +1,12 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Items.Permafrost;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Items.Permafrost;
+using StarLightRiverZhSand.Helpers;
 using System;
 using Terraria.GameContent;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Permafrost
+namespace StarLightRiverZhSand.Content.Tiles.Permafrost
 {
 	class AuroraIce : ModTile
 	{

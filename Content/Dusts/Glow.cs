@@ -1,10 +1,10 @@
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
 using System;
 using System.Net;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Dusts
+namespace StarLightRiverZhSand.Content.Dusts
 {
 	public class Glow : ModDust
 	{

@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Dusts.ArtifactSparkles;
-using StarlightRiver.Content.Tiles.Forest;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Dusts.ArtifactSparkles;
+using StarLightRiverZhSand.Content.Tiles.Forest;
+using StarLightRiverZhSand.Helpers;
 using System;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Misc
+namespace StarLightRiverZhSand.Content.Items.Misc
 {
 	public class EnchantedWateringCan : ModItem
 	{

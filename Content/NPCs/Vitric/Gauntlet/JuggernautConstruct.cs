@@ -1,5 +1,5 @@
-using StarlightRiver.Content.Bosses.GlassMiniboss;
-using StarlightRiver.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Content.Bosses.GlassMiniboss;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
 using System;
 using System.Linq;
 using Terraria.Audio;
@@ -8,7 +8,7 @@ using Terraria.GameContent.Bestiary;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.NPCs.Vitric.Gauntlet
+namespace StarLightRiverZhSand.Content.NPCs.Vitric.Gauntlet
 {
 	internal class JuggernautConstruct : VitricConstructNPC
 	{

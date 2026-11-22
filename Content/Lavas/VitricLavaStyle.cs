@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Biomes;
+using StarLightRiverZhSand.Content.Biomes;
 using Terraria.GameContent;
 
-namespace StarlightRiver.Content.Lavas
+namespace StarLightRiverZhSand.Content.Lavas
 {
 	class VitricLavaStyle : LavaStyle
 	{

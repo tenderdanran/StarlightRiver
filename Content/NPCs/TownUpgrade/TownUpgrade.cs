@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Tiles;
-using StarlightRiver.Core.Systems.NPCUpgradeSystem;
+using StarLightRiverZhSand.Content.Tiles;
+using StarLightRiverZhSand.Core.Systems.NPCUpgradeSystem;
 using System.Collections.Generic;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.NPCs.TownUpgrade
+namespace StarLightRiverZhSand.Content.NPCs.TownUpgrade
 {
 	public abstract class TownUpgrade
 	{

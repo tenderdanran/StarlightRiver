@@ -1,6 +1,6 @@
 using Terraria.DataStructures;
 
-namespace StarlightRiver.Core.PlayerLayers
+namespace StarLightRiverZhSand.Core.PlayerLayers
 {
 	public class ItemMaskLayer : PlayerDrawLayer
 	{

@@ -1,6 +1,6 @@
-using StarlightRiver.Content.Items.Jungle;
-using StarlightRiver.Core.Systems.ChestLootSystem;
-namespace StarlightRiver.Content.Items.Misc
+using StarLightRiverZhSand.Content.Items.Jungle;
+using StarLightRiverZhSand.Core.Systems.ChestLootSystem;
+namespace StarLightRiverZhSand.Content.Items.Misc
 {
 	public class MiscPool : LootPool
 	{

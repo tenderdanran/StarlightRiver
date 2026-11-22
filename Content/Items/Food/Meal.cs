@@ -1,4 +1,4 @@
-using StarlightRiver.Content.Buffs;
+using StarLightRiverZhSand.Content.Buffs;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
@@ -7,7 +7,7 @@ using Terraria.ID;
 using Terraria.ModLoader.IO;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Food
+namespace StarLightRiverZhSand.Content.Items.Food
 {
 	internal class Meal : ModItem
 	{

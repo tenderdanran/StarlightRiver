@@ -1,7 +1,7 @@
 using System;
 using System.Reflection;
 
-namespace StarlightRiver
+namespace StarLightRiverZhSand
 {
 	internal class LocalizationRewriter : ModSystem
 	{

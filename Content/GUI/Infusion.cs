@@ -1,13 +1,13 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Configs;
-using StarlightRiver.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Configs;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.ID;
 using Terraria.UI;
 
-namespace StarlightRiver.Content.GUI
+namespace StarLightRiverZhSand.Content.GUI
 {
 	public class Infusion : SmartUIState
 	{

@@ -1,6 +1,6 @@
 using ReLogic.Graphics;
-using StarlightRiver.Content.Tiles;
-using StarlightRiver.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Content.Tiles;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -9,7 +9,7 @@ using Terraria.ID;
 using Terraria.UI;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.GUI
+namespace StarLightRiverZhSand.Content.GUI
 {
 	public class LootUI : SmartUIState
 	{

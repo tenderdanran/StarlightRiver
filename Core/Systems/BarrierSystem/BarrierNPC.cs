@@ -1,7 +1,7 @@
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Helpers;
 using System;
 
-namespace StarlightRiver.Core.Systems.BarrierSystem
+namespace StarLightRiverZhSand.Core.Systems.BarrierSystem
 {
 	class BarrierNPC : GlobalNPC
 	{

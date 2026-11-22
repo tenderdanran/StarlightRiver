@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items.BaseTypes.Weapons;
-using StarlightRiver.Content.Items.Forest;
-using StarlightRiver.Content.Tiles.Misc;
-using StarlightRiver.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Content.Items.BaseTypes.Weapons;
+using StarLightRiverZhSand.Content.Items.Forest;
+using StarLightRiverZhSand.Content.Tiles.Misc;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -9,7 +9,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Snow
+namespace StarLightRiverZhSand.Content.Items.Snow
 {
 	internal class FrostFlail : BaseHeavyFlail
 	{

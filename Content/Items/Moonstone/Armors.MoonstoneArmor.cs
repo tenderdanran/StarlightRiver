@@ -1,16 +1,16 @@
 using NetEasy;
-using StarlightRiver.Content.GUI;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems;
-using StarlightRiver.Core.Systems.BarrierSystem;
-using StarlightRiver.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Content.GUI;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Moonstone
+namespace StarLightRiverZhSand.Content.Items.Moonstone
 {
 	[AutoloadEquip(EquipType.Head)]
 	public class MoonstoneHead : ModItem

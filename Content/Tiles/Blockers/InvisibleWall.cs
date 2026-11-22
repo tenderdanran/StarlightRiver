@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles.Blockers
+namespace StarLightRiverZhSand.Content.Tiles.Blockers
 {
 	internal class InvisibleWall : ModTile
 	{

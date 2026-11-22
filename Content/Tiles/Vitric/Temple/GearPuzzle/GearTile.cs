@@ -1,4 +1,4 @@
-using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
 using System;
 using System.IO;
 using Terraria.DataStructures;
@@ -6,7 +6,7 @@ using Terraria.ID;
 using Terraria.ModLoader.IO;
 using Terraria.ObjectData;
 
-namespace StarlightRiver.Content.Tiles.Vitric.Temple.GearPuzzle
+namespace StarLightRiverZhSand.Content.Tiles.Vitric.Temple.GearPuzzle
 {
 	public abstract class GearTile : DummyTile
 	{

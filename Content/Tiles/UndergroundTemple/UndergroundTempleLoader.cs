@@ -1,7 +1,7 @@
-using StarlightRiver.Core.Loaders.TileLoading;
+using StarLightRiverZhSand.Core.Loaders.TileLoading;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles.UndergroundTemple
+namespace StarLightRiverZhSand.Content.Tiles.UndergroundTemple
 {
 	class UndergroundTempleLoader : SimpleTileLoader
 	{

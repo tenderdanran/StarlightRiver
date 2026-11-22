@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Configs;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Configs;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.GUI
+namespace StarLightRiverZhSand.Content.GUI
 {
 	public class StaminaOverhead : IOrderedLoadable
 	{

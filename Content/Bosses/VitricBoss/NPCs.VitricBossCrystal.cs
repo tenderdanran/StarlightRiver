@@ -1,18 +1,18 @@
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Content.Foregrounds;
-using StarlightRiver.Content.Packets;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Content.Foregrounds;
+using StarLightRiverZhSand.Content.Packets;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.IO;
 using Terraria.GameContent.Bestiary;
 using Terraria.Graphics.Effects;
 using Terraria.ID;
-using static StarlightRiver.Content.Bosses.VitricBoss.VitricBoss;
+using static StarLightRiverZhSand.Content.Bosses.VitricBoss.VitricBoss;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Bosses.VitricBoss
+namespace StarLightRiverZhSand.Content.Bosses.VitricBoss
 {
 	internal class VitricBossCrystal : ModNPC
 	{

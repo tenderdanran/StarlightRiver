@@ -1,6 +1,6 @@
 using System;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	[Flags]
 	public enum WorldFlags

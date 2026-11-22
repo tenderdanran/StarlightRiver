@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Dusts;
+using StarLightRiverZhSand.Content.Dusts;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.DataStructures;
 
-namespace StarlightRiver.Core.Systems
+namespace StarLightRiverZhSand.Core.Systems
 {
 	class PlayerTargetSystem : ModSystem
 	{

@@ -1,6 +1,6 @@
 using System;
 
-namespace StarlightRiver.Core.Systems.ScreenTargetSystem
+namespace StarLightRiverZhSand.Core.Systems.ScreenTargetSystem
 {
 	public class ScreenTarget
 	{

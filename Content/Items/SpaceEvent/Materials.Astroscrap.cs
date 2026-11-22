@@ -1,6 +1,6 @@
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.SpaceEvent
+namespace StarLightRiverZhSand.Content.Items.SpaceEvent
 {
 	class Astroscrap : ModItem
 	{

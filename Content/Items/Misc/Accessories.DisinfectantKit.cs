@@ -1,9 +1,9 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Helpers;
 using System.Collections.Generic;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Misc
+namespace StarLightRiverZhSand.Content.Items.Misc
 {
 	public class DisinfectantKit : SmartAccessory
 	{

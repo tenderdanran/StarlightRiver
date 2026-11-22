@@ -1,5 +1,5 @@
-using StarlightRiver.Content.Buffs;
-using StarlightRiver.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Content.Buffs;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -7,7 +7,7 @@ using Terraria.ID;
 using Terraria.Utilities;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Misc
+namespace StarLightRiverZhSand.Content.Items.Misc
 {
 	public class ElectroArrow : ModItem
 	{

@@ -1,10 +1,10 @@
-using StarlightRiver.Core.Systems.CombatMountSystem;
+using StarLightRiverZhSand.Core.Systems.CombatMountSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.DataStructures;
 
-namespace StarlightRiver.Content.Items.Permafrost
+namespace StarLightRiverZhSand.Content.Items.Permafrost
 {
 	internal class AuroraThroneMount : CombatMount
 	{

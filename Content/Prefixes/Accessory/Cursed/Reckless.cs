@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using System.Collections.Generic;
 
-namespace StarlightRiver.Content.Prefixes.Accessory.Cursed
+namespace StarLightRiverZhSand.Content.Prefixes.Accessory.Cursed
 {
 	internal class Reckless : ModPrefix
 	{

@@ -1,13 +1,13 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Core.Systems;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Core.Systems;
+using StarLightRiverZhSand.Helpers;
 using Terraria.DataStructures;
 using Terraria.Enums;
 using Terraria.ID;
 using Terraria.ObjectData;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Overgrow
+namespace StarLightRiverZhSand.Content.Tiles.Overgrow
 {
 	class Rock2x2 : ModTile
 	{

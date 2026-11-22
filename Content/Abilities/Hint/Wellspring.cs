@@ -1,14 +1,14 @@
 using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework.Graphics.PackedVector;
-using StarlightRiver.Content.Abilities.ForbiddenWinds;
-using StarlightRiver.Content.Abilities.Infusions;
-using StarlightRiver.Content.Backgrounds;
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Content.Items.Misc;
-using StarlightRiver.Content.Tiles.Underground;
-using StarlightRiver.Content.Tiles.Vitric.Temple;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.ScreenTargetSystem;
+using StarLightRiverZhSand.Content.Abilities.ForbiddenWinds;
+using StarLightRiverZhSand.Content.Abilities.Infusions;
+using StarLightRiverZhSand.Content.Backgrounds;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Content.Items.Misc;
+using StarLightRiverZhSand.Content.Tiles.Underground;
+using StarLightRiverZhSand.Content.Tiles.Vitric.Temple;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.ScreenTargetSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -17,7 +17,7 @@ using System.Threading.Tasks;
 using Terraria.Graphics.Effects;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Abilities.Hint
+namespace StarLightRiverZhSand.Content.Abilities.Hint
 {
 	internal class Wellspring : HintAbility
 	{

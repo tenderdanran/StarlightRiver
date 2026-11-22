@@ -1,6 +1,6 @@
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles.Misc
+namespace StarLightRiverZhSand.Content.Tiles.Misc
 {
 	internal class PatreonPlaque : ModTile
 	{

@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Items.Vitric;
-using StarlightRiver.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Content.Items.Vitric;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
 using System.IO;
 using Terraria.GameContent.ItemDropRules;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.NPCs.Vitric.Gauntlet
+namespace StarLightRiverZhSand.Content.NPCs.Vitric.Gauntlet
 {
 	public abstract class VitricConstructNPC : ModNPC
 	{

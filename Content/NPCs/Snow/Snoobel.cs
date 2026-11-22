@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Physics;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Physics;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -10,7 +10,7 @@ using Terraria.GameContent.Bestiary;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.NPCs.Snow
+namespace StarLightRiverZhSand.Content.NPCs.Snow
 {
 	internal class Snoobel : ModNPC
 	{

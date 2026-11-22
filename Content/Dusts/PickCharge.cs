@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items.UndergroundTemple;
-using StarlightRiver.Core.Loaders;
+using StarLightRiverZhSand.Content.Items.UndergroundTemple;
+using StarLightRiverZhSand.Core.Loaders;
 
-namespace StarlightRiver.Content.Dusts
+namespace StarLightRiverZhSand.Content.Dusts
 {
 	public class PickCharge : ModDust
 	{

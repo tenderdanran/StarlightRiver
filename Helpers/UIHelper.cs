@@ -1,12 +1,12 @@
 using ReLogic.Graphics;
-using StarlightRiver.Content.Abilities.Hint;
+using StarLightRiverZhSand.Content.Abilities.Hint;
 using System;
 using System.Text.RegularExpressions;
 using Terraria.GameInput;
 using Terraria.UI.Chat;
 using static System.Net.Mime.MediaTypeNames;
 
-namespace StarlightRiver.Helpers
+namespace StarLightRiverZhSand.Helpers
 {
 	public static class UIHelper
 	{

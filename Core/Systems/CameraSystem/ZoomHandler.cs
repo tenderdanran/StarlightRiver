@@ -1,6 +1,6 @@
 using Terraria.Graphics;
 
-namespace StarlightRiver.Core.Systems.CameraSystem
+namespace StarLightRiverZhSand.Core.Systems.CameraSystem
 {
 	public class ZoomHandler : ModSystem
 	{

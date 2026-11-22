@@ -1,9 +1,9 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Core.Systems.BarrierSystem;
-using StarlightRiver.Core.Systems.InoculationSystem;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Core.Systems.InoculationSystem;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Desert
+namespace StarLightRiverZhSand.Content.Items.Desert
 {
 	public class DefiledAnkh : CursedAccessory
 	{

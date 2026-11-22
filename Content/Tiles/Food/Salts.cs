@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Tiles.BaseTypes;
+using StarLightRiverZhSand.Content.Tiles.BaseTypes;
 using System;
 using Terraria.DataStructures;
 using Terraria.Enums;
 using Terraria.ID;
 using Terraria.ObjectData;
 
-namespace StarlightRiver.Content.Tiles.Food
+namespace StarLightRiverZhSand.Content.Tiles.Food
 {
 	internal class TableSalt : ModTile
 	{

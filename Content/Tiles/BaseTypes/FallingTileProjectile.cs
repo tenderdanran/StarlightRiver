@@ -1,6 +1,6 @@
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles.BaseTypes
+namespace StarLightRiverZhSand.Content.Tiles.BaseTypes
 {
 	internal abstract class FallingTileProjectile : ModProjectile
 	{

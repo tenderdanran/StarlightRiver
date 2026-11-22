@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Biomes;
+using StarLightRiverZhSand.Content.Biomes;
 using System;
 using System.Linq;
 using Terraria.DataStructures;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.NPCs.Vitric
+namespace StarLightRiverZhSand.Content.NPCs.Vitric
 {
 	class VitricNPCSpawner : PlayerTicker
 	{

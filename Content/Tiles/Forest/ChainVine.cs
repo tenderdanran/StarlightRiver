@@ -1,12 +1,12 @@
-using StarlightRiver.Content.Tiles.BaseTypes;
-using StarlightRiver.Core.Systems.FoliageLayerSystem;
+using StarLightRiverZhSand.Content.Tiles.BaseTypes;
+using StarLightRiverZhSand.Core.Systems.FoliageLayerSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace StarlightRiver.Content.Tiles.Forest
+namespace StarLightRiverZhSand.Content.Tiles.Forest
 {
 	internal class ChainVine : PhysicsChain
 	{

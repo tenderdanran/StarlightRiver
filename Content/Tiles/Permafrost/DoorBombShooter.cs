@@ -1,14 +1,14 @@
-using StarlightRiver.Content.Bosses.SquidBoss;
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Core.Systems;
-using StarlightRiver.Core.Systems.PixelationSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Bosses.SquidBoss;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Core.Systems;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Helpers;
 using System.Linq;
 using Terraria.DataStructures;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Permafrost
+namespace StarLightRiverZhSand.Content.Tiles.Permafrost
 {
 	class DoorBombShooter : ModTile
 	{

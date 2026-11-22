@@ -4,7 +4,7 @@ using System.IO;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Core.Systems.DummyTileSystem
+namespace StarLightRiverZhSand.Core.Systems.DummyTileSystem
 {
 	public abstract class Dummy : Entity, ILoadable, IPostLoadable
 	{

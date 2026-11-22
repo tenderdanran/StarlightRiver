@@ -5,7 +5,7 @@ using System.Collections.Generic;
 using System.Linq;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Lavas
+namespace StarLightRiverZhSand.Content.Lavas
 {
 	class LavaLoader : IOrderedLoadable
 	{

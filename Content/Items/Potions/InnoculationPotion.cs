@@ -1,6 +1,6 @@
-using StarlightRiver.Core.Systems.InoculationSystem;
+using StarLightRiverZhSand.Core.Systems.InoculationSystem;
 
-namespace StarlightRiver.Content.Items.Potions
+namespace StarLightRiverZhSand.Content.Items.Potions
 {
 	class InoculationPotion : ModItem
 	{

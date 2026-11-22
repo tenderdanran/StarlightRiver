@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace StarlightRiver.Core.DrawingRigs
+namespace StarLightRiverZhSand.Core.DrawingRigs
 {
 	internal class StaticRig
 	{

@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Items.Manabonds;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Items.Manabonds;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles.UndergroundTemple
+namespace StarLightRiverZhSand.Content.Tiles.UndergroundTemple
 {
 	class ManabondTile : ModTile
 	{

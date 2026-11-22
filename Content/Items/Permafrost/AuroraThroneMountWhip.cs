@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Items.BaseTypes.Weapons;
+using StarLightRiverZhSand.Content.Items.BaseTypes.Weapons;
 using System;
 using System.Collections.Generic;
 using Terraria.Audio;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Permafrost
+namespace StarLightRiverZhSand.Content.Items.Permafrost
 {
 	public class AuroraThroneMountWhip : BaseWhip
 	{

@@ -1,11 +1,11 @@
-using StarlightRiver.Content.NPCs.BaseTypes;
-using StarlightRiver.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Content.NPCs.BaseTypes;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
 using System;
 using System.IO;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Bosses.SquidBoss
+namespace StarLightRiverZhSand.Content.Bosses.SquidBoss
 {
 	class Laser : InteractiveProjectile, IUnderwater
 	{

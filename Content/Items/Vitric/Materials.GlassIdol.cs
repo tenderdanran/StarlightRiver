@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Tiles.Vitric.Temple;
+using StarLightRiverZhSand.Content.Tiles.Vitric.Temple;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Vitric
+namespace StarLightRiverZhSand.Content.Items.Vitric
 {
 	class GlassIdol : ModItem
 	{

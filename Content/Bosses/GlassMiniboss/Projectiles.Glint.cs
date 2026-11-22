@@ -2,7 +2,7 @@ using System;
 using System.IO;
 using Terraria.DataStructures;
 
-namespace StarlightRiver.Content.Bosses.GlassMiniboss
+namespace StarLightRiverZhSand.Content.Bosses.GlassMiniboss
 {
 	internal class Glint : ModProjectile
 	{

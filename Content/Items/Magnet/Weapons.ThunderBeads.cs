@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Content.Items.BaseTypes.Weapons;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Content.Items.BaseTypes.Weapons;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Helpers;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.DataStructures;
@@ -9,7 +9,7 @@ using Terraria.GameContent.Creative;
 using Terraria.Graphics.Effects;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Magnet
+namespace StarLightRiverZhSand.Content.Items.Magnet
 {
 	public class ThunderBeads : ModItem
 	{

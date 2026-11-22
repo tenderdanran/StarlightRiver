@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Abilities;
+using StarLightRiverZhSand.Content.Abilities;
 using System;
 using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader.IO;
 using Terraria.ObjectData;
 
-namespace StarlightRiver.Content.Tiles.Misc
+namespace StarLightRiverZhSand.Content.Tiles.Misc
 {
 	class DisplayCase : ModTile
 	{

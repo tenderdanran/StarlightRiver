@@ -1,7 +1,7 @@
-using StarlightRiver.Core.Systems.BlockerTileSystem;
+using StarLightRiverZhSand.Core.Systems.BlockerTileSystem;
 using System.Linq;
 
-namespace StarlightRiver.Content.Tiles.Underground
+namespace StarLightRiverZhSand.Content.Tiles.Underground
 {
 	internal class ShrineBlockerLoader : IOrderedLoadable
 	{

@@ -1,9 +1,9 @@
-using StarlightRiver.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
 using System.Collections.Generic;
 using System.Text.RegularExpressions;
 using Terraria.UI;
 
-namespace StarlightRiver.Content.GUI
+namespace StarLightRiverZhSand.Content.GUI
 {
 	public class MasterDeathTicker : SmartUIState
 	{

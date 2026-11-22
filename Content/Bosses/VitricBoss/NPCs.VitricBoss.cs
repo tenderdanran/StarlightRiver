@@ -1,14 +1,14 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Abilities.Hint;
-using StarlightRiver.Content.Foregrounds;
-using StarlightRiver.Content.GUI;
-using StarlightRiver.Content.Items.Vitric;
-using StarlightRiver.Content.PersistentData;
-using StarlightRiver.Content.Tiles.Blockers;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.BossRushSystem;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Abilities.Hint;
+using StarLightRiverZhSand.Content.Foregrounds;
+using StarLightRiverZhSand.Content.GUI;
+using StarLightRiverZhSand.Content.Items.Vitric;
+using StarLightRiverZhSand.Content.PersistentData;
+using StarLightRiverZhSand.Content.Tiles.Blockers;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.BossRushSystem;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -19,7 +19,7 @@ using Terraria.ID;
 using Terraria.Utilities;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Bosses.VitricBoss
+namespace StarLightRiverZhSand.Content.Bosses.VitricBoss
 {
 	[AutoloadBossHead]
 	public sealed partial class VitricBoss : ModNPC

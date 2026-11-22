@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items.BuriedArtifacts;
-using StarlightRiver.Content.Items.Hell;
+using StarLightRiverZhSand.Content.Items.BuriedArtifacts;
+using StarLightRiverZhSand.Content.Items.Hell;
 
-namespace StarlightRiver.Content.Archaeology.BuriedArtifacts
+namespace StarLightRiverZhSand.Content.Archaeology.BuriedArtifacts
 {
 	public class CharonsObolArtifact : HellArtifact
 	{

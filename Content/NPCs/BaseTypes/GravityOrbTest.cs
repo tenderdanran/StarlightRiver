@@ -3,7 +3,7 @@ using Terraria.DataStructures;
 using Terraria.GameContent.Bestiary;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.NPCs.BaseTypes
+namespace StarLightRiverZhSand.Content.NPCs.BaseTypes
 {
 	class GravityOrbTest : ModNPC
 	{

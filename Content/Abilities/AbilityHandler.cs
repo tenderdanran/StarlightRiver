@@ -1,5 +1,5 @@
-using StarlightRiver.Content.GUI;
-using StarlightRiver.Content.Packets;
+using StarLightRiverZhSand.Content.GUI;
+using StarLightRiverZhSand.Content.Packets;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -8,7 +8,7 @@ using Terraria.GameInput;
 using Terraria.ID;
 using Terraria.ModLoader.IO;
 
-namespace StarlightRiver.Content.Abilities
+namespace StarLightRiverZhSand.Content.Abilities
 {
 	public class AbilityHandler : ModPlayer, IOrderedLoadable
 	{

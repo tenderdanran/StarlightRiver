@@ -1,8 +1,8 @@
 using ReLogic.Content;
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Content.CustomHooks;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Content.CustomHooks;
 
-namespace StarlightRiver.Content.Menus
+namespace StarLightRiverZhSand.Content.Menus
 {
 	internal class VitricMenu : ModMenu
 	{

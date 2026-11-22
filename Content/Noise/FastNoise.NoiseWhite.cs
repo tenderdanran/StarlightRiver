@@ -5,7 +5,7 @@ using System;
 using System.Runtime.CompilerServices;
 using DECIMAL = System.Single;
 
-namespace StarlightRiver.Noise
+namespace StarLightRiverZhSand.Noise
 {
 	public partial class FastNoise
 	{

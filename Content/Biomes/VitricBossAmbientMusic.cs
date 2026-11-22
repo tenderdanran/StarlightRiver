@@ -1,9 +1,9 @@
-using StarlightRiver.Content.Waters;
-using StarlightRiver.Core.Systems.LightingSystem;
+using StarLightRiverZhSand.Content.Waters;
+using StarLightRiverZhSand.Core.Systems.LightingSystem;
 using System.Linq;
 using Terraria.Graphics.Effects;
 
-namespace StarlightRiver.Content.Biomes
+namespace StarLightRiverZhSand.Content.Biomes
 {
 	public class VitricBossAmbientMusic : ModSceneEffect
 	{

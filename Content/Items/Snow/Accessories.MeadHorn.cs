@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Snow
+namespace StarLightRiverZhSand.Content.Items.Snow
 {
 	public class MeadHorn : SmartAccessory
 	{

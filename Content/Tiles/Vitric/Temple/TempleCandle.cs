@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles.Vitric.Temple
+namespace StarLightRiverZhSand.Content.Tiles.Vitric.Temple
 {
 	public class TempleCandle : ModTile
 	{

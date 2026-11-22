@@ -1,6 +1,6 @@
 using System.Collections.Generic;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	public class BezierCurve
 	{

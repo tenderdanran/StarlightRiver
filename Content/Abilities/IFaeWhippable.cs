@@ -1,6 +1,6 @@
-using StarlightRiver.Content.Abilities.Faewhip;
+using StarLightRiverZhSand.Content.Abilities.Faewhip;
 
-namespace StarlightRiver.Content.Abilities
+namespace StarLightRiverZhSand.Content.Abilities
 {
 	public interface IFaeWhippable
 	{

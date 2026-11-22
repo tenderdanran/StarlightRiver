@@ -2,13 +2,13 @@
 using Microsoft.Xna.Framework.Graphics;
 using Mono.Cecil.Cil;
 using MonoMod.Cil;
-using StarlightRiver.Core;
+using StarLightRiverZhSand.Core;
 using System;
 using System.Reflection;
 using System.Linq;
 using Terraria;
 
-namespace StarlightRiver.Content.CustomHooks
+namespace StarLightRiverZhSand.Content.CustomHooks
 {
 	class ZoomOutEnabler : HookGroup
 	{

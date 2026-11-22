@@ -1,7 +1,7 @@
-using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles.Underground
+namespace StarLightRiverZhSand.Content.Tiles.Underground
 {
 	public abstract class ShrineDummy : Dummy
 	{

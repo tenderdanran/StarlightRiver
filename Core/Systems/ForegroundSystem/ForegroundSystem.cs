@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace StarlightRiver.Core.Systems.ForegroundSystem
+namespace StarLightRiverZhSand.Core.Systems.ForegroundSystem
 {
 	class ForegroundSystem : ModSystem
 	{

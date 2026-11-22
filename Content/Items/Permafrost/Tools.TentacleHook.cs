@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using Terraria.ID;
 using static Humanizer.In;
 
-namespace StarlightRiver.Content.Items.Permafrost
+namespace StarLightRiverZhSand.Content.Items.Permafrost
 {
 	internal class TentacleHook : ModItem
 	{

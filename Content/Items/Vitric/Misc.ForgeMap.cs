@@ -1,5 +1,5 @@
-using StarlightRiver.Content.GUI;
-using StarlightRiver.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Content.GUI;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
@@ -9,7 +9,7 @@ using Terraria.ModLoader.IO;
 using Terraria.UI;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Vitric
+namespace StarLightRiverZhSand.Content.Items.Vitric
 {
 	class ForgeMap : ModItem
 	{

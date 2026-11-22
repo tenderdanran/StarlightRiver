@@ -1,13 +1,13 @@
-using StarlightRiver.Content.CustomHooks;
-using StarlightRiver.Content.Tiles.Underground;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.DummyTileSystem;
-using StarlightRiver.Core.Systems.ScreenTargetSystem;
-using StarlightRiver.Core.Systems.WaterAddonSystem;
+using StarLightRiverZhSand.Content.CustomHooks;
+using StarLightRiverZhSand.Content.Tiles.Underground;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Core.Systems.ScreenTargetSystem;
+using StarLightRiverZhSand.Core.Systems.WaterAddonSystem;
 using System.Linq;
 using Terraria.Graphics.Effects;
 
-namespace StarlightRiver.Content.Waters.WaterAddons
+namespace StarLightRiverZhSand.Content.Waters.WaterAddons
 {
 	class HotspringAddon : WaterAddon
 	{

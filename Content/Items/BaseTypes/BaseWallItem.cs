@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.BaseTypes
+namespace StarLightRiverZhSand.Content.Items.BaseTypes
 {
 	public abstract class BaseWallItem : ModItem
 	{

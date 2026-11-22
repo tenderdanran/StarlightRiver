@@ -1,7 +1,7 @@
 using System;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Vitric.IgnitionGauntlets
+namespace StarLightRiverZhSand.Content.Items.Vitric.IgnitionGauntlets
 {
 	public class IgnitionPunchPhantom : ModProjectile
 	{

@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Items.Food;
+using StarLightRiverZhSand.Content.Items.Food;
 using System.Linq;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Buffs
+namespace StarLightRiverZhSand.Content.Buffs
 {
 	public class FoodBuff : SmartBuff
 	{

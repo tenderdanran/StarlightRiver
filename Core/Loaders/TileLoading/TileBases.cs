@@ -8,7 +8,7 @@ using Terraria.GameContent.ObjectInteractions;
 using Terraria.ID;
 using Terraria.ObjectData;
 
-namespace StarlightRiver.Core.Loaders.TileLoading
+namespace StarLightRiverZhSand.Core.Loaders.TileLoading
 {
 	public abstract class QuickFountain : ModTile
 	{

@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items.BaseTypes.Weapons;
-using StarlightRiver.Content.Items.Gravedigger;
-using StarlightRiver.Content.Items.Misc;
-using StarlightRiver.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Content.Items.BaseTypes.Weapons;
+using StarLightRiverZhSand.Content.Items.Gravedigger;
+using StarLightRiverZhSand.Content.Items.Misc;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -9,7 +9,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Forest
+namespace StarLightRiverZhSand.Content.Items.Forest
 {
 	internal class HeavyFlail : BaseHeavyFlail
 	{

@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items.Misc;
+using StarLightRiverZhSand.Content.Items.Misc;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.NPCs.TownModifications
+namespace StarLightRiverZhSand.Content.NPCs.TownModifications
 {
 	class SkeletonMerchantShopAdditions : GlobalNPC
 	{

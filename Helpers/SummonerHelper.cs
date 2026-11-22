@@ -2,7 +2,7 @@ using System;
 using System.Reflection;
 using Terraria.ID;
 
-namespace StarlightRiver.Helpers
+namespace StarLightRiverZhSand.Helpers
 {
 	internal static class SummonerHelper
 	{

@@ -1,5 +1,5 @@
-using StarlightRiver.Content.Packets;
-using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Content.Packets;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -12,7 +12,7 @@ using Terraria.ModLoader.Default;
 using Terraria.ModLoader.IO;
 using Terraria.ObjectData;
 
-namespace StarlightRiver.Content.Tiles.BaseTypes
+namespace StarLightRiverZhSand.Content.Tiles.BaseTypes
 {
 	public class ProximityActivatedPylonSystem : ModSystem
 	{

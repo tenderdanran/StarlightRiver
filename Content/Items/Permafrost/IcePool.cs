@@ -1,6 +1,6 @@
-using StarlightRiver.Core.Systems.ChestLootSystem;
+using StarLightRiverZhSand.Core.Systems.ChestLootSystem;
 
-namespace StarlightRiver.Content.Items.Permafrost
+namespace StarLightRiverZhSand.Content.Items.Permafrost
 {
 	public class IcePool : LootPool
 	{

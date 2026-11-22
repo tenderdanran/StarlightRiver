@@ -1,11 +1,11 @@
 using ReLogic.Graphics;
-using StarlightRiver.Core.Loaders.UILoading;
-using StarlightRiver.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
 using System;
 using System.Collections.Generic;
 using Terraria.UI;
 
-namespace StarlightRiver.Content.GUI
+namespace StarLightRiverZhSand.Content.GUI
 {
 	class BarrierOverlay : SmartUIState
 	{

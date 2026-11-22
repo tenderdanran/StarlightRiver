@@ -1,7 +1,7 @@
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.NPCs.BossRush
+namespace StarLightRiverZhSand.Content.NPCs.BossRush
 {
 	internal class BossRushOrbGoreProjectile : ModProjectile
 	{

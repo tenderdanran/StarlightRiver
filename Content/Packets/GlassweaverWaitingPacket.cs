@@ -1,15 +1,15 @@
 using NetEasy;
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Bosses.GlassMiniboss;
-using StarlightRiver.Content.Bosses.VitricBoss;
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Bosses.GlassMiniboss;
+using StarLightRiverZhSand.Content.Bosses.VitricBoss;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
 using System;
 using Terraria.ID;
-using static StarlightRiver.Content.Bosses.VitricBoss.VitricBoss;
+using static StarLightRiverZhSand.Content.Bosses.VitricBoss.VitricBoss;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Packets
+namespace StarLightRiverZhSand.Content.Packets
 {
 	/// <summary>
 	/// A packet for clients to drive the glassweaver's status used in single player as well

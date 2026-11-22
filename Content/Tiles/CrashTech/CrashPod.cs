@@ -1,14 +1,14 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Items.SpaceEvent;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Core.Systems.DummyTileSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Items.SpaceEvent;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Helpers;
 using Terraria.DataStructures;
 using Terraria.Enums;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.CrashTech
+namespace StarLightRiverZhSand.Content.Tiles.CrashTech
 {
 	class CrashPod : DummyTile
 	{

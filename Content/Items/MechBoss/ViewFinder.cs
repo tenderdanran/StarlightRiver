@@ -1,12 +1,12 @@
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Content.Projectiles;
-using StarlightRiver.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Content.Projectiles;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.MechBoss
+namespace StarLightRiverZhSand.Content.Items.MechBoss
 {
 	internal class ViewFinder : ModItem
 	{

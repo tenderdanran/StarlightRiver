@@ -1,6 +1,6 @@
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 
-namespace StarlightRiver.Content.Tiles.Paintings
+namespace StarLightRiverZhSand.Content.Tiles.Paintings
 {
 	class EndOfTimePainting : ModTile
 	{

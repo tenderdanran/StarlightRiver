@@ -4,7 +4,7 @@ using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.UI.Chat;
 
-namespace StarlightRiver.Content.Items.BaseTypes.Weapons
+namespace StarLightRiverZhSand.Content.Items.BaseTypes.Weapons
 {
 	public abstract class MultiAmmoWeapon : ModItem
 	{

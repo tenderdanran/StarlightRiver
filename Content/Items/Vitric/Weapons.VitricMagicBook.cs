@@ -1,12 +1,12 @@
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Content.Items.Desert;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Content.Items.Desert;
 using System;
 using Terraria.DataStructures;
 using Terraria.GameContent;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Vitric
+namespace StarLightRiverZhSand.Content.Items.Vitric
 {
 	public class VitricMagicBook : ModItem
 	{

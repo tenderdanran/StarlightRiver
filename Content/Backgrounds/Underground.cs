@@ -1,4 +1,4 @@
-namespace StarlightRiver.Content.Backgrounds
+namespace StarLightRiverZhSand.Content.Backgrounds
 {
 	public class BGLoader : IOrderedLoadable
 	{

@@ -1,13 +1,13 @@
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Helpers;
-using StarlightRiver.Noise;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Helpers;
+using StarLightRiverZhSand.Noise;
 using System;
 using System.Collections.Generic;
 using Terraria.DataStructures;
 using Terraria.Graphics.Effects;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Permafrost
+namespace StarLightRiverZhSand.Content.Items.Permafrost
 {
 	class AuroraBell : ModItem
 	{

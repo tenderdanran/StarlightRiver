@@ -1,6 +1,6 @@
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Content.Items.Dungeon;
-using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Content.Items.Dungeon;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
 using System;
 using System.Linq;
 using Terraria.DataStructures;
@@ -8,7 +8,7 @@ using Terraria.Enums;
 using Terraria.ID;
 using Terraria.ObjectData;
 
-namespace StarlightRiver.Content.Tiles.Dungeon
+namespace StarLightRiverZhSand.Content.Tiles.Dungeon
 {
 	public class TwistSwordTile : DummyTile
 	{

@@ -1,4 +1,4 @@
-using StarlightRiver.Content.Dusts;
+using StarLightRiverZhSand.Content.Dusts;
 using System;
 using System.IO;
 using System.Linq;
@@ -9,7 +9,7 @@ using Terraria.ID;
 using Terraria.Utilities;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.NPCs.Vitric.Gauntlet
+namespace StarLightRiverZhSand.Content.NPCs.Vitric.Gauntlet
 {
 	internal enum AttackPhase
 	{

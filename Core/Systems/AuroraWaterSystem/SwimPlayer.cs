@@ -1,9 +1,9 @@
-using StarlightRiver.Content.Buffs;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Buffs;
+using StarLightRiverZhSand.Helpers;
 using System;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Core.Systems.AuroraWaterSystem
+namespace StarLightRiverZhSand.Core.Systems.AuroraWaterSystem
 {
 	class SwimPlayer : ModPlayer
 	{

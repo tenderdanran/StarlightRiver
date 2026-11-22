@@ -1,9 +1,9 @@
-using StarlightRiver.Core.Loaders.TileLoading;
+using StarLightRiverZhSand.Core.Loaders.TileLoading;
 using Terraria.DataStructures;
 using Terraria.Enums;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles.MusicBox
+namespace StarLightRiverZhSand.Content.Tiles.MusicBox
 {
 	public class MusicBox : SimpleTileLoader
 	{

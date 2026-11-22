@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Buffs;
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Buffs;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
 using System;
 using System.Linq;
 using Terraria.DataStructures;
@@ -9,7 +9,7 @@ using Terraria.Enums;
 using Terraria.ID;
 using Terraria.ObjectData;
 
-namespace StarlightRiver.Content.Tiles.Underground
+namespace StarLightRiverZhSand.Content.Tiles.Underground
 {
 	class HotspringFountain : DummyTile
 	{

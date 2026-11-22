@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Physics;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Physics;
+using StarLightRiverZhSand.Helpers;
 using System;
 
-namespace StarlightRiver.Core.VerletGenerators
+namespace StarLightRiverZhSand.Core.VerletGenerators
 {
 	class RectangularBanner : VerletChain
 	{

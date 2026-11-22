@@ -1,9 +1,9 @@
-using StarlightRiver.Content.Items.Starwood;
+using StarLightRiverZhSand.Content.Items.Starwood;
 using Terraria.DataStructures;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Vanity
+namespace StarLightRiverZhSand.Content.Items.Vanity
 {
 	[AutoloadEquip(EquipType.Head)]
 	public class AncientStarwoodHat : StarwoodItem, IArmorLayerDrawable

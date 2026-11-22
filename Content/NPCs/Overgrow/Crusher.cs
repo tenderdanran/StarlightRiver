@@ -1,12 +1,12 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
 using System;
 using System.Linq;
 using Terraria.GameContent.Bestiary;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.NPCs.Overgrow
+namespace StarLightRiverZhSand.Content.NPCs.Overgrow
 {
 	internal class Crusher : ModNPC
 	{

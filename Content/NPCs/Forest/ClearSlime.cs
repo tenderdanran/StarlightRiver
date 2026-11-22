@@ -1,11 +1,11 @@
-using StarlightRiver.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
 using System;
 using Terraria.DataStructures;
 using Terraria.GameContent.Bestiary;
 using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.NPCs.Forest
+namespace StarLightRiverZhSand.Content.NPCs.Forest
 {
 	enum ClearSlimeState
 	{

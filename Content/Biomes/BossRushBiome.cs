@@ -1,9 +1,9 @@
-using StarlightRiver.Content.Tiles.Underground;
-using StarlightRiver.Core.Systems.BossRushSystem;
-using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Content.Tiles.Underground;
+using StarLightRiverZhSand.Core.Systems.BossRushSystem;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
 using System.Linq;
 
-namespace StarlightRiver.Content.Biomes
+namespace StarLightRiverZhSand.Content.Biomes
 {
 	public class BossRushBiome : ModBiome
 	{

@@ -1,4 +1,4 @@
-using StarlightRiver.Content.Archaeology;
+using StarLightRiverZhSand.Content.Archaeology;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
@@ -6,7 +6,7 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.UndergroundTemple
+namespace StarLightRiverZhSand.Content.Items.UndergroundTemple
 {
 	class RuneStaff : ModItem
 	{

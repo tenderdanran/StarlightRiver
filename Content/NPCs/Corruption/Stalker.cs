@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Abilities;
+using StarLightRiverZhSand.Content.Abilities;
 using System.Linq;
 using Terraria.GameContent.Bestiary;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.NPCs.Corruption
+namespace StarLightRiverZhSand.Content.NPCs.Corruption
 {
 	class Stalker : ModNPC
 	{

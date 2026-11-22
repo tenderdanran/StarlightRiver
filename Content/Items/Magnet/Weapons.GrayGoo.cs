@@ -1,13 +1,13 @@
-using StarlightRiver.Content.Buffs.Summon;
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Core.Systems.ScreenTargetSystem;
+using StarLightRiverZhSand.Content.Buffs.Summon;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Core.Systems.ScreenTargetSystem;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.DataStructures;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Magnet
+namespace StarLightRiverZhSand.Content.Items.Magnet
 {
 	public class GrayGooDustData
 	{

@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Core.Systems.InoculationSystem;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Core.Systems.InoculationSystem;
 
-namespace StarlightRiver.Content.Items.EvilBiomes
+namespace StarLightRiverZhSand.Content.Items.EvilBiomes
 {
 	class ReplicantCells : SmartAccessory
 	{

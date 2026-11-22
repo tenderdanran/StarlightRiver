@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Packets;
+using StarLightRiverZhSand.Content.Packets;
 using System.Collections.Generic;
 using Terraria.DataStructures;
 
-namespace StarlightRiver.Core.Systems.DummyTileSystem
+namespace StarLightRiverZhSand.Core.Systems.DummyTileSystem
 {
 	public abstract class DummyTile : ModTile
 	{

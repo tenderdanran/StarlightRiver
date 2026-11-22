@@ -1,14 +1,14 @@
 using Microsoft.CodeAnalysis;
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using Terraria;
 using Terraria.DataStructures;
 using Terraria.ID;
 using static Humanizer.In;
 
-namespace StarlightRiver.Content.Items.Gravedigger
+namespace StarLightRiverZhSand.Content.Items.Gravedigger
 {
 	public class BloodBolter : ModItem
 	{

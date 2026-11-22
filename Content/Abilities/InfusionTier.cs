@@ -1,4 +1,4 @@
-namespace StarlightRiver.Content.Abilities
+namespace StarLightRiverZhSand.Content.Abilities
 {
 	public enum InfusionTier { Bronze = 1, Silver, Gold, Untiered = 0 }
 }

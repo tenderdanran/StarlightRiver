@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Buffs;
+using StarLightRiverZhSand.Content.Buffs;
 using System;
 
-namespace StarlightRiver.Content.Items.Forest
+namespace StarLightRiverZhSand.Content.Items.Forest
 {
 	internal class FeralWolfMountBite : ModProjectile
 	{

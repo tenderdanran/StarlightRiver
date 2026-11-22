@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.BaseTypes.Weapons
+namespace StarLightRiverZhSand.Content.Items.BaseTypes.Weapons
 {
 	internal abstract class BaseHeavyFlail : ModItem
 	{

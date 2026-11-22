@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items.Vanity;
+using StarLightRiverZhSand.Content.Items.Vanity;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.NPCs.TownModifications
+namespace StarLightRiverZhSand.Content.NPCs.TownModifications
 {
 	class TravellingMerchantShopAdditions : GlobalNPC
 	{

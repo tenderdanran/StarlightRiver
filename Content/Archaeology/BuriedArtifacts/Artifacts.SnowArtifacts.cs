@@ -1,6 +1,6 @@
-using StarlightRiver.Content.Items.Snow;
+using StarLightRiverZhSand.Content.Items.Snow;
 
-namespace StarlightRiver.Content.Archaeology.BuriedArtifacts
+namespace StarLightRiverZhSand.Content.Archaeology.BuriedArtifacts
 {
 	public class MeadHornArtifact : SnowArtifact
 	{

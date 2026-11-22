@@ -1,6 +1,6 @@
-using StarlightRiver.Core.Systems.ChestLootSystem;
+using StarLightRiverZhSand.Core.Systems.ChestLootSystem;
 
-namespace StarlightRiver.Content.Items.Forest
+namespace StarLightRiverZhSand.Content.Items.Forest
 {
 	public class SurfacePool : LootPool
 	{

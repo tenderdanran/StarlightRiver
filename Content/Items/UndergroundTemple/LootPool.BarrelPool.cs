@@ -1,7 +1,7 @@
-using StarlightRiver.Core.Systems.ChestLootSystem;
+using StarLightRiverZhSand.Core.Systems.ChestLootSystem;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.UndergroundTemple
+namespace StarLightRiverZhSand.Content.Items.UndergroundTemple
 {
 	public class BarrelPool : LootPool
 	{

@@ -3,7 +3,7 @@ using System;
 using Terraria.GameContent;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Starwood
+namespace StarLightRiverZhSand.Content.Items.Starwood
 {
 	class StarwoodStaffProjectile : ModProjectile
 	{

@@ -1,7 +1,7 @@
 using Microsoft.Xna.Framework.Graphics;
-using StarlightRiver.Core.Loaders.UILoading;
-using StarlightRiver.Core.Systems.BarrierSystem;
-using StarlightRiver.Core.Systems.InoculationSystem;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Core.Systems.InoculationSystem;
 using System;
 using System.Collections.Generic;
 using Terraria.GameContent;
@@ -9,7 +9,7 @@ using Terraria.GameInput;
 using Terraria.ID;
 using Terraria.UI;
 
-namespace StarlightRiver.Content.GUI
+namespace StarLightRiverZhSand.Content.GUI
 {
 	class ExtraDefenseStats : SmartUIState
 	{

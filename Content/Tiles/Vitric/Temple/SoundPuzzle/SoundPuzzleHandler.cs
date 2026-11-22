@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
 using System.Collections.Generic;
 using System.IO;
 using Terraria.ModLoader.IO;
 
-namespace StarlightRiver.Content.Tiles.Vitric.Temple.SoundPuzzle
+namespace StarLightRiverZhSand.Content.Tiles.Vitric.Temple.SoundPuzzle
 {
 	class SoundPuzzleHandler : ModSystem
 	{

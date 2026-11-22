@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using System;
 using System.Linq;
 
-namespace StarlightRiver.Content.Items.Manabonds
+namespace StarLightRiverZhSand.Content.Items.Manabonds
 {
 	/// <summary>
 	/// An abstract class for which to build manabond accessories off of

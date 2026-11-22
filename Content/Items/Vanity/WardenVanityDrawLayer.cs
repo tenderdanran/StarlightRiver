@@ -1,7 +1,7 @@
 using System;
 using Terraria.DataStructures;
 
-namespace StarlightRiver.Content.Items.Vanity
+namespace StarLightRiverZhSand.Content.Items.Vanity
 {
 	public class WardenVanityDrawLayer : PlayerDrawLayer
 	{

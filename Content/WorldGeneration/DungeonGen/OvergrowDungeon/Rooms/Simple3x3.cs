@@ -1,4 +1,4 @@
-namespace StarlightRiver.Content.WorldGeneration.DungeonGen.OvergrowDungeon.Rooms
+namespace StarLightRiverZhSand.Content.WorldGeneration.DungeonGen.OvergrowDungeon.Rooms
 {
 	internal class Simple3x3 : DungeonRoom
 	{

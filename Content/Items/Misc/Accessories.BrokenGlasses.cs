@@ -1,13 +1,13 @@
 using Mono.Cecil.Cil;
 using MonoMod.Cil;
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Core.Systems.InstancedBuffSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Core.Systems.InstancedBuffSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.IO;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Misc
+namespace StarLightRiverZhSand.Content.Items.Misc
 {
 	public class BrokenGlasses : SmartAccessory
 	{

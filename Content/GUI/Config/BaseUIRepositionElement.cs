@@ -7,7 +7,7 @@ using Terraria.ModLoader.Config;
 using Terraria.ModLoader.Config.UI;
 using Terraria.UI;
 
-namespace StarlightRiver.Content.GUI.Config
+namespace StarLightRiverZhSand.Content.GUI.Config
 {
 	internal abstract class BaseUIRepositionElement : ConfigElement
 	{

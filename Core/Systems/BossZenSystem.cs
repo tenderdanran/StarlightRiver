@@ -1,6 +1,6 @@
 using System.Linq;
 
-namespace StarlightRiver.Core.Systems
+namespace StarLightRiverZhSand.Core.Systems
 {
 	/// <summary>
 	/// Simple system that freezes mob spawns during modded bosses.

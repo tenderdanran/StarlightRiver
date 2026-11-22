@@ -1,6 +1,6 @@
-using StarlightRiver.Content.Items.Haunted;
+using StarLightRiverZhSand.Content.Items.Haunted;
 
-namespace StarlightRiver.Content.Buffs.Summon
+namespace StarLightRiverZhSand.Content.Buffs.Summon
 {
 	class HauntedDaggerSummonBuff : SmartBuff
 	{

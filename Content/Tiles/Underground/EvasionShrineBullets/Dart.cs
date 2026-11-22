@@ -1,11 +1,11 @@
-using StarlightRiver.Core.Loaders;
+using StarLightRiverZhSand.Core.Loaders;
 using System;
 using System.Collections.Generic;
 using System.IO;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles.Underground.EvasionShrineBullets
+namespace StarLightRiverZhSand.Content.Tiles.Underground.EvasionShrineBullets
 {
 	class Dart : EvasionProjectile, IDrawPrimitive
 	{

@@ -1,12 +1,12 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Items.Forest;
-using StarlightRiver.Content.Physics;
-using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Items.Forest;
+using StarLightRiverZhSand.Content.Physics;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
 using Terraria.DataStructures;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Forest
+namespace StarLightRiverZhSand.Content.Tiles.Forest
 {
 	class MonkSpear : DummyTile
 	{

@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Tiles.Vitric.Temple;
-using StarlightRiver.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Content.Tiles.Vitric.Temple;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
 
-namespace StarlightRiver.Content.Biomes
+namespace StarLightRiverZhSand.Content.Biomes
 {
 	public class VitricTempleBiome : ModBiome
 	{

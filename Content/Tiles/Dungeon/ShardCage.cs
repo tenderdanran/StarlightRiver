@@ -1,14 +1,14 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Core.Systems.BlockerTileSystem;
-using StarlightRiver.Core.Systems.DummyTileSystem;
-using StarlightRiver.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Core.Systems.BlockerTileSystem;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader.IO;
 
-namespace StarlightRiver.Content.Tiles.Dungeon
+namespace StarLightRiverZhSand.Content.Tiles.Dungeon
 {
 	internal class ShardCage : DummyTile
 	{

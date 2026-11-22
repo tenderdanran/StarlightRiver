@@ -2,7 +2,7 @@ using NetEasy;
 using System;
 using Terraria.GameInput;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	public class ControlsPlayer : ModPlayer
 	{

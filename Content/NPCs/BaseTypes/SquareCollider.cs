@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Terraria;
 
-namespace StarlightRiver.Content.NPCs.BaseTypes
+namespace StarLightRiverZhSand.Content.NPCs.BaseTypes
 {
 	internal abstract class SquareCollider : MovingPlatform
 	{

@@ -1,12 +1,12 @@
 using Microsoft.Xna.Framework.Graphics;
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Packets;
-using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Packets;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
 using System;
 using Terraria.GameContent.Bestiary;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Pickups
+namespace StarLightRiverZhSand.Content.Pickups
 {
 	internal abstract class AbilityPickup : Dummy
 	{

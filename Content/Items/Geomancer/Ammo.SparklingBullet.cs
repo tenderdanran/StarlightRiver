@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Items.BuriedArtifacts;
+using StarLightRiverZhSand.Content.Items.BuriedArtifacts;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Geomancer
+namespace StarLightRiverZhSand.Content.Items.Geomancer
 {
 	public class SparklingBullet : ModItem
 	{

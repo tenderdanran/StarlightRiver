@@ -1,10 +1,10 @@
 using NetEasy;
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Abilities.Faewhip;
-using StarlightRiver.Content.Abilities.ForbiddenWinds;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Abilities.Faewhip;
+using StarLightRiverZhSand.Content.Abilities.ForbiddenWinds;
 using System;
 
-namespace StarlightRiver.Content.Packets
+namespace StarLightRiverZhSand.Content.Packets
 {
 	[Serializable]
 	public class AbilityProgress : Module

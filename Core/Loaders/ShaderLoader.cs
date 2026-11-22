@@ -4,7 +4,7 @@ using System.Linq;
 using Terraria.ModLoader.Core;
 using static Terraria.ModLoader.Core.TmodFile;
 
-namespace StarlightRiver.Core.Loaders
+namespace StarLightRiverZhSand.Core.Loaders
 {
 	class ShaderLoader : IOrderedLoadable
 	{

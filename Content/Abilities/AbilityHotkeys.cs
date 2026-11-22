@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Abilities.Faewhip;
-using StarlightRiver.Content.Abilities.ForbiddenWinds;
-using StarlightRiver.Content.Abilities.Hint;
+using StarLightRiverZhSand.Content.Abilities.Faewhip;
+using StarLightRiverZhSand.Content.Abilities.ForbiddenWinds;
+using StarLightRiverZhSand.Content.Abilities.Hint;
 using System;
 using System.Collections.Generic;
 
-namespace StarlightRiver.Content.Abilities
+namespace StarLightRiverZhSand.Content.Abilities
 {
 	public class AbilityHotkeys
 	{

@@ -1,14 +1,14 @@
 using Mono.Cecil.Cil;
 using MonoMod.Cil;
-using StarlightRiver.Content.Waters;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.CutawaySystem;
-using StarlightRiver.Core.Systems.LightingSystem;
+using StarLightRiverZhSand.Content.Waters;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.CutawaySystem;
+using StarLightRiverZhSand.Core.Systems.LightingSystem;
 using System;
 using Terraria.Graphics.Effects;
 using Terraria.Graphics.Shaders;
 
-namespace StarlightRiver.Content.Biomes
+namespace StarLightRiverZhSand.Content.Biomes
 {
 	public class VitricDesertBiome : ModBiome
 	{

@@ -1,4 +1,4 @@
-using StarlightRiver.Core.Systems.InstancedBuffSystem;
+using StarLightRiverZhSand.Core.Systems.InstancedBuffSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -6,7 +6,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.BaseTypes.Weapons
+namespace StarLightRiverZhSand.Content.Items.BaseTypes.Weapons
 {
 	internal abstract class BaseTalisman<T, T2> : ModItem where T : BaseTalismanProjectile<T2> where T2 : BaseTalismanBuff, new()
 	{

@@ -1,6 +1,6 @@
 using System;
 
-namespace StarlightRiver.Content.Dusts
+namespace StarLightRiverZhSand.Content.Dusts
 {
 	//literally recolored coach gun dust
 	public class ImpactSMGDust : ModDust

@@ -5,7 +5,7 @@ using Terraria.ID;
 using Terraria.ModLoader.Utilities;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.NPCs.Forest
+namespace StarLightRiverZhSand.Content.NPCs.Forest
 {
 	internal class Blover : ModNPC
 	{

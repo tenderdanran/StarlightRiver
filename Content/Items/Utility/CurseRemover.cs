@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Prefixes.Accessory.Cursed;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Prefixes.Accessory.Cursed;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.Audio;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Utility
+namespace StarLightRiverZhSand.Content.Items.Utility
 {
 	class CurseRemover : ModItem
 	{

@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using System;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Vitric.Temple
+namespace StarLightRiverZhSand.Content.Tiles.Vitric.Temple
 {
 	class VitricPillarWall : ModTile
 	{

@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Items.Vitric;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems;
-using StarlightRiver.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Content.Items.Vitric;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.BarrierDye
+namespace StarLightRiverZhSand.Content.Items.BarrierDye
 {
 	class VitricBossBarrierDye : BarrierDye
 	{

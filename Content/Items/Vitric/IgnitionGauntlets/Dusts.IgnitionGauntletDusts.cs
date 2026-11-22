@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Core.Loaders;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Core.Loaders;
 using System;
 
-namespace StarlightRiver.Content.Items.Vitric.IgnitionGauntlets
+namespace StarLightRiverZhSand.Content.Items.Vitric.IgnitionGauntlets
 {
 	public class IgnitionGauntletSmoke : ModDust
 	{

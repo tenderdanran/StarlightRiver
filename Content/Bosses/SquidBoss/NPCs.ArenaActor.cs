@@ -1,13 +1,13 @@
 using MonoMod.Cil;
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Content.Configs;
-using StarlightRiver.Content.Items.Permafrost;
-using StarlightRiver.Content.NPCs.BaseTypes;
-using StarlightRiver.Content.Tiles.Permafrost;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems;
-using StarlightRiver.Core.Systems.CutawaySystem;
-using StarlightRiver.Core.Systems.LightingSystem;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Content.Configs;
+using StarLightRiverZhSand.Content.Items.Permafrost;
+using StarLightRiverZhSand.Content.NPCs.BaseTypes;
+using StarLightRiverZhSand.Content.Tiles.Permafrost;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems;
+using StarLightRiverZhSand.Core.Systems.CutawaySystem;
+using StarLightRiverZhSand.Core.Systems.LightingSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -16,7 +16,7 @@ using Terraria.GameContent.Bestiary;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Bosses.SquidBoss
+namespace StarLightRiverZhSand.Content.Bosses.SquidBoss
 {
 	class ArenaActor : ModNPC
 	{

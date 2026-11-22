@@ -5,7 +5,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Runtime.InteropServices;
 using Terraria.Audio;
-namespace StarlightRiver.Core.Systems.MusicFilterSystem
+namespace StarLightRiverZhSand.Core.Systems.MusicFilterSystem
 {
 	internal class MusicFilterSystem : ModSystem
 	{

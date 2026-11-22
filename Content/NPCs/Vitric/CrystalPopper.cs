@@ -1,5 +1,5 @@
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Content.Tiles.Vitric;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Content.Tiles.Vitric;
 using System;
 using System.IO;
 using Terraria.GameContent.Bestiary;
@@ -7,7 +7,7 @@ using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.NPCs.Vitric
+namespace StarLightRiverZhSand.Content.NPCs.Vitric
 {
 	internal class CrystalPopper : ModNPC
 	{

@@ -1,4 +1,4 @@
-namespace StarlightRiver.Core.Systems.BossRushSystem
+namespace StarLightRiverZhSand.Core.Systems.BossRushSystem
 {
 	internal class HushArmorSystem : ModSystem
 	{

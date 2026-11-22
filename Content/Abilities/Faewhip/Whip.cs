@@ -1,11 +1,11 @@
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems;
-using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
 using System;
 using Terraria.GameInput;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Abilities.Faewhip
+namespace StarLightRiverZhSand.Content.Abilities.Faewhip
 {
 	public class Whip : Ability
 	{

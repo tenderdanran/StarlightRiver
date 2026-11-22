@@ -6,7 +6,7 @@ using DECIMAL = System.Single;//using FN_DECIMAL = System.Double;
 
 #pragma warning disable IDE0051 // Remove unused private members
 
-namespace StarlightRiver.Noise
+namespace StarLightRiverZhSand.Noise
 {
 	public partial class FastNoise
 	{

@@ -1,11 +1,11 @@
-using StarlightRiver.Core.Systems.CombatMountSystem;
+using StarLightRiverZhSand.Core.Systems.CombatMountSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.DataStructures;
 using Terraria.Graphics.Effects;
 
-namespace StarlightRiver.Content.Items.Forest
+namespace StarLightRiverZhSand.Content.Items.Forest
 {
 	internal class FeralWolfMount : CombatMount
 	{

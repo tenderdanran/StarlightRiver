@@ -1,6 +1,6 @@
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Archaeology.BuriedArtifacts
+namespace StarLightRiverZhSand.Content.Archaeology.BuriedArtifacts
 {
 	public class LavaCharmArtifact : LavaArtifact
 	{

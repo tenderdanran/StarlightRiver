@@ -1,7 +1,7 @@
 using System.Linq;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Vitric
+namespace StarLightRiverZhSand.Content.Items.Vitric
 {
 	internal class VitricSword : ModItem
 	{

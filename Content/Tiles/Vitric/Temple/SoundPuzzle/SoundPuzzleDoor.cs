@@ -1,6 +1,6 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Core.Systems;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Core.Systems;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -8,7 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles.Vitric.Temple.SoundPuzzle
+namespace StarLightRiverZhSand.Content.Tiles.Vitric.Temple.SoundPuzzle
 {
 	class SoundPuzzleDoor : ModTile
 	{

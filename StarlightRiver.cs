@@ -1,13 +1,13 @@
 global using Microsoft.Xna.Framework;
 global using Microsoft.Xna.Framework.Graphics;
 global using ReLogic.Content;
-global using StarlightRiver.Core;
-global using StarlightRiver.Helpers;
+global using StarLightRiverZhSand.Core;
+global using StarLightRiverZhSand.Helpers;
 global using Terraria;
 global using Terraria.Localization;
 global using Terraria.ModLoader;
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Bestiary;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Bestiary;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -15,7 +15,7 @@ using System.Linq;
 using System.Reflection;
 using Terraria.ID;
 
-namespace StarlightRiver
+namespace StarLightRiverZhSand
 {
 	public class StarlightRiver : Mod
 	{

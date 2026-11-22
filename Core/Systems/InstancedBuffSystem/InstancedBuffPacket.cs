@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 using Terraria.ID;
 using UwUPnP;
 
-namespace StarlightRiver.Core.Systems.InstancedBuffSystem
+namespace StarLightRiverZhSand.Core.Systems.InstancedBuffSystem
 {
 	[Serializable]
 	public class InstancedBuffPacket : Module

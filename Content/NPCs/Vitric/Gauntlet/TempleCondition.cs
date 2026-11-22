@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Biomes;
+using StarLightRiverZhSand.Content.Biomes;
 using Terraria.GameContent.ItemDropRules;
 
-namespace StarlightRiver.Content.NPCs.Vitric.Gauntlet
+namespace StarLightRiverZhSand.Content.NPCs.Vitric.Gauntlet
 {
 	internal class TempleCondition : IItemDropRuleCondition
 	{

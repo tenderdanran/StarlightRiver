@@ -2,7 +2,7 @@ using Terraria.DataStructures;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Vanity
+namespace StarLightRiverZhSand.Content.Items.Vanity
 {
 	[AutoloadEquip(EquipType.Head)]
 	public class WardenHat : ModItem

@@ -1,7 +1,7 @@
 using System;
 using Terraria.Graphics.CameraModifiers;
 
-namespace StarlightRiver.Core.Systems.CameraSystem
+namespace StarLightRiverZhSand.Core.Systems.CameraSystem
 {
 	public class CameraSystem : ModSystem
 	{

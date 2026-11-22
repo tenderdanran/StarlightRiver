@@ -1,9 +1,9 @@
-using StarlightRiver.Core.Systems.NoBuildingSystem;
+using StarLightRiverZhSand.Core.Systems.NoBuildingSystem;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.DataStructures;
 
-namespace StarlightRiver.Content.Bosses.SquidBoss
+namespace StarLightRiverZhSand.Content.Bosses.SquidBoss
 {
 	public abstract class InteractiveProjectile : ModProjectile
 	{

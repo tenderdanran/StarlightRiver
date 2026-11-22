@@ -1,12 +1,12 @@
 using Microsoft.Xna.Framework.Graphics;
-using StarlightRiver.Core.Systems.DummyTileSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles
+namespace StarLightRiverZhSand.Content.Tiles
 {
 	abstract class LootBubble : DummyTile
 	{

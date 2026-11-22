@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Items.Food;
-using StarlightRiver.Content.Items.Utility;
+using StarLightRiverZhSand.Content.Items.Food;
+using StarLightRiverZhSand.Content.Items.Utility;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.NPCs.TownModifications
+namespace StarLightRiverZhSand.Content.NPCs.TownModifications
 {
 	class MerchantShopAdditions : GlobalNPC
 	{

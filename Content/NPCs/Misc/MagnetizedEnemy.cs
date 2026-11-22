@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Content.Items.Dungeon;
-using StarlightRiver.Content.Items.Magnet;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Content.Items.Dungeon;
+using StarLightRiverZhSand.Content.Items.Magnet;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -10,7 +10,7 @@ using Terraria.DataStructures;
 using Terraria.Graphics.Effects;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.NPCs.Misc
+namespace StarLightRiverZhSand.Content.NPCs.Misc
 {
 	public class MagnetizedEnemy : GlobalNPC
 	{

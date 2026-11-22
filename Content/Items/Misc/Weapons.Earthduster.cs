@@ -1,15 +1,15 @@
 using Microsoft.Xna.Framework.Graphics;
-using StarlightRiver.Content.Buffs;
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Content.Items.BaseTypes.Weapons;
-using StarlightRiver.Content.Items.Misc.SoilgunFiles;
-using StarlightRiver.Content.Items.UndergroundTemple;
-using StarlightRiver.Content.Items.Vitric;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Core.Systems.ExposureSystem;
-using StarlightRiver.Core.Systems.PixelationSystem;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Buffs;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Content.Items.BaseTypes.Weapons;
+using StarLightRiverZhSand.Content.Items.Misc.SoilgunFiles;
+using StarLightRiverZhSand.Content.Items.UndergroundTemple;
+using StarLightRiverZhSand.Content.Items.Vitric;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Core.Systems.ExposureSystem;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -22,7 +22,7 @@ using Terraria.Graphics.Effects;
 using Terraria.ID;
 using static tModPorter.ProgressUpdate;
 
-namespace StarlightRiver.Content.Items.Misc
+namespace StarLightRiverZhSand.Content.Items.Misc
 {
 	public class Earthduster : MultiAmmoWeapon
 	{

@@ -1,6 +1,6 @@
 using System;
 
-namespace StarlightRiver.Content.Abilities
+namespace StarLightRiverZhSand.Content.Abilities
 {
 	public abstract partial class InfusionItem : ModItem
 	{

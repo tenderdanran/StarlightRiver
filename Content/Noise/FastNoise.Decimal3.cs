@@ -3,7 +3,7 @@
 
 using DECIMAL = System.Single;
 
-namespace StarlightRiver.Noise
+namespace StarLightRiverZhSand.Noise
 {
 	public partial class FastNoise
 	{

@@ -1,4 +1,4 @@
-using StarlightRiver.Content.Configs;
+using StarLightRiverZhSand.Content.Configs;
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
@@ -7,7 +7,7 @@ using System.Linq;
 using System.Text.RegularExpressions;
 using Terraria.UI.Chat;
 
-namespace StarlightRiver.Core.Systems.KeywordSystem
+namespace StarLightRiverZhSand.Core.Systems.KeywordSystem
 {
 	internal class KeywordScanner : GlobalItem
 	{

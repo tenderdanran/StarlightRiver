@@ -1,11 +1,11 @@
-using StarlightRiver.Content.GUI;
+using StarLightRiverZhSand.Content.GUI;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text.RegularExpressions;
 using Terraria.DataStructures;
 using Terraria.ModLoader.IO;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	class MedalPlayer : ModPlayer
 	{

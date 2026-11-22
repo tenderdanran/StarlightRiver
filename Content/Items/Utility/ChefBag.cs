@@ -1,11 +1,11 @@
-using StarlightRiver.Content.GUI;
-using StarlightRiver.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Content.GUI;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.ID;
 using Terraria.ModLoader.IO;
 
-namespace StarlightRiver.Content.Items.Utility
+namespace StarLightRiverZhSand.Content.Items.Utility
 {
 	class ChefBag : ModItem
 	{

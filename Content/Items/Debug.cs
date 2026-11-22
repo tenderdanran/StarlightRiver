@@ -1,23 +1,23 @@
 using ReLogic.Graphics;
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Content.CustomHooks;
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.NPCs.BaseTypes;
-using StarlightRiver.Content.NPCs.Starlight;
-using StarlightRiver.Content.Tiles.BaseTypes;
-using StarlightRiver.Content.Tiles.Misc;
-using StarlightRiver.Content.Tiles.Starlight;
-using StarlightRiver.Core.Systems;
-using StarlightRiver.Core.Systems.ArmatureSystem;
-using StarlightRiver.Core.Systems.CutsceneSystem;
-using StarlightRiver.Core.Systems.DummyTileSystem;
-using StarlightRiver.Core.Systems.LightingSystem;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Content.CustomHooks;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.NPCs.BaseTypes;
+using StarLightRiverZhSand.Content.NPCs.Starlight;
+using StarLightRiverZhSand.Content.Tiles.BaseTypes;
+using StarLightRiverZhSand.Content.Tiles.Misc;
+using StarLightRiverZhSand.Content.Tiles.Starlight;
+using StarLightRiverZhSand.Core.Systems;
+using StarLightRiverZhSand.Core.Systems.ArmatureSystem;
+using StarLightRiverZhSand.Core.Systems.CutsceneSystem;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Core.Systems.LightingSystem;
 using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.WorldBuilding;
 
-namespace StarlightRiver.Content.Items
+namespace StarLightRiverZhSand.Content.Items
 {
 	[SLRDebug]
 	class DebugStick : ModItem

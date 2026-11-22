@@ -1,11 +1,11 @@
-using StarlightRiver.Content.NPCs.TownUpgrade;
-using StarlightRiver.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Content.NPCs.TownUpgrade;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
 using System.Collections.Generic;
 using Terraria.GameContent;
 using Terraria.UI;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.GUI
+namespace StarLightRiverZhSand.Content.GUI
 {
 	public class ChatboxOverUI : SmartUIState
 	{

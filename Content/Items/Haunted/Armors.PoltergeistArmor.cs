@@ -1,6 +1,6 @@
 using Mono.Cecil;
-using StarlightRiver.Content.Items.Gravedigger;
-using StarlightRiver.Core.Systems.InoculationSystem;
+using StarLightRiverZhSand.Content.Items.Gravedigger;
+using StarLightRiverZhSand.Core.Systems.InoculationSystem;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.Audio;
@@ -8,7 +8,7 @@ using Terraria.GameContent;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Haunted
+namespace StarLightRiverZhSand.Content.Items.Haunted
 {
 	[AutoloadEquip(EquipType.Head)]
 	public class PoltergeistHead : ModItem

@@ -5,7 +5,7 @@ using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ObjectData;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	internal static class QuickBlock
 	{

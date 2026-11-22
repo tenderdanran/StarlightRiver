@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Abilities;
+using StarLightRiverZhSand.Content.Abilities;
 using System.Collections.Generic;
 
-namespace StarlightRiver.Content.Prefixes.Accessory
+namespace StarLightRiverZhSand.Content.Prefixes.Accessory
 {
 	internal abstract class StaminaPrefix : ModPrefix
 	{

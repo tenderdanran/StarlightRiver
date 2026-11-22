@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Helpers;
 using System;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Vitric
+namespace StarLightRiverZhSand.Content.Tiles.Vitric
 {
 	public class AncientSandstoneTorchItem : BaseTileItem
 	{

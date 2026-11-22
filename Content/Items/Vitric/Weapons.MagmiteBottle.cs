@@ -1,12 +1,12 @@
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Content.NPCs.Vitric;
-using StarlightRiver.Core.Systems.InstancedBuffSystem;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Content.NPCs.Vitric;
+using StarLightRiverZhSand.Core.Systems.InstancedBuffSystem;
 using System.Linq;
 using Terraria.GameContent;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Vitric
+namespace StarLightRiverZhSand.Content.Items.Vitric
 {
 	class MagmiteBottle : ModItem
 	{

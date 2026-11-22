@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Content.NPCs.Permafrost;
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.LightingSystem;
-using StarlightRiver.Core.Systems.MetaballSystem;
-using StarlightRiver.Core.Systems.ScreenTargetSystem;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Content.NPCs.Permafrost;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.LightingSystem;
+using StarLightRiverZhSand.Core.Systems.MetaballSystem;
+using StarLightRiverZhSand.Core.Systems.ScreenTargetSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -12,7 +12,7 @@ using Terraria.ID;
 using Terraria.ModLoader.IO;
 using Terraria.WorldBuilding;
 
-namespace StarlightRiver.Core.Systems.AuroraWaterSystem
+namespace StarLightRiverZhSand.Core.Systems.AuroraWaterSystem
 
 {
 	struct AuroraWaterData : ITileData

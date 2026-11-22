@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Packets;
-using StarlightRiver.Core.Systems.CutsceneSystem;
-using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Packets;
+using StarLightRiverZhSand.Core.Systems.CutsceneSystem;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
 using System;
 using Terraria.DataStructures;
 using Terraria.GameContent;
@@ -11,7 +11,7 @@ using Terraria.Map;
 using Terraria.ModLoader.Default;
 using Terraria.ObjectData;
 
-namespace StarlightRiver.Content.Tiles.Starlight
+namespace StarLightRiverZhSand.Content.Tiles.Starlight
 {
 	public class StarlightPylon : ModPylon
 	{

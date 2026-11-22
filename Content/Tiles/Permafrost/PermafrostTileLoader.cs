@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Items.Permafrost;
-using StarlightRiver.Core.Loaders.TileLoading;
+using StarLightRiverZhSand.Content.Items.Permafrost;
+using StarLightRiverZhSand.Core.Loaders.TileLoading;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles.UndergroundTemple
+namespace StarLightRiverZhSand.Content.Tiles.UndergroundTemple
 {
 	class PermafrostTileLoader : SimpleTileLoader
 	{

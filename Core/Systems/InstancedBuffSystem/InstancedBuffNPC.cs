@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using Terraria.ID;
 
-namespace StarlightRiver.Core.Systems.InstancedBuffSystem
+namespace StarLightRiverZhSand.Core.Systems.InstancedBuffSystem
 {
 	internal class InstancedBuffNPC : GlobalNPC
 	{

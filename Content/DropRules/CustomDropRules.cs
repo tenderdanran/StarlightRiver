@@ -1,6 +1,6 @@
 using Terraria.GameContent.ItemDropRules;
 
-namespace StarlightRiver.Content.DropRules
+namespace StarLightRiverZhSand.Content.DropRules
 {
 	public static class CustomDropRules
 	{

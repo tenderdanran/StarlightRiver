@@ -1,13 +1,13 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.Items.BuriedArtifacts;
-using StarlightRiver.Core.Systems.InoculationSystem;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BuriedArtifacts;
+using StarLightRiverZhSand.Core.Systems.InoculationSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace StarlightRiver.Content.Items.Hell
+namespace StarLightRiverZhSand.Content.Items.Hell
 {
 	internal class Misery : CursedAccessory
 	{

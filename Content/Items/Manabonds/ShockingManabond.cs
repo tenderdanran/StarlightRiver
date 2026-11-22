@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Items.Magnet;
+using StarLightRiverZhSand.Content.Items.Magnet;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Manabonds
+namespace StarLightRiverZhSand.Content.Items.Manabonds
 {
 	internal class ShockingManabond : Manabond
 	{

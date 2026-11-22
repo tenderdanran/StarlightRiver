@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using Terraria.DataStructures;
 
-namespace StarlightRiver.Content.WorldGeneration.DungeonGen
+namespace StarLightRiverZhSand.Content.WorldGeneration.DungeonGen
 {
 	/// <summary>
 	/// This class represents a 'type' or 'template' for a dungeon room. It defines the physical section layout,

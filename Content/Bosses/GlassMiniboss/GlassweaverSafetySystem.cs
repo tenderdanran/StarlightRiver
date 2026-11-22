@@ -2,7 +2,7 @@ using System.Linq;
 using Terraria.ID;
 using Terraria.ModLoader.IO;
 
-namespace StarlightRiver.Content.Bosses.GlassMiniboss
+namespace StarLightRiverZhSand.Content.Bosses.GlassMiniboss
 {
 	internal class GlassweaverSafetySystem : ModSystem
 	{

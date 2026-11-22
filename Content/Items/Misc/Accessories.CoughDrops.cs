@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Buffs;
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Buffs;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Misc
+namespace StarLightRiverZhSand.Content.Items.Misc
 {
 	public class CoughDrops : SmartAccessory
 	{

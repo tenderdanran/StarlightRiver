@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Dusts;
-using StarlightRiver.Content.Items.Misc;
+using StarLightRiverZhSand.Content.Dusts;
+using StarLightRiverZhSand.Content.Items.Misc;
 using System;
 using System.Linq;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.SteampunkSet
+namespace StarLightRiverZhSand.Content.Items.SteampunkSet
 {
 	public class JetwelderFinal : ModProjectile
 	{

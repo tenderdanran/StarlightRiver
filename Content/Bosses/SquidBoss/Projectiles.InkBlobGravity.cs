@@ -1,6 +1,6 @@
 using System;
 
-namespace StarlightRiver.Content.Bosses.SquidBoss
+namespace StarLightRiverZhSand.Content.Bosses.SquidBoss
 {
 	class InkBlobGravity : InkBlob
 	{

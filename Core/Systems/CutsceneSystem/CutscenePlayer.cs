@@ -1,13 +1,13 @@
 using NetEasy;
-using StarlightRiver.Content.CustomHooks;
-using StarlightRiver.Content.GUI;
-using StarlightRiver.Core.Loaders.UILoading;
-using StarlightRiver.Core.Systems.LightingSystem;
+using StarLightRiverZhSand.Content.CustomHooks;
+using StarLightRiverZhSand.Content.GUI;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Core.Systems.LightingSystem;
 using System;
 using Terraria.Graphics.Effects;
 using Terraria.ID;
 
-namespace StarlightRiver.Core.Systems.CutsceneSystem
+namespace StarLightRiverZhSand.Core.Systems.CutsceneSystem
 {
 	internal class CutscenePlayer : ModPlayer
 	{

@@ -1,6 +1,6 @@
 using System;
 
-namespace StarlightRiver.Core.Systems.CombatMountSystem
+namespace StarLightRiverZhSand.Core.Systems.CombatMountSystem
 {
 	internal class CombatMountPlayer : ModPlayer
 	{

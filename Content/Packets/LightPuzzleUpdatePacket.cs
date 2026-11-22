@@ -1,10 +1,10 @@
 using NetEasy;
-using StarlightRiver.Content.Tiles.Vitric.Temple.LightPuzzle;
-using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Content.Tiles.Vitric.Temple.LightPuzzle;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
 using System;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Packets
+namespace StarLightRiverZhSand.Content.Packets
 {
 	/// <summary>
 	/// Sends the rotation of a particular reflector to all other clients and server and then activates the beams

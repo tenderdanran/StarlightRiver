@@ -1,4 +1,4 @@
-using StarlightRiver.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
 using System;
 using Terraria.DataStructures;
 using Terraria.Enums;
@@ -7,7 +7,7 @@ using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ObjectData;
 
-namespace StarlightRiver.Core.Loaders.TileLoading
+namespace StarLightRiverZhSand.Core.Loaders.TileLoading
 {
 	public abstract class FurnitureLoader : IOrderedLoadable
 	{

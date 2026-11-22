@@ -1,9 +1,9 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Abilities.Faewhip;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Abilities.Faewhip;
 using Terraria.DataStructures;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items
+namespace StarLightRiverZhSand.Content.Items
 {
 	public static class ArmorHelper
 	{

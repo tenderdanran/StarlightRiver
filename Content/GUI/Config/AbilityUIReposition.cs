@@ -1,11 +1,11 @@
-using StarlightRiver.Content.Configs;
+using StarLightRiverZhSand.Content.Configs;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace StarlightRiver.Content.GUI.Config
+namespace StarLightRiverZhSand.Content.GUI.Config
 {
 	internal class AbilityUIReposition : BaseUIRepositionElement
 	{

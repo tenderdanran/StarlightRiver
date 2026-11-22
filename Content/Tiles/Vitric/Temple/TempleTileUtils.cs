@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Core.Systems.ScreenTargetSystem;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Core.Systems.ScreenTargetSystem;
 using System;
 
-namespace StarlightRiver.Content.Tiles.Vitric.Temple
+namespace StarLightRiverZhSand.Content.Tiles.Vitric.Temple
 {
 	internal static class TempleTileUtils
 	{

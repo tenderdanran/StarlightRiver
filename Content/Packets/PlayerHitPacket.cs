@@ -3,7 +3,7 @@ using System;
 using System.Linq;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Packets
+namespace StarLightRiverZhSand.Content.Packets
 {
 
 	/// <summary>

@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items.Food;
-using StarlightRiver.Content.Items.Misc;
-using StarlightRiver.Content.Items.Starwood;
-using StarlightRiver.Content.Items.Vanity;
+using StarLightRiverZhSand.Content.Items.Food;
+using StarLightRiverZhSand.Content.Items.Misc;
+using StarLightRiverZhSand.Content.Items.Starwood;
+using StarLightRiverZhSand.Content.Items.Vanity;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -9,7 +9,7 @@ using Terraria.GameContent.Bestiary;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.NPCs.Actors
+namespace StarLightRiverZhSand.Content.NPCs.Actors
 {
 	public class StarlightWaterActor : ModNPC
 	{

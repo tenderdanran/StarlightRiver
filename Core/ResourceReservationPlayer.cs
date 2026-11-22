@@ -1,7 +1,7 @@
 using System;
 using Terraria.GameContent;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	internal class ResourceReservationPlayer : ModPlayer
 	{

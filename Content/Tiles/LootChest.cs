@@ -1,12 +1,12 @@
-using StarlightRiver.Content.GUI;
-using StarlightRiver.Content.Tiles.UndergroundTemple;
-using StarlightRiver.Core.Loaders.UILoading;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Content.GUI;
+using StarLightRiverZhSand.Content.Tiles.UndergroundTemple;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Helpers;
 using System.Collections.Generic;
 using Terraria.GameContent.ObjectInteractions;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles
+namespace StarLightRiverZhSand.Content.Tiles
 {
 	public abstract class LootChest : ModTile
 	{

@@ -1,10 +1,10 @@
 using Microsoft.Xna.Framework.Graphics;
-using StarlightRiver.Core.Systems.PixelationSystem;
+using StarLightRiverZhSand.Core.Systems.PixelationSystem;
 using System;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Bosses.VitricBoss
+namespace StarLightRiverZhSand.Content.Bosses.VitricBoss
 {
 	internal class GlassVolley : ModProjectile
 	{

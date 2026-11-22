@@ -2,7 +2,7 @@ using System.IO;
 using Terraria.ID;
 using Terraria.ModLoader.IO;
 
-namespace StarlightRiver.Core.Systems.PersistentDataSystem
+namespace StarLightRiverZhSand.Core.Systems.PersistentDataSystem
 {
 	internal abstract class PersistentDataStore : IOrderedLoadable
 	{

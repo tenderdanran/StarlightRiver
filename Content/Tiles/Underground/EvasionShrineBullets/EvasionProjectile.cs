@@ -1,12 +1,12 @@
-using StarlightRiver.Content.Packets;
-using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarLightRiverZhSand.Content.Packets;
+using StarLightRiverZhSand.Core.Systems.DummyTileSystem;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace StarlightRiver.Content.Tiles.Underground.EvasionShrineBullets
+namespace StarLightRiverZhSand.Content.Tiles.Underground.EvasionShrineBullets
 {
 	public abstract class EvasionProjectile : ModProjectile
 	{

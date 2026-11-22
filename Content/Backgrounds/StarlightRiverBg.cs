@@ -1,9 +1,9 @@
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems.BossRushSystem;
-using StarlightRiver.Core.Systems.ScreenTargetSystem;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems.BossRushSystem;
+using StarLightRiverZhSand.Core.Systems.ScreenTargetSystem;
 using System;
 
-namespace StarlightRiver.Content.Backgrounds
+namespace StarLightRiverZhSand.Content.Backgrounds
 {
 	class StarlightRiverBackground : ModSystem
 	{

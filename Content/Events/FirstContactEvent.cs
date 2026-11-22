@@ -1,4 +1,4 @@
-namespace StarlightRiver.Content.Events
+namespace StarLightRiverZhSand.Content.Events
 {
 	public class FirstContactEvent : ModSceneEffect
 	{

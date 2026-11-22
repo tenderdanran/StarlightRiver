@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading;
 
-namespace StarlightRiver.Core.Systems.MetaballSystem
+namespace StarLightRiverZhSand.Core.Systems.MetaballSystem
 {
 	public class MetaballSystem : IOrderedLoadable
 	{

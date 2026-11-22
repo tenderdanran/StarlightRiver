@@ -3,7 +3,7 @@ using System;
 using System.IO;
 using Terraria.DataStructures;
 
-namespace StarlightRiver.Content.Bosses.SquidBoss
+namespace StarLightRiverZhSand.Content.Bosses.SquidBoss
 {
 	class TentacleTell : ModProjectile
 	{

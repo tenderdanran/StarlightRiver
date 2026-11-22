@@ -1,9 +1,9 @@
-using StarlightRiver.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
 using System;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Vitric.IgnitionGauntlets
+namespace StarLightRiverZhSand.Content.Items.Vitric.IgnitionGauntlets
 {
 	public class IgnitionGauntlets : ModItem
 	{

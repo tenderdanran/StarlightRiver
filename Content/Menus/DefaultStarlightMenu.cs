@@ -1,8 +1,8 @@
 using ReLogic.Content;
-using StarlightRiver.Content.Backgrounds;
+using StarLightRiverZhSand.Content.Backgrounds;
 using System;
 
-namespace StarlightRiver.Content.Menus
+namespace StarLightRiverZhSand.Content.Menus
 {
 	internal class DefaultStarlightMenu : ModMenu
 	{

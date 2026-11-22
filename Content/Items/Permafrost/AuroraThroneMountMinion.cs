@@ -1,9 +1,9 @@
-using StarlightRiver.Content.Buffs;
+using StarLightRiverZhSand.Content.Buffs;
 using System;
 using System.Linq;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Items.Permafrost
+namespace StarLightRiverZhSand.Content.Items.Permafrost
 {
 	internal class AuroraThroneMountMinion : ModProjectile
 	{

@@ -1,8 +1,8 @@
-using StarlightRiver.Content.NPCs.BaseTypes;
+using StarLightRiverZhSand.Content.NPCs.BaseTypes;
 using System.IO;
 using System.Linq;
 
-namespace StarlightRiver.Content.Bosses.SquidBoss
+namespace StarLightRiverZhSand.Content.Bosses.SquidBoss
 {
 	class IcePlatform : MovingPlatform
 	{

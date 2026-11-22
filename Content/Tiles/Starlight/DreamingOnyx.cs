@@ -1,6 +1,6 @@
 using Mono.Cecil.Cil;
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Core.Systems;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Core.Systems;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles.Starlight
+namespace StarLightRiverZhSand.Content.Tiles.Starlight
 {
 	class DreamingOnyx : ModTile
 	{

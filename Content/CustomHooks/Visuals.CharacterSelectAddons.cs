@@ -1,5 +1,5 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
 using System;
 using System.Linq;
 using Terraria.GameContent;
@@ -7,7 +7,7 @@ using Terraria.GameContent.UI.Elements;
 using Terraria.IO;
 using Terraria.UI;
 
-namespace StarlightRiver.Content.CustomHooks
+namespace StarLightRiverZhSand.Content.CustomHooks
 {
 	class CharacterSelectAddons : ModSystem
 	{

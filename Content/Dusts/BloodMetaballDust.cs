@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Metaballs;
+using StarLightRiverZhSand.Content.Metaballs;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Dusts
+namespace StarLightRiverZhSand.Content.Dusts
 {
 	public class BloodMetaballDust : ModDust
 	{

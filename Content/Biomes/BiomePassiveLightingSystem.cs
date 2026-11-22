@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Bosses.SquidBoss;
+using StarLightRiverZhSand.Content.Bosses.SquidBoss;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Biomes
+namespace StarLightRiverZhSand.Content.Biomes
 {
 	//TODO: See if splitting this across the biome classes creates a performance concern
 	class BiomePassiveLightingSystem : ModSystem

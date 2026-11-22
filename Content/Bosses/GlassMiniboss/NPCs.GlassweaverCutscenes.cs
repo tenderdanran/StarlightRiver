@@ -1,6 +1,6 @@
-using StarlightRiver.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
 
-namespace StarlightRiver.Content.Bosses.GlassMiniboss
+namespace StarLightRiverZhSand.Content.Bosses.GlassMiniboss
 {
 	public partial class Glassweaver : ModNPC
 	{

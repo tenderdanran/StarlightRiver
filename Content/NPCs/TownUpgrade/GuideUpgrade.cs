@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Tiles;
+using StarLightRiverZhSand.Content.Tiles;
 using System.Collections.Generic;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.NPCs.TownUpgrade
+namespace StarLightRiverZhSand.Content.NPCs.TownUpgrade
 {
 	class GuideUpgrade : TownUpgrade
 	{

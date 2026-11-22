@@ -1,7 +1,7 @@
 using Terraria.ID;
 using Terraria.WorldBuilding;
 
-namespace StarlightRiver.Content.Items.BuriedArtifacts
+namespace StarLightRiverZhSand.Content.Items.BuriedArtifacts
 {
 	public class PirateChestArtifactItem : ModItem
 	{

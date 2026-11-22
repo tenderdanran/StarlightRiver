@@ -1,6 +1,6 @@
 using System;
 
-namespace StarlightRiver.Core.Systems.ChestLootSystem
+namespace StarLightRiverZhSand.Core.Systems.ChestLootSystem
 {
 	[Flags]
 	public enum ChestRegionFlags

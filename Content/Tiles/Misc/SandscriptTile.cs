@@ -1,9 +1,9 @@
-using StarlightRiver.Content.Items.Desert;
+using StarLightRiverZhSand.Content.Items.Desert;
 using Terraria.DataStructures;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 
-namespace StarlightRiver.Content.Tiles.Misc
+namespace StarLightRiverZhSand.Content.Tiles.Misc
 {
 	internal class SandscriptTile : ModTile
 	{

@@ -1,7 +1,7 @@
-using StarlightRiver.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Food
+namespace StarLightRiverZhSand.Content.Items.Food
 {
 	internal class Lettuce : Ingredient
 	{

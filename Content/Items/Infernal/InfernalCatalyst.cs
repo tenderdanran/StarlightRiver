@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Content.NPCs.Actors;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Content.NPCs.Actors;
 using System;
 using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Infernal
+namespace StarLightRiverZhSand.Content.Items.Infernal
 {
 	internal class InfernalCatalyst : BaseMaterial
 	{

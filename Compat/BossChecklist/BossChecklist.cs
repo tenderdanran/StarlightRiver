@@ -1,7 +1,7 @@
-using StarlightRiver.Content.Items.Permafrost;
+using StarLightRiverZhSand.Content.Items.Permafrost;
 using System.Collections.Generic;
 
-namespace StarlightRiver.Compat.BossChecklist
+namespace StarLightRiverZhSand.Compat.BossChecklist
 {
 	public static class BossChecklistCalls
 	{

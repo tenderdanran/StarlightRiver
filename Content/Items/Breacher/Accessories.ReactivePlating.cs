@@ -1,10 +1,10 @@
-using StarlightRiver.Core.Loaders;
-using StarlightRiver.Core.Systems;
+using StarLightRiverZhSand.Core.Loaders;
+using StarLightRiverZhSand.Core.Systems;
 using System;
 using Terraria.Graphics.Effects;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Breacher
+namespace StarLightRiverZhSand.Content.Items.Breacher
 {
 	[AutoloadEquip(EquipType.HandsOn)]
 	public class ReactivePlating : ModItem

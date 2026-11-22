@@ -6,7 +6,7 @@ using Terraria.Enums;
 using Terraria.GameContent;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.BaseTypes.Weapons
+namespace StarLightRiverZhSand.Content.Items.BaseTypes.Weapons
 {
 	public abstract class BaseWhip : ModProjectile
 	{

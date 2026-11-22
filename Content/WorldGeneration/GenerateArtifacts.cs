@@ -1,12 +1,12 @@
-using StarlightRiver.Content.Archaeology;
-using StarlightRiver.Content.Archaeology.BuriedArtifacts;
+using StarLightRiverZhSand.Content.Archaeology;
+using StarLightRiverZhSand.Content.Archaeology.BuriedArtifacts;
 using System.Linq;
 using Terraria.ID;
 using Terraria.IO;
 using Terraria.Utilities;
 using Terraria.WorldBuilding;
 
-namespace StarlightRiver.Core
+namespace StarLightRiverZhSand.Core
 {
 	public partial class StarlightWorld : ModSystem
 	{

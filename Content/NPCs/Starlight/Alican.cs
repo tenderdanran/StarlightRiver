@@ -1,19 +1,19 @@
-using StarlightRiver.Content.Abilities;
-using StarlightRiver.Content.Abilities.ForbiddenWinds;
-using StarlightRiver.Content.Abilities.Hint;
-using StarlightRiver.Content.Biomes;
-using StarlightRiver.Content.Events;
-using StarlightRiver.Content.GUI;
-using StarlightRiver.Core.Loaders.UILoading;
-using StarlightRiver.Core.Systems.CameraSystem;
-using StarlightRiver.Core.Systems.CutsceneSystem;
+using StarLightRiverZhSand.Content.Abilities;
+using StarLightRiverZhSand.Content.Abilities.ForbiddenWinds;
+using StarLightRiverZhSand.Content.Abilities.Hint;
+using StarLightRiverZhSand.Content.Biomes;
+using StarLightRiverZhSand.Content.Events;
+using StarLightRiverZhSand.Content.GUI;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Core.Systems.CameraSystem;
+using StarLightRiverZhSand.Core.Systems.CutsceneSystem;
 using System;
 using System.Linq;
 using Terraria.DataStructures;
 using Terraria.GameContent.Bestiary;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.NPCs.Starlight
+namespace StarLightRiverZhSand.Content.NPCs.Starlight
 {
 	class Alican : ModNPC
 	{

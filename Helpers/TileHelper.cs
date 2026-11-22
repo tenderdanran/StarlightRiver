@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 using Terraria.DataStructures;
 using Terraria.Enums;
 
-namespace StarlightRiver.Helpers
+namespace StarLightRiverZhSand.Helpers
 {
 	public static class TileHelper
 	{

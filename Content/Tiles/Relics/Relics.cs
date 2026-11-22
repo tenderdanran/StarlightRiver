@@ -1,5 +1,5 @@
 using ReLogic.Content;
-using StarlightRiver.Core.Loaders.TileLoading;
+using StarLightRiverZhSand.Core.Loaders.TileLoading;
 using System;
 using Terraria.DataStructures;
 using Terraria.Enums;
@@ -7,7 +7,7 @@ using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ObjectData;
 
-namespace StarlightRiver.Content.Tiles.Relics
+namespace StarLightRiverZhSand.Content.Tiles.Relics
 {
 	public class RelicLoader : SimpleTileLoader
 	{

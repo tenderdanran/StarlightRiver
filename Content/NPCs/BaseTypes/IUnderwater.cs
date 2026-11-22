@@ -1,4 +1,4 @@
-namespace StarlightRiver.Content.NPCs.BaseTypes
+namespace StarLightRiverZhSand.Content.NPCs.BaseTypes
 {
 	interface IUnderwater
 	{

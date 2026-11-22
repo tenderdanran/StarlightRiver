@@ -1,10 +1,10 @@
-using StarlightRiver.Content.Tiles.Permafrost;
-using StarlightRiver.Content.WorldGeneration.DungeonGen.OvergrowDungeon.Rooms;
+using StarLightRiverZhSand.Content.Tiles.Permafrost;
+using StarLightRiverZhSand.Content.WorldGeneration.DungeonGen.OvergrowDungeon.Rooms;
 using System.Collections.Generic;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.WorldGeneration.DungeonGen.OvergrowDungeon
+namespace StarLightRiverZhSand.Content.WorldGeneration.DungeonGen.OvergrowDungeon
 {
 	internal class OvergrowMaker : DungeonMaker
 	{

@@ -2,9 +2,9 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.DataStructures;
-using static StarlightRiver.Content.WorldGeneration.DungeonGen.DungeonRoom;
+using static StarLightRiverZhSand.Content.WorldGeneration.DungeonGen.DungeonRoom;
 
-namespace StarlightRiver.Content.WorldGeneration.DungeonGen
+namespace StarLightRiverZhSand.Content.WorldGeneration.DungeonGen
 {
 	public interface IRoomBuildable
 	{

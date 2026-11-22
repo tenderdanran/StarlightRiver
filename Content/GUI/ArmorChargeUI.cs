@@ -1,5 +1,5 @@
-using StarlightRiver.Content.Configs;
-using StarlightRiver.Core.Loaders.UILoading;
+using StarLightRiverZhSand.Content.Configs;
+using StarLightRiverZhSand.Core.Loaders.UILoading;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 using Terraria.GameContent.UI.Elements;
 using Terraria.UI;
 
-namespace StarlightRiver.Content.GUI
+namespace StarLightRiverZhSand.Content.GUI
 {
 	internal class ArmorChargeUI : SmartUIState
 	{

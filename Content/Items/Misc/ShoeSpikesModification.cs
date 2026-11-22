@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Misc
+namespace StarLightRiverZhSand.Content.Items.Misc
 {
 	public class ShoeSpikesModification : GlobalItem, IPostLoadable
 	{

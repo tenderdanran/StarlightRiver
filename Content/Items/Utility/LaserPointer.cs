@@ -1,12 +1,12 @@
 using Microsoft.Xna.Framework.Graphics;
-using StarlightRiver.Helpers;
+using StarLightRiverZhSand.Helpers;
 using System;
 using System.IO;
 using System.Linq;
 using Terraria.DataStructures;
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Items.Utility
+namespace StarLightRiverZhSand.Content.Items.Utility
 {
 	class LaserPointerLoader : IOrderedLoadable
 	{

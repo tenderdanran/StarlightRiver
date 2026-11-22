@@ -1,8 +1,8 @@
-using StarlightRiver.Content.Bosses.GlassMiniboss;
-using StarlightRiver.Content.Bosses.VitricBoss;
-using StarlightRiver.Core.Systems.BlockerTileSystem;
+using StarLightRiverZhSand.Content.Bosses.GlassMiniboss;
+using StarLightRiverZhSand.Content.Bosses.VitricBoss;
+using StarLightRiverZhSand.Core.Systems.BlockerTileSystem;
 
-namespace StarlightRiver.Content.Tiles.Blockers
+namespace StarLightRiverZhSand.Content.Tiles.Blockers
 {
 	internal class BlockerLoader : IOrderedLoadable
 	{

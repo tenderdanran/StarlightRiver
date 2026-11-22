@@ -1,6 +1,6 @@
 using Terraria.ID;
 
-namespace StarlightRiver.Content.Tiles.Vitric.Temple.LightPuzzle
+namespace StarLightRiverZhSand.Content.Tiles.Vitric.Temple.LightPuzzle
 {
 	internal class LightBlocker : ModTile
 	{

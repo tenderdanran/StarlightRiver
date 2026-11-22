@@ -1,9 +1,9 @@
-using StarlightRiver.Content.Items.BaseTypes;
-using StarlightRiver.Core.Systems.BarrierSystem;
-using StarlightRiver.Core.Systems.InoculationSystem;
+using StarLightRiverZhSand.Content.Items.BaseTypes;
+using StarLightRiverZhSand.Core.Systems.BarrierSystem;
+using StarLightRiverZhSand.Core.Systems.InoculationSystem;
 using System.Collections.Generic;
 
-namespace StarlightRiver.Content.Prefixes.Accessory.Cursed
+namespace StarLightRiverZhSand.Content.Prefixes.Accessory.Cursed
 {
 	internal class Carnal : ModPrefix
 	{
