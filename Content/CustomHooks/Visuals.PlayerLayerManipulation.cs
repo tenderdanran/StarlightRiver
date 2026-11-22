@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using Terraria.DataStructures;
 
 namespace StarlightRiver.Content.CustomHooks

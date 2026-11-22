@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.UndergroundTemple;
+using StarlightRiver.Content.Items.UndergroundTemple;
 using StarlightRiver.Core.Loaders;
 
 namespace StarlightRiver.Content.Dusts

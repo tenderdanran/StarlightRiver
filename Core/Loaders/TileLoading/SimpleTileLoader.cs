@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.BaseTypes;
+using StarlightRiver.Content.Items.BaseTypes;
 using Terraria.Audio;
 using Terraria.DataStructures;
 using Terraria.ID;

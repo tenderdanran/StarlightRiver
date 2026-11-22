@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.Geomancer;
+using StarlightRiver.Content.Items.Geomancer;
 using Terraria.Graphics.Effects;
 using Terraria.Graphics.Shaders;
 

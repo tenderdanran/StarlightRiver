@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Dusts;
+using StarlightRiver.Content.Dusts;
 using StarlightRiver.Helpers;
 using System.Collections.Generic;
 using Terraria.Audio;

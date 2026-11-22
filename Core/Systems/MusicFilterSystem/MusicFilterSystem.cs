@@ -1,4 +1,4 @@
-﻿using FAudioINTERNAL;
+using FAudioINTERNAL;
 using Microsoft.Xna.Framework.Audio;
 using System;
 using System.Collections.Generic;

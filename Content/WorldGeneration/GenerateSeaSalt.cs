@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Tiles.Food;
+using StarlightRiver.Content.Tiles.Food;
 using Terraria.ID;
 using Terraria.IO;
 using Terraria.WorldBuilding;

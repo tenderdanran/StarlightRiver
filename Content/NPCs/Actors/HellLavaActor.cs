@@ -1,4 +1,4 @@
-﻿using ReLogic.Peripherals.RGB;
+using ReLogic.Peripherals.RGB;
 using StarlightRiver.Content.Items.Hell;
 using StarlightRiver.Content.Items.Infernal;
 using StarlightRiver.Core.Loaders;

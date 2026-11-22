@@ -1,4 +1,4 @@
-﻿using NetEasy;
+using NetEasy;
 using StarlightRiver.Content.Tiles.Vitric.Temple.GearPuzzle;
 using StarlightRiver.Core.Systems.DummyTileSystem;
 using System;

@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Configs;
+using StarlightRiver.Content.Configs;
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;

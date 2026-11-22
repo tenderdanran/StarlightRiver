@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Abilities;
+using StarlightRiver.Content.Abilities;
 using StarlightRiver.Content.Items.BaseTypes;
 using System.Collections.Generic;
 

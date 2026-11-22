@@ -1,4 +1,4 @@
-﻿namespace StarlightRiver.Content.Items.Food.Special
+namespace StarlightRiver.Content.Items.Food.Special
 {
 	internal class Slimejelly : BonusIngredient
 	{

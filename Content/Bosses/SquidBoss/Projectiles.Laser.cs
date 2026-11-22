@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.NPCs.BaseTypes;
+using StarlightRiver.Content.NPCs.BaseTypes;
 using StarlightRiver.Core.Systems.CameraSystem;
 using System;
 using System.IO;

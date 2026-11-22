@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.AuroraWaterSystem;
+using StarlightRiver.Core.Systems.AuroraWaterSystem;
 using StructureHelper.Core;
 using System;
 using System.Collections.Generic;

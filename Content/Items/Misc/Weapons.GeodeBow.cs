@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.BuriedArtifacts;
+using StarlightRiver.Content.Items.BuriedArtifacts;
 using StarlightRiver.Core.Loaders;
 using StarlightRiver.Core.Systems.CameraSystem;
 using StarlightRiver.Helpers;

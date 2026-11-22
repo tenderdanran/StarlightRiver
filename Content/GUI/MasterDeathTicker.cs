@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Loaders.UILoading;
+using StarlightRiver.Core.Loaders.UILoading;
 using System.Collections.Generic;
 using System.Text.RegularExpressions;
 using Terraria.UI;

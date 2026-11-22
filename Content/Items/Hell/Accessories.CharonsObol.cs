@@ -1,4 +1,4 @@
-﻿//TODO:
+//TODO:
 //Make it work with lucky coin
 using StarlightRiver.Content.Items.BaseTypes;
 using StarlightRiver.Core.Loaders;

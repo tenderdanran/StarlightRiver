@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Tiles.Vitric.Temple;
+using StarlightRiver.Content.Tiles.Vitric.Temple;
 using Terraria.ID;
 
 namespace StarlightRiver.Content.Items.Vitric

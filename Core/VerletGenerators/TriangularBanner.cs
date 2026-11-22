@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Physics;
+using StarlightRiver.Content.Physics;
 using StarlightRiver.Helpers;
 using System;
 

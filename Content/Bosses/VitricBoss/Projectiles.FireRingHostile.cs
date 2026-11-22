@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.Vitric;
+using StarlightRiver.Content.Items.Vitric;
 using StarlightRiver.Content.Packets;
 using StarlightRiver.Core.Loaders;
 using StarlightRiver.Core.Systems.PixelationSystem;

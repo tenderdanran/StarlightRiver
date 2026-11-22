@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Tiles.BaseTypes;
+using StarlightRiver.Content.Tiles.BaseTypes;
 using StarlightRiver.Core.Systems.FoliageLayerSystem;
 using System;
 using System.Collections.Generic;

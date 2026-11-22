@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Tiles.BaseTypes;
+using StarlightRiver.Content.Tiles.BaseTypes;
 using System;
 using Terraria.DataStructures;
 using Terraria.Enums;

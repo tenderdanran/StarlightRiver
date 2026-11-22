@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Dusts;
+using StarlightRiver.Content.Dusts;
 using StarlightRiver.Content.Items.Desert;
 using System;
 using Terraria.DataStructures;

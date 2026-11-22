@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Abilities;
+using StarlightRiver.Content.Abilities;
 using StarlightRiver.Content.Abilities.Faewhip;
 using Terraria.DataStructures;
 using static Terraria.ModLoader.ModContent;

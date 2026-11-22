@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.NPCs.TownUpgrade;
+using StarlightRiver.Content.NPCs.TownUpgrade;
 using StarlightRiver.Content.Tiles;
 using StarlightRiver.Core.Loaders.UILoading;
 using StarlightRiver.Core.Systems.NPCUpgradeSystem;

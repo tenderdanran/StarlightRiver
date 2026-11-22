@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.BaseTypes;
+using StarlightRiver.Content.Items.BaseTypes;
 using StarlightRiver.Content.NPCs.Overgrow;
 using StarlightRiver.Core.Systems;
 using System.Linq;

@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.Moonstone;
+using StarlightRiver.Content.Items.Moonstone;
 using StarlightRiver.Core.Loaders;
 using StarlightRiver.Core.Systems;
 using StarlightRiver.Core.Systems.BarrierSystem;

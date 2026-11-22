@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Abilities;
+using StarlightRiver.Content.Abilities;
 using StarlightRiver.Content.Items.Permafrost;
 using StarlightRiver.Helpers;
 using System;

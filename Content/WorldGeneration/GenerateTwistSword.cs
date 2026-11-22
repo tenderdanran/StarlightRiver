@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Tiles.Dungeon;
+using StarlightRiver.Content.Tiles.Dungeon;
 using System.Linq;
 using Terraria.ID;
 using Terraria.IO;

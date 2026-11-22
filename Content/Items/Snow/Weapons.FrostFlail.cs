@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.BaseTypes.Weapons;
+using StarlightRiver.Content.Items.BaseTypes.Weapons;
 using StarlightRiver.Content.Items.Forest;
 using StarlightRiver.Content.Tiles.Misc;
 using StarlightRiver.Core.Systems.CameraSystem;

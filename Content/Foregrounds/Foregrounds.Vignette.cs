@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.ForegroundSystem;
+using StarlightRiver.Core.Systems.ForegroundSystem;
 
 namespace StarlightRiver.Content.Foregrounds
 {

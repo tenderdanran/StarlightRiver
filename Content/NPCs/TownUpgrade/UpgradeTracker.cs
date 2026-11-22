@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.NPCUpgradeSystem;
+using StarlightRiver.Core.Systems.NPCUpgradeSystem;
 using static Terraria.ModLoader.ModContent;
 
 namespace StarlightRiver.Content.NPCs.TownUpgrade

@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.GUI;
+using StarlightRiver.Content.GUI;
 using StarlightRiver.Core.Loaders.UILoading;
 using System.Collections.Generic;
 using System.IO;

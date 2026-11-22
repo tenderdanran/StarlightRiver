@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Configs;
+using StarlightRiver.Content.Configs;
 using StarlightRiver.Core.Systems.InstancedBuffSystem;
 using System;
 using System.Collections.Generic;

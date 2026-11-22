@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Loaders.TileLoading;
+using StarlightRiver.Core.Loaders.TileLoading;
 using System;
 using System.Collections.Generic;
 using System.Linq;

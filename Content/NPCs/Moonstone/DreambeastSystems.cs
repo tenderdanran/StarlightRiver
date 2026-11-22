@@ -1,4 +1,4 @@
-﻿using NetEasy;
+using NetEasy;
 using ReLogic.Utilities;
 using StarlightRiver.Content.Biomes;
 using StarlightRiver.Content.Buffs;

@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.DrawingRigs;
+using StarlightRiver.Core.DrawingRigs;
 using StarlightRiver.Core.Systems.DummyTileSystem;
 using StarlightRiver.Core.Systems.FoliageLayerSystem;
 using StarlightRiver.Core.Systems.LightingSystem;

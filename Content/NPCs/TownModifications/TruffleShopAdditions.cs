@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Tiles.Mushroom;
+using StarlightRiver.Content.Tiles.Mushroom;
 using Terraria.ID;
 
 namespace StarlightRiver.Content.NPCs.TownModifications

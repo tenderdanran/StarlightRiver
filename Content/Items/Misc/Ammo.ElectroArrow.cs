@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Buffs;
+using StarlightRiver.Content.Buffs;
 using StarlightRiver.Core.Systems.PixelationSystem;
 using System;
 using System.Collections.Generic;

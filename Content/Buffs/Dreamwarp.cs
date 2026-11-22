@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Helpers;
+using StarlightRiver.Helpers;
 using System.Collections.Generic;
 using System.Linq;
 using static Terraria.ModLoader.ModContent;

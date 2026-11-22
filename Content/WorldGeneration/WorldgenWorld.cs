@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.ChestLootSystem;
+using StarlightRiver.Core.Systems.ChestLootSystem;
 using System;
 using System.Collections.Generic;
 using Terraria.GameContent.Generation;

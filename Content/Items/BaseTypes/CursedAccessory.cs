@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.Utility;
+using StarlightRiver.Content.Items.Utility;
 using StarlightRiver.Content.Prefixes.Accessory.Cursed;
 using StarlightRiver.Core.Loaders;
 using System;

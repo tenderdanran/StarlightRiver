@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Bosses.GlassMiniboss;
+using StarlightRiver.Content.Bosses.GlassMiniboss;
 using StarlightRiver.Core.Systems.CameraSystem;
 using System;
 using System.Linq;

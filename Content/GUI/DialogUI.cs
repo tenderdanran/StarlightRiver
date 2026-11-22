@@ -1,8 +1,9 @@
-﻿using Microsoft.Xna.Framework.Graphics.PackedVector;
+using Microsoft.Xna.Framework.Graphics.PackedVector;
 using StarlightRiver.Core.Loaders.UILoading;
 using StarlightRiver.Core.Systems;
 using System;
 using System.Collections.Generic;
+using System.Text;
 using Terraria.Audio;
 using Terraria.ID;
 using Terraria.UI;
@@ -255,8 +256,66 @@ namespace StarlightRiver.Content.GUI
 
 			talking = NPC;
 			title = newTitle;
-			message = ChatManager.ParseMessage(newMessage, Color.White).ToArray();
+			message = ChatManager.ParseMessage(WrapText(newMessage, 460), Color.White).ToArray();
 			messageLen = UIHelper.GetCharCount(message);
+		}
+
+		/// <summary>
+		/// Breaks a message into lines of at most maxWidth pixels. tML's ChatManager only wraps at
+		/// spaces, so spaceless CJK text would overflow the dialog box otherwise. Bracketed tokens
+		/// like [c/RRGGBB:...] color tags or [i:...] item icons are never split across lines.
+		/// </summary>
+		private static string WrapText(string input, float maxWidth)
+		{
+			var font = Terraria.GameContent.FontAssets.MouseText.Value;
+			var sb = new StringBuilder();
+			float lineW = 0;
+
+			for (int i = 0; i < input.Length; )
+			{
+				string token;
+
+				if (input[i] == '[')
+				{
+					int close = input.IndexOf(']', i);
+
+					if (close != -1 && close - i < 60)
+					{
+						token = input.Substring(i, close - i + 1);
+						i = close + 1;
+					}
+					else
+					{
+						token = input[i].ToString();
+						i++;
+					}
+				}
+				else
+				{
+					token = input[i].ToString();
+					i++;
+				}
+
+				if (token == "\n")
+				{
+					sb.Append('\n');
+					lineW = 0;
+					continue;
+				}
+
+				float w = ChatManager.GetStringSize(font, ChatManager.ParseMessage(token, Color.White).ToArray(), Vector2.One).X;
+
+				if (lineW + w > maxWidth && lineW > 0)
+				{
+					sb.Append('\n');
+					lineW = 0;
+				}
+
+				sb.Append(token);
+				lineW += w;
+			}
+
+			return sb.ToString();
 		}
 
 		public static void ClearButtons()

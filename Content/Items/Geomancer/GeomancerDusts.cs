@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Loaders;
+using StarlightRiver.Core.Loaders;
 using Terraria.Graphics.Shaders;
 
 namespace StarlightRiver.Content.Items.Geomancer

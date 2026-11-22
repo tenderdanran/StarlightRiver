@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.CombatMountSystem;
+using StarlightRiver.Core.Systems.CombatMountSystem;
 using System.Collections.Generic;
 
 namespace StarlightRiver.Content.Prefixes.CombatMountPrefixes

@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Abilities;
+using StarlightRiver.Content.Abilities;
 using StarlightRiver.Content.Configs;
 using StarlightRiver.Core.Loaders.UILoading;
 using System;

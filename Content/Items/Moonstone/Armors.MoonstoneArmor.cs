@@ -1,4 +1,4 @@
-﻿using NetEasy;
+using NetEasy;
 using StarlightRiver.Content.GUI;
 using StarlightRiver.Core.Loaders;
 using StarlightRiver.Core.Systems;

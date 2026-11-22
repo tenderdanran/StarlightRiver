@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.Vitric;
+using StarlightRiver.Content.Items.Vitric;
 using StarlightRiver.Core.Systems.BarrierSystem;
 using System.IO;
 using Terraria.GameContent.ItemDropRules;

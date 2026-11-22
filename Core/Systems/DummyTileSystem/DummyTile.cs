@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Packets;
+using StarlightRiver.Content.Packets;
 using System.Collections.Generic;
 using Terraria.DataStructures;
 

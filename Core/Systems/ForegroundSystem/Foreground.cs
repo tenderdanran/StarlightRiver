@@ -1,4 +1,4 @@
-﻿namespace StarlightRiver.Core.Systems.ForegroundSystem
+namespace StarlightRiver.Core.Systems.ForegroundSystem
 {
 	public abstract class Foreground : ModType
 	{

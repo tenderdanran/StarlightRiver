@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.BaseTypes;
+using StarlightRiver.Content.Items.BaseTypes;
 using StarlightRiver.Content.Items.SpaceEvent;
 using System;
 using Terraria.ID;

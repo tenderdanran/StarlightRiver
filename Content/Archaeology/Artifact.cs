@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Packets;
+using StarlightRiver.Content.Packets;
 using StarlightRiver.Helpers;
 using System;
 using System.Collections;

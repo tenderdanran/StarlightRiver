@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 
 namespace StarlightRiver.Compat.BossChecklist
 {

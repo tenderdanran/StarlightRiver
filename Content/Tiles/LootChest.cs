@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.GUI;
+using StarlightRiver.Content.GUI;
 using StarlightRiver.Content.Tiles.UndergroundTemple;
 using StarlightRiver.Core.Loaders.UILoading;
 using StarlightRiver.Helpers;

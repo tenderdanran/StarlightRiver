@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Buffs;
+using StarlightRiver.Content.Buffs;
 using Terraria.ID;
 
 namespace StarlightRiver.Content.Items.Permafrost

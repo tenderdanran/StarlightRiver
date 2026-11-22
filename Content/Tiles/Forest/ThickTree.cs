@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarlightRiver.Core.Systems.DummyTileSystem;
 using StarlightRiver.Core.Systems.FoliageLayerSystem;
 using System;
 using Terraria.DataStructures;

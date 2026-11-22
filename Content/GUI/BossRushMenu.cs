@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Backgrounds;
+using StarlightRiver.Content.Backgrounds;
 using StarlightRiver.Content.Menus;
 using StarlightRiver.Content.PersistentData;
 using StarlightRiver.Core.Loaders;

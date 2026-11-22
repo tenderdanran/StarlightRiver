@@ -1,4 +1,4 @@
-﻿using ReLogic.Content;
+using ReLogic.Content;
 using StarlightRiver.Content.Backgrounds;
 using System;
 

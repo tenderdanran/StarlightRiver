@@ -1,4 +1,4 @@
-﻿using ReLogic.Utilities;
+using ReLogic.Utilities;
 using StarlightRiver.Core.Loaders;
 using StarlightRiver.Core.Systems.CameraSystem;
 using StarlightRiver.Helpers;

@@ -1,4 +1,4 @@
-﻿using ReLogic.Graphics;
+using ReLogic.Graphics;
 using Steamworks;
 using System;
 using System.Collections.Generic;

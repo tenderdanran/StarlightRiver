@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Tiles.Permafrost;
+using StarlightRiver.Content.Tiles.Permafrost;
 using StarlightRiver.Content.WorldGeneration.DungeonGen.OvergrowDungeon.Rooms;
 using System.Collections.Generic;
 using Terraria.DataStructures;

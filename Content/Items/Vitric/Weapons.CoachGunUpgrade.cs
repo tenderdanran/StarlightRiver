@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Buffs;
+using StarlightRiver.Content.Buffs;
 using StarlightRiver.Content.Dusts;
 using StarlightRiver.Content.Items.Misc;
 using StarlightRiver.Core.Systems.CameraSystem;

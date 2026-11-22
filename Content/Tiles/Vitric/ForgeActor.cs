@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.CutawaySystem;
+using StarlightRiver.Core.Systems.CutawaySystem;
 using StarlightRiver.Core.Systems.DummyTileSystem;
 using StarlightRiver.Core.Systems.LightingSystem;
 using System;

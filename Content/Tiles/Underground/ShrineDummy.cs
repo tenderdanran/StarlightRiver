@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.DummyTileSystem;
+using StarlightRiver.Core.Systems.DummyTileSystem;
 using Terraria.ID;
 
 namespace StarlightRiver.Content.Tiles.Underground

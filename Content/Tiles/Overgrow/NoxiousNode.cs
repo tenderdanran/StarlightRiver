@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Abilities;
+using StarlightRiver.Content.Abilities;
 using StarlightRiver.Content.Abilities.Faewhip;
 using StarlightRiver.Content.Items.BaseTypes;
 using StarlightRiver.Core.Systems;

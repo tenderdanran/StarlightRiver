@@ -1,4 +1,4 @@
-﻿namespace StarlightRiver.Content.WorldGeneration.DungeonGen.OvergrowDungeon.Rooms
+namespace StarlightRiver.Content.WorldGeneration.DungeonGen.OvergrowDungeon.Rooms
 {
 	internal class StrangeShape : DungeonRoom
 	{

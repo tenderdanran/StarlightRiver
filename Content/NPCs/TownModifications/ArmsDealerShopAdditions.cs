@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.ArmsDealer;
+using StarlightRiver.Content.Items.ArmsDealer;
 using Terraria.ID;
 
 namespace StarlightRiver.Content.NPCs.TownModifications

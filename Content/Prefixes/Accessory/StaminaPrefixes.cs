@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Abilities;
+using StarlightRiver.Content.Abilities;
 using System.Collections.Generic;
 
 namespace StarlightRiver.Content.Prefixes.Accessory

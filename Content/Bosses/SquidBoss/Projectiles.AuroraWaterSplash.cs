@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.AuroraWaterSystem;
+using StarlightRiver.Core.Systems.AuroraWaterSystem;
 
 namespace StarlightRiver.Content.Bosses.SquidBoss
 {

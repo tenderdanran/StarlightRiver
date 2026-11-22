@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.BaseTypes;
+using StarlightRiver.Content.Items.BaseTypes;
 using StarlightRiver.Content.Items.Vitric;
 using StarlightRiver.Core.Loaders.UILoading;
 using System.Collections.Generic;

@@ -1,4 +1,4 @@
-﻿using ReLogic.Threading;
+using ReLogic.Threading;
 using StarlightRiver.Content.Configs;
 using StarlightRiver.Core.Loaders;
 using StarlightRiver.Core.Systems.ScreenTargetSystem;

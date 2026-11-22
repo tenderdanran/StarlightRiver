@@ -1,4 +1,4 @@
-﻿using System.Linq;
+using System.Linq;
 using Terraria.ID;
 
 namespace StarlightRiver.Content.Items.Vitric

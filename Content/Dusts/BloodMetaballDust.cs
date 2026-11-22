@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Metaballs;
+using StarlightRiver.Content.Metaballs;
 using Terraria.ID;
 
 namespace StarlightRiver.Content.Dusts

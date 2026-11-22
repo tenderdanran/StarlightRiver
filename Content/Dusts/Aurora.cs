@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.NPCs.Actors;
+using StarlightRiver.Content.NPCs.Actors;
 using StarlightRiver.Core.Loaders;
 using System;
 

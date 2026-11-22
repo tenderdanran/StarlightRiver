@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Buffs;
+using StarlightRiver.Content.Buffs;
 
 namespace StarlightRiver.Content.Bosses.GlassMiniboss
 {

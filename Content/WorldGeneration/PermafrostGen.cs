@@ -1,4 +1,4 @@
-﻿using log4net.Repository.Hierarchy;
+using log4net.Repository.Hierarchy;
 using StarlightRiver.Content.Tiles.Permafrost;
 using StarlightRiver.Core.Systems.AuroraWaterSystem;
 using StarlightRiver.Helpers;

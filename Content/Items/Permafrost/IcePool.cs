@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.ChestLootSystem;
+using StarlightRiver.Core.Systems.ChestLootSystem;
 
 namespace StarlightRiver.Content.Items.Permafrost
 {

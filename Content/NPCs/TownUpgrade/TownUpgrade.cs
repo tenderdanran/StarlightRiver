@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Tiles;
+using StarlightRiver.Content.Tiles;
 using StarlightRiver.Core.Systems.NPCUpgradeSystem;
 using System.Collections.Generic;
 using Terraria.ID;

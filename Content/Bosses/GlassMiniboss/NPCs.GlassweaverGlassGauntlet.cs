@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.NPCs.Vitric.Gauntlet;
+using StarlightRiver.Content.NPCs.Vitric.Gauntlet;
 using System;
 using System.Linq;
 using Terraria.ID;

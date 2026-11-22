@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.GUI.Config;
+using StarlightRiver.Content.GUI.Config;
 using System.ComponentModel;
 using Terraria.ModLoader.Config;
 

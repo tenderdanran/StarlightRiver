@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Abilities.Infusions;
+using StarlightRiver.Content.Abilities.Infusions;
 using StarlightRiver.Content.Items.Misc;
 using StarlightRiver.Content.Tiles.Vitric.Temple;
 using StarlightRiver.Core.Loaders;

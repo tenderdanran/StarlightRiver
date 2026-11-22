@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Dusts;
+using StarlightRiver.Content.Dusts;
 using StarlightRiver.Content.Foregrounds;
 using StarlightRiver.Content.Packets;
 using StarlightRiver.Core.Loaders;

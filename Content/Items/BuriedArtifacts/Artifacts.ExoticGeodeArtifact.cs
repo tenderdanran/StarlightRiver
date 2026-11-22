@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.SteampunkSet;
+using StarlightRiver.Content.Items.SteampunkSet;
 using Terraria.ID;
 
 namespace StarlightRiver.Content.Items.BuriedArtifacts

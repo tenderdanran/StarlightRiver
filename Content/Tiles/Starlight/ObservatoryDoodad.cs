@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Tiles.Vitric;
+using StarlightRiver.Content.Tiles.Vitric;
 using StarlightRiver.Core.Systems.DummyTileSystem;
 using StarlightRiver.Core.Systems.LightingSystem;
 using System;

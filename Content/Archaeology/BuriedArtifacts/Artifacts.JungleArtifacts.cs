@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.BuriedArtifacts;
+using StarlightRiver.Content.Items.BuriedArtifacts;
 using Terraria.ID;
 
 namespace StarlightRiver.Content.Archaeology.BuriedArtifacts

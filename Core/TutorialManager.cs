@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.GUI;
+using StarlightRiver.Content.GUI;
 using StarlightRiver.Content.Items.Food;
 using System;
 using System.Collections.Generic;

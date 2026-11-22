@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Bosses.SquidBoss;
+using StarlightRiver.Content.Bosses.SquidBoss;
 using Terraria.ID;
 
 namespace StarlightRiver.Content.Biomes

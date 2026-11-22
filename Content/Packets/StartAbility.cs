@@ -1,4 +1,4 @@
-﻿using NetEasy;
+using NetEasy;
 using StarlightRiver.Content.Abilities;
 using System;
 

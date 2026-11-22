@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.Food;
+using StarlightRiver.Content.Items.Food;
 using StarlightRiver.Content.Items.Utility;
 using Terraria.ID;
 

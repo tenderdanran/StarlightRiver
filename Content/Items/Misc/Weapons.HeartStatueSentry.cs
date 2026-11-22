@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.InstancedBuffSystem;
+using StarlightRiver.Core.Systems.InstancedBuffSystem;
 using System;
 using System.Linq;
 using Terraria.DataStructures;

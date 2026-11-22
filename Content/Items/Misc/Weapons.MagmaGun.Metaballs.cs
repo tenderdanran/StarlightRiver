@@ -1,4 +1,4 @@
-﻿using Microsoft.Xna.Framework.Graphics;
+using Microsoft.Xna.Framework.Graphics;
 using StarlightRiver.Content.Items.Vitric;
 using StarlightRiver.Core.Loaders;
 using StarlightRiver.Core.Systems.MetaballSystem;

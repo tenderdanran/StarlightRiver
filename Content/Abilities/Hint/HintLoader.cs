@@ -1,4 +1,4 @@
-﻿using Humanizer;
+using Humanizer;
 using System.Collections.Generic;
 using System.IO;
 using System.Text.Json;

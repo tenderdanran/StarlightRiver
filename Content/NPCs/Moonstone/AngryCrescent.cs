@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Biomes;
+using StarlightRiver.Content.Biomes;
 using StarlightRiver.Content.Items.Moonstone;
 using StarlightRiver.Core.Systems.BarrierSystem;
 using StarlightRiver.Helpers;

@@ -1,4 +1,4 @@
-﻿/*using Microsoft.Xna.Framework; //TODO: Dear god x2.
+/*using Microsoft.Xna.Framework; //TODO: Dear god x2.
 using Microsoft.Xna.Framework.Graphics;
 using Mono.Cecil.Cil;
 using MonoMod.Cil;

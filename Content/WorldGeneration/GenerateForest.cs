@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Tiles.Forest;
+using StarlightRiver.Content.Tiles.Forest;
 using StarlightRiver.Content.Tiles.Palestone;
 using StarlightRiver.Helpers;
 using System;

@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Biomes;
+using StarlightRiver.Content.Biomes;
 using Terraria.GameContent;
 
 namespace StarlightRiver.Content.Lavas

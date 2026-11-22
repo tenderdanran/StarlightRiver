@@ -1,4 +1,4 @@
-﻿using NetEasy;
+using NetEasy;
 using StarlightRiver.Content.Tiles.Underground;
 using System;
 using System.Collections.Generic;

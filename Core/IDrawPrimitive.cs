@@ -1,4 +1,4 @@
-﻿namespace StarlightRiver.Core
+namespace StarlightRiver.Core
 {
 	public interface IDrawPrimitive
 	{

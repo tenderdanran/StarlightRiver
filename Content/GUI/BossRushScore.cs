@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Loaders.UILoading;
+using StarlightRiver.Core.Loaders.UILoading;
 using StarlightRiver.Core.Systems.BossRushSystem;
 using System.Collections.Generic;
 using Terraria.GameContent.UI.Elements;

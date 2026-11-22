@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.PixelationSystem;
+using StarlightRiver.Core.Systems.PixelationSystem;
 
 namespace StarlightRiver.Content.Dusts
 {

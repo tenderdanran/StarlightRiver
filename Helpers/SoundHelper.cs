@@ -1,4 +1,4 @@
-﻿using ReLogic.Utilities;
+using ReLogic.Utilities;
 using System;
 using System.Collections.Generic;
 using System.Linq;

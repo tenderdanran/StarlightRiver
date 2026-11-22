@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Biomes;
+using StarlightRiver.Content.Biomes;
 using StarlightRiver.Content.Items.BaseTypes;
 using Terraria.DataStructures;
 using Terraria.Enums;

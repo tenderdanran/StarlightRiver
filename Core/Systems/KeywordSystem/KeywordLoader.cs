@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Abilities.Hint;
+using StarlightRiver.Content.Abilities.Hint;
 using System;
 using System.Collections.Generic;
 using System.IO;

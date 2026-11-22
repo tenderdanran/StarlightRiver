@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Buffs;
+using StarlightRiver.Content.Buffs;
 using System;
 
 namespace StarlightRiver.Content.Items.Forest

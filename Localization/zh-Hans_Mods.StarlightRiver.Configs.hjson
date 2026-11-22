@@ -1,0 +1,272 @@
+Configs: {
+	GraphicsConfig: {
+		// DisplayName: Graphics Config
+
+		ScreenshakeMult: {
+			// Label: Screenshake
+			// Tooltip: Modifies the intensity of screen shake effects
+		}
+
+		LightingPollRate: {
+			// Label: Lighting Buffer Poll Rate
+			/* Tooltip:
+				'''
+				Changes how often the lighting buffer polls for data. 
+				Higher values increase performance but make lighting update slower on some objects. 
+				Lower values result in smoother moving light but may hurt performance.
+				''' */
+		}
+
+		ParticlesActive: {
+			// Label: Extra Particles
+			/* Tooltip:
+				'''
+				Enables/Disables special particles. 
+				Disable this if you have performance issues.
+				''' */
+		}
+
+		HighQualityLighting: {
+			// Label: High quality lit textures
+			/* Tooltip:
+				'''
+				Enables/Disables fancy lighting on large textures. 
+				Disable this if you have performance issues.
+				''' */
+		}
+
+		ReflectionConfig: {
+			// Label: Background Reflections
+			/* Tooltip:
+				'''
+				Configures what is rendered for background reflections. 
+				Disable this if you have performance issues.
+				''' */
+		}
+	}
+
+	ReflectionSubConfig: {
+		// Tooltip: ""
+
+		ReflectionsOn: {
+			// Label: Background Reflections
+			/* Tooltip:
+				'''
+				This will Enable/Disable the background reflections system entirely. 
+				If this is off, the other settings in this block are ignored. 
+				Disable this if you have performance issues.
+				''' */
+		}
+
+		PlayerReflectionsOn: {
+			// Label: Reflect Players
+			/* Tooltip:
+				'''
+				This will Enable/Disable reflecting Players.
+				 low performance impact.
+				''' */
+		}
+
+		NpcReflectionsOn: {
+			// Label: Reflect NPCs
+			/* Tooltip:
+				'''
+				This will Enable/Disable reflecting NPCs.
+				 low performance impact.
+				''' */
+		}
+
+		ProjReflectionsOn: {
+			// Label: Reflect Projectiles
+			/* Tooltip:
+				'''
+				This will Enable/Disable reflecting Projectiles.
+				 high performance impact.
+				''' */
+		}
+
+		DustReflectionsOn: {
+			// Label: Reflect Particles
+			/* Tooltip:
+				'''
+				This will Enable/Disable reflecting Particles, gores and dusts.
+				 high performance impact.
+				''' */
+		}
+	}
+
+	GUIConfig: {
+		// DisplayName: G U I Config
+
+		OverheadStaminaState: {
+			// Label: Overhead Starlight Display
+			// Tooltip: When/If the overhead starlight meter should display
+		}
+
+		KeywordStyle: {
+			// Label: Keyword Style
+			// Tooltip: How keywords should be displayed in tooltips
+		}
+
+		ObviousArmorCharge: {
+			// Label: Numeric Set Bonus Indicators
+			// Tooltip: Adds a numeric display to various armor set bonuses over the player
+		}
+
+		AddMaterialIndicator: {
+			// Label: Indicate Items with Added Recipes
+			// Tooltip: Displays a star icon in vanilla item tooltips if used in Starlight River crafting recipes
+		}
+
+		AbilityIconPosition: {
+			// Label: Ability icon positon
+			// Tooltip: Where the ability icons should be shown while the inventory is open
+		}
+	}
+
+	OverlayState: {
+		// Tooltip: ""
+		// AlwaysOn.Label: Always On
+		// WhileNotFull.Label: While Not Full
+		// WhileUsing.Label: While Using
+		// Never.Label: Never
+	}
+
+	KeywordStyle: {
+		// Tooltip: ""
+		// Colors.Label: Colors
+		// Brackets.Label: Brackets
+		// Both.Label: Both
+		// Neither.Label: Neither
+	}
+}
+
+GraphicsConfig: {
+	DisplayName: 图形配置
+
+	ScreenshakeMult: {
+		Label: 屏幕震动强度
+		Tooltip: 调整屏幕震动效果的强度
+	}
+
+	LightingPollRate: {
+		Label: 光照缓冲刷新频率
+		Tooltip: ""
+	}
+
+	ParticlesActive: {
+		Label: 额外粒子效果
+		Tooltip: ""
+	}
+
+	ReflectionConfig: {
+		Label: 背景反射
+		Tooltip: ""
+	}
+}
+
+ReflectionSubConfig: {
+	Tooltip: ""
+
+	ReflectionsOn: {
+		Label: 背景反射
+		Tooltip: ""
+	}
+
+	PlayerReflectionsOn: {
+		Label: 反射玩家
+		Tooltip: ""
+	}
+
+	NpcReflectionsOn: {
+		Label: 反射 NPC
+		Tooltip: ""
+	}
+
+	ProjReflectionsOn: {
+		Label: 反射弹幕
+		Tooltip: ""
+	}
+
+	DustReflectionsOn: {
+		Label: 反射粒子
+		Tooltip: ""
+	}
+}
+
+GUIConfig: {
+	DisplayName: 界面配置
+
+	OverheadStaminaState: {
+		Label: 头顶星光显示
+		Tooltip: 头顶星光条的显示时机
+	}
+
+	KeywordStyle: {
+		Label: 关键词样式
+		Tooltip: 关键词在提示中的显示方式
+	}
+
+	ObviousArmorCharge: {
+		Label: 数字化的套装加成指示
+		Tooltip: 在玩家头顶的各类套装加成上显示数字计时
+	}
+
+	AddMaterialIndicator: {
+		Label: 显示新增配方材料标记
+		Tooltip: 当原版物品可用于星光之河的配方时，在其提示中显示星形图标
+	}
+
+	AbilityIconPosition: {
+		Label: 能力图标位置
+		Tooltip: 打开物品栏时能力图标显示的位置
+	}
+}
+
+OverlayState: {
+	Tooltip: ""
+
+	AlwaysOn: {
+		Label: 始终显示
+		Tooltip: ""
+	}
+
+	WhileNotFull: {
+		Label: 未满时
+		Tooltip: ""
+	}
+
+	WhileUsing: {
+		Label: 使用时
+		Tooltip: ""
+	}
+
+	Never: {
+		Label: 从不
+		Tooltip: ""
+	}
+}
+
+KeywordStyle: {
+	Tooltip: ""
+
+	Colors: {
+		Label: 彩色
+		Tooltip: ""
+	}
+
+	Brackets: {
+		Label: 方括号
+		Tooltip: ""
+	}
+
+	Both: {
+		Label: 两者
+		Tooltip: ""
+	}
+
+	Neither: {
+		Label: 都不
+		Tooltip: ""
+	}
+}

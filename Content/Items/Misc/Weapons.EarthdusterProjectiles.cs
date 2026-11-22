@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Dusts;
+using StarlightRiver.Content.Dusts;
 using StarlightRiver.Content.Items.Misc.SoilgunFiles;
 using StarlightRiver.Core.Loaders;
 using StarlightRiver.Core.Systems.CameraSystem;

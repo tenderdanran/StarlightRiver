@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.LightingSystem;
+using StarlightRiver.Core.Systems.LightingSystem;
 using System;
 
 namespace StarlightRiver.Core.Systems.CutawaySystem

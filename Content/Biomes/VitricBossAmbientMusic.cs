@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Waters;
+using StarlightRiver.Content.Waters;
 using StarlightRiver.Core.Systems.LightingSystem;
 using System.Linq;
 using Terraria.Graphics.Effects;

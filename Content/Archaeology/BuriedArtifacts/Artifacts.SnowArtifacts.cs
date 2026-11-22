@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.Snow;
+using StarlightRiver.Content.Items.Snow;
 
 namespace StarlightRiver.Content.Archaeology.BuriedArtifacts
 {

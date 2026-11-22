@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Linq;
 using Terraria.DataStructures;
 using Terraria.GameContent.Bestiary;

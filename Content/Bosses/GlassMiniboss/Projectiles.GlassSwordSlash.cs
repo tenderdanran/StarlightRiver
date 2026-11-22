@@ -1,4 +1,4 @@
-﻿using ReLogic.Content;
+using ReLogic.Content;
 using System;
 using System.IO;
 using Terraria.DataStructures;

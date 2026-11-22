@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items;
+using StarlightRiver.Content.Items;
 using StarlightRiver.Content.Items.Vanity;
 using StarlightRiver.Content.Packets;
 using System;

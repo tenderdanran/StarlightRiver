@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.Magnet;
+using StarlightRiver.Content.Items.Magnet;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;

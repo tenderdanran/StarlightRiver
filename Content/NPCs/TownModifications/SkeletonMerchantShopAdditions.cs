@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.Misc;
+using StarlightRiver.Content.Items.Misc;
 using Terraria.ID;
 
 namespace StarlightRiver.Content.NPCs.TownModifications

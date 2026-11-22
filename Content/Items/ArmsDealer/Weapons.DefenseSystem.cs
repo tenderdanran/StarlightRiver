@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems;
+using StarlightRiver.Core.Systems;
 using System.Collections.Generic;
 using System.IO;
 using Terraria.Audio;

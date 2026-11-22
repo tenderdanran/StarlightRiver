@@ -1,4 +1,4 @@
-﻿namespace StarlightRiver.Content.NPCs.TownUpgrade
+namespace StarlightRiver.Content.NPCs.TownUpgrade
 {
 	class LockedUpgrade : TownUpgrade
 	{

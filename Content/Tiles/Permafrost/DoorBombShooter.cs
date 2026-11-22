@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Bosses.SquidBoss;
+using StarlightRiver.Content.Bosses.SquidBoss;
 using StarlightRiver.Content.Items.BaseTypes;
 using StarlightRiver.Core.Systems;
 using StarlightRiver.Core.Systems.PixelationSystem;

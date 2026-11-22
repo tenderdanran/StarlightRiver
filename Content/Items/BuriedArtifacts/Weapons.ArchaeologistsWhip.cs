@@ -1,4 +1,4 @@
-﻿using ReLogic.Content;
+using ReLogic.Content;
 using StarlightRiver.Content.Items.BaseTypes.Weapons;
 using System.Collections.Generic;
 using System.Linq;

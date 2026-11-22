@@ -1,4 +1,4 @@
-﻿using NetEasy;
+using NetEasy;
 using StarlightRiver.Content.Dusts;
 using StarlightRiver.Content.Tiles.Forest;
 using System;

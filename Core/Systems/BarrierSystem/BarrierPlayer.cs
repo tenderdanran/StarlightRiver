@@ -1,4 +1,4 @@
-﻿using NetEasy;
+using NetEasy;
 using StarlightRiver.Content.Items.BarrierDye;
 using System;
 using Terraria.DataStructures;

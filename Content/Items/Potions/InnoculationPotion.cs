@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.InoculationSystem;
+using StarlightRiver.Core.Systems.InoculationSystem;
 
 namespace StarlightRiver.Content.Items.Potions
 {

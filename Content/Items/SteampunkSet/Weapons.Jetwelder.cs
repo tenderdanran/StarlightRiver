@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.Vitric;
+using StarlightRiver.Content.Items.Vitric;
 using System;
 using Terraria.DataStructures;
 using Terraria.Enums;

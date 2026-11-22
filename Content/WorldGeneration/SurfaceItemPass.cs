@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.Beach;
+using StarlightRiver.Content.Items.Beach;
 using StarlightRiver.Helpers;
 using Terraria.DataStructures;
 using Terraria.ID;

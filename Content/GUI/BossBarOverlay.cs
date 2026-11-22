@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Loaders.UILoading;
+using StarlightRiver.Core.Loaders.UILoading;
 using StarlightRiver.Core.Systems.BarrierSystem;
 using System.Collections.Generic;
 using Terraria.UI;

@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.BlockerTileSystem;
+using StarlightRiver.Core.Systems.BlockerTileSystem;
 using System.Linq;
 
 namespace StarlightRiver.Content.Tiles.Underground

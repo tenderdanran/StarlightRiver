@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Bosses.SquidBoss;
+using StarlightRiver.Content.Bosses.SquidBoss;
 using StarlightRiver.Content.Tiles.Permafrost;
 using System;
 using System.Collections.Generic;

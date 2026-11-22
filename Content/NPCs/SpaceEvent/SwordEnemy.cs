@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Helpers;
+using StarlightRiver.Helpers;
 using Terraria.GameContent.Bestiary;
 using static Terraria.ModLoader.ModContent;
 

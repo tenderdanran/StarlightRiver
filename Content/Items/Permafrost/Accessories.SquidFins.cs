@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.BaseTypes;
+using StarlightRiver.Content.Items.BaseTypes;
 using StarlightRiver.Core.Systems.AuroraWaterSystem;
 using Terraria.DataStructures;
 using Terraria.Enums;

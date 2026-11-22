@@ -1,4 +1,4 @@
-﻿/*using Mono.Cecil.Cil;
+/*using Mono.Cecil.Cil;
 using MonoMod.Cil;
 using StarlightRiver.Content.CustomHooks;
 using StarlightRiver.Content.GUI;

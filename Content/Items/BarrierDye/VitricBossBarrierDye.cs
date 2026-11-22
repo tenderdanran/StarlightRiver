@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.Vitric;
+using StarlightRiver.Content.Items.Vitric;
 using StarlightRiver.Core.Loaders;
 using StarlightRiver.Core.Systems;
 using StarlightRiver.Core.Systems.BarrierSystem;

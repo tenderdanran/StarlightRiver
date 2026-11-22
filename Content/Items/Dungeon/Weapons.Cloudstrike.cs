@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.SpaceEvent;
+using StarlightRiver.Content.Items.SpaceEvent;
 using StarlightRiver.Core.Loaders;
 using StarlightRiver.Core.Systems.CameraSystem;
 using System;

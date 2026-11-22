@@ -1,4 +1,4 @@
-﻿namespace StarlightRiver.Core.Systems.CutsceneSystem
+namespace StarlightRiver.Core.Systems.CutsceneSystem
 {
 	internal abstract class Cutscene
 	{

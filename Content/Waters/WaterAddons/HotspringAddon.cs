@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.CustomHooks;
+using StarlightRiver.Content.CustomHooks;
 using StarlightRiver.Content.Tiles.Underground;
 using StarlightRiver.Core.Loaders;
 using StarlightRiver.Core.Systems.DummyTileSystem;

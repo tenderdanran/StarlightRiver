@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Dusts.ArtifactSparkles;
+using StarlightRiver.Content.Dusts.ArtifactSparkles;
 using StarlightRiver.Content.Tiles.Forest;
 using StarlightRiver.Helpers;
 using System;

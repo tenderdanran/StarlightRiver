@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Tiles.Permafrost;
+using StarlightRiver.Content.Tiles.Permafrost;
 using StarlightRiver.Core.Loaders;
 using System;
 using Terraria.ID;

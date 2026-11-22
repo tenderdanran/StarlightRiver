@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.Underground;
+using StarlightRiver.Content.Items.Underground;
 using StarlightRiver.Content.NPCs.BaseTypes;
 using Terraria.GameContent.Bestiary;
 using Terraria.GameContent.ItemDropRules;

@@ -1,4 +1,4 @@
-﻿namespace StarlightRiver.Compat.Wikithis
+namespace StarlightRiver.Compat.Wikithis
 {
 	public static class WikithisWrapper
 	{

@@ -1,0 +1,141 @@
+AbilityInventory.AbilityDisplay.Tooltip:
+	'''
+	[i:StarlightRiver/StarlightHover][c/AAF0FF:{0}] 星光
+
+	{1}
+	'''
+BarrierDyeSlot.Name: 护障染剂
+
+BossRushDeathScreen: {
+	Retry: 重试？
+	GiveUp: 放弃？
+	Score: 最终得分：{0}
+}
+
+BossRushMenu: {
+	TrialName: 浑天仪试炼
+	Defeated: Boss 已被击败
+	Back: 返回
+	Start: 开始
+	Locked: 未解锁
+
+	AuroracleUnlock: {
+		Name: 极光神？
+		Hint: 在冰雪群系中跟随幽光即可找到
+	}
+
+	GlassweaverUnlock: {
+		Name: 织璃者
+		Hint: 守卫着沙漠深处的铸造厂
+	}
+
+	CeirosUnlock: {
+		Name: 塞洛斯
+		Hint: 守卫着沙漠深处的神殿
+	}
+
+	ThinkerUnlock: {
+		Name: 思想者
+		Hint: 自克苏鲁之脑中诞生于血腥洞窟
+	}
+
+	SpeedRelic: {
+		Name: 玛瑙秒表
+		Hint: 使游戏整体速度加快 33%
+	}
+
+	FrailtyRelic: {
+		Name: 扭曲玻璃
+		Hint: 你会受到一击必死
+	}
+}
+
+CookingUI: {
+	Ingredients: 食材
+	Info: 信息/属性
+	Prepare: 烹饪
+	Instructions:
+		'''
+		将主菜放入
+		上方槽位即可开始
+		烹饪！
+		'''
+	SlotHover: 将 [c/{0}:{1}] 放到这里
+}
+
+LootUI: {
+	Get: 你获得了
+	Pick: 再选择两个奖励
+
+	Jokes: {
+		0: 宝藏！
+		1: 战利品！
+		2: 这个看起来闪闪发光！
+		3: 宝藏！
+		4: 宝藏！
+		5: 宝藏！
+		6: 宝藏！
+		7: 宝藏！
+		8: 宝藏！
+	}
+}
+
+StarlightHUD: {
+	Hover: "{0}/{1} 星光"
+	IncreaseMessage: 星光上限已提升
+	IncreaseTooltip: 你的星光上限提升了 1 点
+}
+
+ExtraDefenseStats: {
+	Click:
+		'''
+
+		点击查看防御属性
+		'''
+
+	Panels: {
+		Defense: {
+			Title: 防御
+			Value: "{0}"
+			Tooltip: 防御会按固定数值减少你受到的伤害。数值等于防御值乘以防御效果，向上取整。
+			Extra:
+				'''
+				效果：{0}
+				吸收：{1}
+				'''
+		}
+
+		Endurance: {
+			Title: 耐性
+			Value: "{0}%"
+			Tooltip: 耐性会按你输出伤害的一定比例减少你受到的伤害。该计算在防御之后进行。
+			Extra: ""
+		}
+
+		Barrier: {
+			Title: 护障
+			Value: "{0}"
+			Tooltip: 护障会将你受到的伤害按你输出伤害的一定比例转移给护障承受。护障在一段时间未受伤后会自动回充。该计算在耐性与防御之后进行。
+			Extra:
+				'''
+				效果：{0}%
+				回复：{1}/秒
+				延迟：{2} 秒
+				'''
+		}
+
+		Life: {
+			Title: 生命
+			Value: "{0}"
+			Tooltip: 最大生命代表你在死亡前能承受的伤害总量。它会随时间缓慢回复，站立不动时回复更快。
+			Extra: 回复：{0}/秒
+		}
+
+		Inoculation: {
+			Title: 接种
+			Value: "{0}%"
+			Tooltip: 接种会减少持续伤害（如着火了！等减益）对你的伤害。接种超过 100% 时，这些效果反而会按比例治疗你。
+			Extra: ""
+		}
+	}
+}

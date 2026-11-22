@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.Misc;
+using StarlightRiver.Content.Items.Misc;
 using StarlightRiver.Core.Systems.BossRushSystem;
 using Terraria.GameContent.Bestiary;
 

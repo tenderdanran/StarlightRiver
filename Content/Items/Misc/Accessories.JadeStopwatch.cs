@@ -1,4 +1,4 @@
-﻿using NetEasy;
+using NetEasy;
 using StarlightRiver.Content.Items.BaseTypes;
 using System;
 using System.Collections.Generic;

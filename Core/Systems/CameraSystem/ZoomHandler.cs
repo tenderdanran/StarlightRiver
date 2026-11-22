@@ -1,4 +1,4 @@
-﻿using Terraria.Graphics;
+using Terraria.Graphics;
 
 namespace StarlightRiver.Core.Systems.CameraSystem
 {

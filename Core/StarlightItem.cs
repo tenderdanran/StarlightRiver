@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Prefixes;
+using StarlightRiver.Content.Prefixes;
 using System.Collections.Generic;
 using Terraria.Utilities;
 

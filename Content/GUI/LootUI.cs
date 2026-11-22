@@ -1,4 +1,4 @@
-﻿using ReLogic.Graphics;
+using ReLogic.Graphics;
 using StarlightRiver.Content.Tiles;
 using StarlightRiver.Core.Loaders.UILoading;
 using System;

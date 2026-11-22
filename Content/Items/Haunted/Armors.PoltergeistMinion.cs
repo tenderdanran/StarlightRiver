@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Helpers;
+using StarlightRiver.Helpers;
 using System;
 using System.IO;
 using Terraria.GameContent;

@@ -1,4 +1,4 @@
-﻿namespace StarlightRiver.Content.Dusts
+namespace StarlightRiver.Content.Dusts
 {
 	class CrystalSparkle : ModDust
 	{

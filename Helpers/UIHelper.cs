@@ -1,4 +1,4 @@
-﻿using ReLogic.Graphics;
+using ReLogic.Graphics;
 using StarlightRiver.Content.Abilities.Hint;
 using System;
 using System.Text.RegularExpressions;

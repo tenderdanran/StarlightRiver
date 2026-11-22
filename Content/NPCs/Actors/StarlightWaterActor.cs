@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.Food;
+using StarlightRiver.Content.Items.Food;
 using StarlightRiver.Content.Items.Misc;
 using StarlightRiver.Content.Items.Starwood;
 using StarlightRiver.Content.Items.Vanity;

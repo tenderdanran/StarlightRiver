@@ -1,4 +1,4 @@
-﻿using Microsoft.CodeAnalysis;
+using Microsoft.CodeAnalysis;
 using StarlightRiver.Content.Biomes;
 using StarlightRiver.Core.Systems.CameraSystem;
 using StarlightRiver.Core.Systems.CutsceneSystem;

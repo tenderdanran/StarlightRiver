@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Dusts;
+using StarlightRiver.Content.Dusts;
 using StarlightRiver.Content.Items.BaseTypes.Weapons;
 using StarlightRiver.Core.Loaders;
 using StarlightRiver.Helpers;

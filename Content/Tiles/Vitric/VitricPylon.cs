@@ -1,4 +1,4 @@
-﻿using ReLogic.Content;
+using ReLogic.Content;
 using StarlightRiver.Content.Items.BaseTypes;
 using Terraria.DataStructures;
 using Terraria.GameContent;

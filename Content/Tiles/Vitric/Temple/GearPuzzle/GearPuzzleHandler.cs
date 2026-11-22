@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Biomes;
+using StarlightRiver.Content.Biomes;
 using StarlightRiver.Core.Systems.CameraSystem;
 using System;
 using System.IO;

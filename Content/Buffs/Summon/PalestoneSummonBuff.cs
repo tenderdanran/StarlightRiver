@@ -1,4 +1,4 @@
-﻿namespace StarlightRiver.Content.Buffs.Summon
+namespace StarlightRiver.Content.Buffs.Summon
 {
 	class PalestoneSummonBuff : SmartBuff
 	{

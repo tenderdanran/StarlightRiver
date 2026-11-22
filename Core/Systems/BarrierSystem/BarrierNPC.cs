@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Helpers;
+using StarlightRiver.Helpers;
 using System;
 
 namespace StarlightRiver.Core.Systems.BarrierSystem

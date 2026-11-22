@@ -1,4 +1,4 @@
-﻿using ReLogic.Content;
+using ReLogic.Content;
 using System;
 
 // Credits to https://github.com/OliHeamon/TidesOfTime/tree/master/Common/Rendering

@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Loaders.UILoading;
+using StarlightRiver.Core.Loaders.UILoading;
 using System;
 using Terraria.GameContent.UI.Elements;
 using Terraria.UI;

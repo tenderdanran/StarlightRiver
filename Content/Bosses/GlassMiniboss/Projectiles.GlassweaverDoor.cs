@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.CameraSystem;
+using StarlightRiver.Core.Systems.CameraSystem;
 using System.Linq;
 using Terraria.ID;
 

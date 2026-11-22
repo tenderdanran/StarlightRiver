@@ -1,4 +1,4 @@
-﻿using System.IO;
+using System.IO;
 using Terraria.DataStructures;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;

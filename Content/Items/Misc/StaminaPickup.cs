@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Abilities;
+using StarlightRiver.Content.Abilities;
 using System;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;

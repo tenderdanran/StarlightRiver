@@ -1,4 +1,4 @@
-﻿namespace StarlightRiver.Content.Bosses.VitricBoss
+namespace StarlightRiver.Content.Bosses.VitricBoss
 {
 	class LavaSpew : ModDust
 	{

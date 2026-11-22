@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.BaseTypes.Weapons;
+using StarlightRiver.Content.Items.BaseTypes.Weapons;
 using System;
 using System.Collections.Generic;
 using Terraria.Audio;

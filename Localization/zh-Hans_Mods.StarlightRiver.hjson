@@ -1,0 +1,5044 @@
+Keybinds: {
+	Starsight.DisplayName: 观星
+	"Forbidden Winds.DisplayName": 禁忌之风
+	Faeflame.DisplayName: 妖精之焰
+}
+
+Items: {
+	GatheringWindsItem: {
+		DisplayName: 聚风
+		Tooltip:
+			'''
+			[i:StarlightRiver/WindsHover][c/99FFCC:禁忌之风]注能
+			蓄力时每秒消耗[i:StarlightRiver/StarlightHover][c/AAF0FF:2]{{星光}}
+			按住冲刺键悬停并蓄力冲刺
+			蓄力冲刺在接触时击碎敌人防御
+			必须至少消耗 1 点{{星光}}才能激活
+			'''
+	}
+
+	StellarRushItem: {
+		DisplayName: 星辉冲刺
+		Tooltip:
+			'''
+			[i:StarlightRiver/WindsHover][c/99FFCC:禁忌之风]注能
+			消耗提升至[i:StarlightRiver/StarlightHover][c/AAF0FF:1.5]{{星光}}
+			你的冲刺会飞得更远，结束后将你抛射得更远
+			'''
+	}
+
+	WellspringItem: {
+		DisplayName: 涌泉
+		Tooltip:
+			'''
+			观星注能
+			对空中使用观星时创造一口恢复涌泉
+			消耗 2 点星光以施展
+			'''
+	}
+
+	BasicInfusion: {
+		DisplayName: 空白基板
+		Tooltip: 用于制作注能
+	}
+
+	CauldronItem: {
+		Tooltip: 放置一座炼金坩埚
+		DisplayName: 坩埚物品
+	}
+
+	MixingStick: {
+		Tooltip:
+			'''
+			搅拌棒
+			使用它来确定炼金配方并完成制作。
+			'''
+		DisplayName: 搅拌棒
+	}
+
+	ArtilleryLicense: {
+		DisplayName: 炮术许可证
+		Tooltip:
+			'''
+			哨兵数量上限+1
+			`绝对不是伪造的`
+			'''
+	}
+
+	DefenseSystem: {
+		DisplayName: 军火商的防御系统
+		Tooltip:
+			'''
+			召唤一座持枪炮塔
+			右键切换不同枪械
+			[i/s1:95] 伤害适中，射程良好
+			[i/s1:964] 伤害极高，射程较短
+			[i/s1:98] 伤害较低，射速优秀
+
+			'''
+	}
+
+	MoonstoneBarrierDye: {
+		DisplayName: 月长石酊剂
+		Tooltip:
+			'''
+			使{{护障}}映照出月光
+			可装备
+			时装物品
+			'''
+	}
+
+	VitricBossBarrierDye: {
+		DisplayName: 哨卫之酊
+		Tooltip:
+			'''
+			使{{护障}}模仿碎裂哨卫的护盾
+			可装备
+			时装物品
+			'''
+	}
+
+	ExoticTimepiece: {
+		DisplayName: 异域怀表
+		Tooltip:
+			'''
+			你的哨兵射速更快，放置时会电击附近敌人
+			你的仆从和哨兵偶尔造成暴击
+			哨兵放置速度提高 200%
+			'复杂得连你自己都不知道当初怎么造出来的'
+			'''
+	}
+
+	SaltCogs: {
+		DisplayName: 盐渍齿轮
+		Tooltip:
+			'''
+			哨兵放置后的两秒内射速翻倍
+			哨兵放置速度提高 100%
+			'不可食用。大概。'
+			'''
+	}
+
+	SeaglassLens: {
+		DisplayName: 海玻璃透镜
+		Tooltip: 你的仆从和哨兵偶尔造成暴击
+	}
+
+	SeaglassRing: {
+		DisplayName: 海玻璃指环
+		Tooltip:
+			'''
+			{{护障}}上限+30
+			{{护障}}充能启动略微加快
+			'惊涛拍打未曾减损它的光泽'
+			'''
+	}
+
+	BrainSpawner: {
+		DisplayName: 思想者测试
+		Tooltip: 将你传送并生成思想者
+	}
+
+	BreachCannon: {
+		DisplayName: 破壁炮
+		Tooltip:
+			'''
+			召唤一座向光标发射激光的哨兵
+			多门炮的激光相互碰撞时可以合流
+			'''
+	}
+
+	BreacherChest: {
+		DisplayName: 突破者胸甲
+		Tooltip: 远程伤害提高 10%
+	}
+
+	BreacherHead: {
+		DisplayName: 突破者面甲
+		Tooltip: 远程暴击伤害提高 15%
+	}
+
+	BreacherLegs: {
+		DisplayName: 突破者护腿
+		Tooltip: 根据移动速度最多提高 20% 远程暴击伤害
+	}
+
+	FlareBreacher: {
+		DisplayName: 曳光突破者
+		Tooltip: 发射会嵌入敌体的爆裂曳光弹，破片贯穿并炸向敌人身后
+	}
+
+	ReactivePlating: {
+		DisplayName: 反应装甲
+		Tooltip:
+			'''
+			连续承受数次攻击后短暂获得伤害抗性
+			'护盾会启动，但仅在……反复触发之后。'
+			'''
+	}
+
+	ScrappodItem: {
+		DisplayName: 废料荚舱
+		Tooltip: 抵达光标位置后碎裂成废料破片
+	}
+
+	Scrapshot: {
+		DisplayName: 废料散弹枪
+		Tooltip:
+			'''
+			<right>钩住敌人并拉近身位
+			钩住状态下开火可减小散射并让自己飞出
+			'''
+	}
+
+	SupplyBeacon: {
+		DisplayName: 补给信标
+		Tooltip:
+			'''
+			单次承受超过 50 点伤害时召唤空投补给
+			站在空投补给附近可获得{{BUFF:SupplyBeaconDefense, {{BUFF:SupplyBeaconHeal}}, or {{BUFF:SupplyBeaconDamage}}
+			冷却时间 10 秒
+			'''
+	}
+
+	PotionForest: {
+		DisplayName: 森林补剂
+		Tooltip: 提供生命恢复并免疫中毒
+	}
+
+	ArchaeologistsWhip: {
+		DisplayName: 考古学家的长鞭
+		Tooltip:
+			'''
+			鞭击敌人使其掉落宝藏
+			收集宝藏以强化你的仆从
+			'''
+	}
+
+	AWhip_BlueGem: {
+		DisplayName: 宝藏
+		Tooltip: 你不应该看到这个
+	}
+
+	AWhip_Cloud: {
+		DisplayName: 宝藏
+		Tooltip: 你不应该看到这个
+	}
+
+	AWhip_Coin: {
+		DisplayName: 宝藏
+		Tooltip: 你不应该看到这个
+	}
+
+	AWhip_GreenGem: {
+		DisplayName: 宝藏
+		Tooltip: 你不应该看到这个
+	}
+
+	AWhip_Necklace: {
+		DisplayName: 宝藏
+		Tooltip: 你不应该看到这个
+	}
+
+	AWhip_RedGem: {
+		DisplayName: 宝藏
+		Tooltip: 你不应该看到这个
+	}
+
+	AztecDeathSaxophone: {
+		DisplayName: 死亡萨克斯
+		Tooltip:
+			'''
+			承受伤害并用其他武器击杀敌人来为萨克斯充能
+			充能完毕后使用它释放高伤害的死亡咆哮
+			'''
+	}
+
+	DesertArtifact1Item: {
+		DisplayName: 远古化石
+		Tooltip: 能卖上一个好价钱！
+	}
+
+	DesertArtifact2Item: {
+		DisplayName: 远古化石
+		Tooltip: 能卖上一个好价钱！
+	}
+
+	DesertArtifact3Item: {
+		DisplayName: 远古化石
+		Tooltip: 能卖上一个好价钱！
+	}
+
+	DesertArtifact4Item: {
+		DisplayName: 远古化石
+		Tooltip: 能卖上一个好价钱！
+	}
+
+	DesertArtifact5Item: {
+		DisplayName: 远古化石
+		Tooltip: 能卖上一个好价钱！
+	}
+
+	DesertArtifact6Item: {
+		DisplayName: 远古化石
+		Tooltip: 能卖上一个好价钱！
+	}
+
+	DesertArtifact7Item: {
+		DisplayName: 远古化石
+		Tooltip: 能卖上一个好价钱！
+	}
+
+	ExoticGeodeArtifactItem: {
+		DisplayName: 异域晶洞
+		Tooltip:
+			'''
+			'闪闪发光，令人惊叹'
+			提炼机或许能把它拆开……
+			'''
+	}
+
+	PerfectlyGenericArtifactItem: {
+		DisplayName: 完美普通物品
+		Tooltip: 炼成一个完美普通宠物
+	}
+
+	PirateChestArtifactItem: {
+		DisplayName: 海盗宝箱
+		Tooltip:
+			'''
+			<right>打开
+			'数百年来为人所渴求'
+			'''
+	}
+
+	RainTotemArtifactItem: {
+		DisplayName: 雨之图腾
+		Tooltip: 召唤或驱散一场浩大的风暴
+	}
+
+	WarriorKingsCrown: {
+		DisplayName: 战王之冠
+		Tooltip:
+			'''
+			所有仆从栏位转化为每栏+2%召唤暴击率
+			所有哨兵栏位转化为每栏+30%召唤伤害
+			召唤伤害提高 40%
+			战斗坐骑冷却缩短 30%
+			'''
+	}
+
+	WindTotemArtifactItem: {
+		DisplayName: 风之图腾
+		Tooltip: 召唤或驱散一阵浩大的狂风
+	}
+
+	BearPoker: {
+		DisplayName: 戳熊针
+		Tooltip:
+			'''
+			这根针刺锋利得足以穿透思想者之茧
+			这是个糟糕透顶的主意
+			'''
+	}
+
+	BearPokerEndless: {
+		DisplayName: 镀金戳熊针
+		Tooltip:
+			'''
+			这根针刺锋利得足以穿透思想者之茧
+			这是个糟糕透顶的主意
+			无限使用次数
+			'''
+	}
+
+	Lobotomizer: {
+		DisplayName: 脑叶切断器
+		Tooltip:
+			'''
+			右键投掷一把幻觉之矛
+			幻觉状态下攻击更快，并施加{{BUFF:Psychosis}}
+			非幻觉状态下攻击距离更长，并施加{{BUFF:Neurosis}}
+			'''
+	}
+
+	MindbreakerPickaxe: {
+		DisplayName: 精神破坏镐
+		Tooltip: 能够开采灰质
+	}
+
+	MindCloak: {
+		DisplayName: 心灵斗篷
+		Tooltip: 法力上限的提升同样作用于{{护障}}上限
+	}
+
+	MindCrusher: {
+		DisplayName: 精神粉碎者
+		Tooltip:
+			'''
+			按住鼠标画出一个不断扩大的圆
+			松开以碾碎圆内的所有敌人
+			拥有防御的敌人每点防御额外受到 2 点伤害
+			施加 5 层{{BUFF:Neurosis}}
+			'''
+	}
+
+	MyelinSheath: {
+		DisplayName: 髓鞘
+		Tooltip:
+			'''
+			剑在停止攻击 2 秒后会施放强力的心灵斩
+			心灵斩施加 5 层{{BUFF:Neurosis}}或{{BUFF:Psychosis}}
+			'''
+	}
+
+	NeuralFeather: {
+		DisplayName: 神经羽
+		Tooltip:
+			'''
+			你的箭矢会在短暂延迟后爆炸
+			爆炸会施加{{BUFF:Psychosis}}
+			'''
+	}
+
+	PsychoticManabond: {
+		DisplayName: 狂乱魔力结界
+		Tooltip:
+			'''
+			你的仆从能储存 40 点法力
+			你的仆从每秒从你身上汲取 6 点法力直至充满
+			你的仆从每秒消耗 6 点法力，散发施加{{BUFF:Psychosis}}的灵气
+			'''
+	}
+
+	ThinkerBossBag: {
+		DisplayName: 宝袋（思想者）
+		Tooltip: ""
+	}
+
+	DebugModerEnabler: {
+		DisplayName: 调试模式
+		Tooltip:
+			'''
+			{{接种}}是一个关键字
+			{{护障}}也是
+			这是一条非常长的句子，用来测试提示信息面板的换行逻辑！希望这个长度足够长了。
+			{{BUFF:OnFire}} {{BUFF:PlexusChaliceBuff}} {{BUFF:BarbedKnifeBleed}}
+			'''
+	}
+
+	DebugStick: {
+		DisplayName: 调试棒
+		Tooltip: 拥有所需的任意效果
+	}
+
+	DebugStick2: {
+		DisplayName: 调试棒 2
+		Tooltip: 拥有所需的任意效果
+	}
+
+	DefiledAnkh: {
+		Tooltip:
+			'''
+			你的{{护障}}所抵挡的伤害减少 25%
+			{{护障}}激活期间{{接种}}+100%，并免疫大部分减益
+			{{护障}}上限+40
+			'''
+		DisplayName: 被亵渎的安卡
+	}
+
+	Sandscript: {
+		DisplayName: 沙之咒文
+		Tooltip:
+			'''
+			凝聚出一柄沙之刃
+			`真正的咒文早已失落于时光……`
+			'''
+	}
+
+	AquaSapphire: {
+		DisplayName: 水蓝宝石
+		Tooltip:
+			'''
+			{{护障}}抵挡的伤害额外提高 15%
+			{{护障}}上限+20
+			'它的深处泛着波浪般的粼光'
+			'''
+	}
+
+	Cloudstrike: {
+		DisplayName: 云击
+		Tooltip:
+			'''
+			不射击时积累电荷
+			下一击的伤害与射程随电荷提升
+			'迎接这场喧嚣与狂怒的风暴，直至雷鸣归于沉寂'
+			'''
+	}
+
+	InertStaff: {
+		DisplayName: 惰性新月法杖
+		Tooltip: "'其中仍潜藏着些许闪电……'"
+	}
+
+	SkullBuster: {
+		DisplayName: 碎颅者
+		Tooltip:
+			'''
+			<right>投掷 4 枚骷髅炸弹
+			松开<right>将它们依次速射而出
+			'''
+	}
+
+	StarlightPendant: {
+		DisplayName: 星光吊坠
+		Tooltip:
+			'''
+			根据当前{{护障}}提升法力回复
+			消耗法力会提升{{护障}}回复
+			-10{{护障}}
+			'''
+	}
+
+	StoneOfTheDrowned: {
+		DisplayName: 溺亡者之石
+		Tooltip:
+			'''
+			{{护障}}上限+30
+			你没有{{护障}}时仆从上限+2
+			{{护障}}归零时重新召唤相当于两个栏位的仆从
+			'''
+	}
+
+	ThousandthDegree: {
+		Tooltip:
+			'''
+			熔穿敌人以积聚热量
+			松开时射出炽焰之轮
+			'撕碎它们，撕个干净'
+			'''
+		DisplayName: 千度灼轮
+	}
+
+	TwistSword: {
+		DisplayName: 扭曲巨剑
+		Tooltip:
+			'''
+			按住以释放回旋斩
+			斩击时按住跳跃键向上加速
+			'''
+	}
+
+	WardedMail: {
+		DisplayName: 守御锁甲
+		Tooltip:
+			'''
+			{{护障}}伤害以荆棘形式反弹给攻击者
+			{{护障}}上限+40
+			+{{护障}}抵挡的伤害额外提高 10%
+			'''
+	}
+
+	ReplicantCells: {
+		DisplayName: 复制体细胞
+		Tooltip:
+			'''
+			{{接种}}+15%
+			生命恢复启动略微加快
+			'''
+	}
+
+	BlackPepper: {
+		Tooltip: "\n\n"
+		DisplayName: 黑胡椒
+	}
+
+	BrusselSprouts: {
+		Tooltip: "\n\n"
+		DisplayName: 球芽甘蓝
+	}
+
+	Butter: {
+		Tooltip: "\n\n"
+		DisplayName: 黄油
+	}
+
+	Cabbage: {
+		Tooltip: "\n\n"
+		DisplayName: 卷心菜
+	}
+
+	Carrot: {
+		Tooltip: "\n\n"
+		DisplayName: 胡萝卜
+	}
+
+	Cashews: {
+		Tooltip: "\n\n"
+		DisplayName: 腰果
+	}
+
+	Cherry: {
+		Tooltip: "\n\n"
+		DisplayName: 樱桃
+	}
+
+	ChocolateGlaze: {
+		Tooltip: "\n\n"
+		DisplayName: 巧克力糖霜
+	}
+
+	CoffeeBeans: {
+		Tooltip: "\n\n"
+		DisplayName: 咖啡豆
+	}
+
+	CrimsonSteak: {
+		Tooltip: "\n\n"
+		DisplayName: 猩红牛排
+	}
+
+	DicedMushrooms: {
+		Tooltip: "\n\n"
+		DisplayName: 蘑菇丁
+	}
+
+	Dough: {
+		Tooltip: "\n\n"
+		DisplayName: 面团
+	}
+
+	Dressing: {
+		Tooltip: "\n\n"
+		DisplayName: 调味汁
+	}
+
+	EaterSteak: {
+		Tooltip: "\n\n"
+		DisplayName: 吞噬者牛排
+	}
+
+	Entrails: {
+		Tooltip: "\n\n"
+		DisplayName: 内脏
+	}
+
+	Eye: {
+		Tooltip: "\n\n"
+		DisplayName: 眼球
+	}
+
+	FaceSteak: {
+		Tooltip: "\n\n"
+		DisplayName: 脸颊肉排
+	}
+
+	Flour: {
+		Tooltip: "\n\n"
+		DisplayName: 面粉
+	}
+
+	Gelatine: {
+		Tooltip: "\n\n"
+		DisplayName: 明胶
+	}
+
+	GelBerry: {
+		Tooltip: "\n\n"
+		DisplayName: 凝胶果
+	}
+
+	GiantMushroom: {
+		Tooltip: "\n\n"
+		DisplayName: 巨型蘑菇
+	}
+
+	HealthExtract: {
+		Tooltip: "\n\n"
+		DisplayName: 生命精华
+	}
+
+	HoneySyrup: {
+		Tooltip: "\n\n"
+		DisplayName: 蜂蜜糖浆
+	}
+
+	IvySalad: {
+		Tooltip: "\n\n"
+		DisplayName: 常春藤沙拉
+	}
+
+	JumboShrimp: {
+		Tooltip: "\n\n"
+		DisplayName: 大对虾
+	}
+
+	Lettuce: {
+		Tooltip: "\n\n"
+		DisplayName: 生菜
+	}
+
+	MahoganyRoot: {
+		Tooltip: "\n\n"
+		DisplayName: 桃花心木根
+	}
+
+	ManaExtract: {
+		Tooltip: "\n\n"
+		DisplayName: 法力精华
+	}
+
+	Meal: {
+		DisplayName: 大餐
+		Tooltip: 提供以下增益的丰盛食物：
+	}
+
+	Milk: {
+		Tooltip: "\n\n"
+		DisplayName: 牛奶
+	}
+
+	Rabbit: {
+		Tooltip: "\n\n"
+		DisplayName: 兔肉
+	}
+
+	RocketFuel: {
+		Tooltip: "\n\n"
+		DisplayName: 火箭燃料
+	}
+
+	SeaSalt: {
+		Tooltip: "\n\n"
+		DisplayName: 海盐
+	}
+
+	SkySprinkles: {
+		Tooltip: "\n\n"
+		DisplayName: 天空糖屑
+	}
+
+	BlastoffShake: {
+		Tooltip: "\n\n"
+		DisplayName: 冲天奶昔
+	}
+
+	BrandedCoffee: {
+		Tooltip: "\n\n"
+		DisplayName: 烙印咖啡
+	}
+
+	ButterPancakes: {
+		Tooltip: "\n\n"
+		DisplayName: 黄油煎饼
+	}
+
+	CherryBrownie: {
+		Tooltip: "\n\n"
+		DisplayName: 樱桃布朗尼
+	}
+
+	CreamySoup: {
+		Tooltip: "\n\n"
+		DisplayName: 奶油浓汤
+	}
+
+	CrimsonKebab: {
+		Tooltip: "\n\n"
+		DisplayName: 猩红烤串
+	}
+
+	JungleSalad: {
+		Tooltip: "\n\n"
+		DisplayName: 丛林沙拉
+	}
+
+	MushroomSteak: {
+		Tooltip: "\n\n"
+		DisplayName: 蘑菇牛排
+	}
+
+	Salad: {
+		Tooltip: "\n\n"
+		DisplayName: 沙拉
+	}
+
+	ShrimpSandwich: {
+		Tooltip: "\n\n"
+		DisplayName: 鲜虾三明治
+	}
+
+	Slimejelly: {
+		Tooltip: "\n\n"
+		DisplayName: 史莱姆果冻
+	}
+
+	SupportCookies: {
+		Tooltip: "\n\n"
+		DisplayName: 支援饼干
+	}
+
+	StarlightWater: {
+		Tooltip: "\n\n"
+		DisplayName: 星光之水
+	}
+
+	Sugar: {
+		Tooltip: "\n\n"
+		DisplayName: 糖
+	}
+
+	TableSalt: {
+		Tooltip: "\n\n"
+		DisplayName: 食盐
+	}
+
+	Toast: {
+		Tooltip: "\n\n"
+		DisplayName: 吐司
+	}
+
+	VertebrateNuggets: {
+		Tooltip: "\n\n"
+		DisplayName: 脊椎肉块
+	}
+
+	Vinegar: {
+		Tooltip: "\n\n"
+		DisplayName: 醋
+	}
+
+	WhippedCream: {
+		Tooltip: "\n\n"
+		DisplayName: 鲜奶油
+	}
+
+	AcornSprout: {
+		DisplayName: 橡果新芽
+		Tooltip: 击杀被仆从标记的敌人会产生橡果，砸向附近的敌人
+	}
+
+	BricklayersMallet: {
+		DisplayName: 砌砖匠的木槌
+		Tooltip:
+			'''
+			物块放置距离与工具作用范围翻倍
+			对原本范围之外的物块降低 33% 挖掘速度
+			'''
+	}
+
+	DustyAmulet: {
+		DisplayName: 蒙尘护符
+		Tooltip:
+			'''
+			生命上限+20
+			法力上限+20
+			暴击率×0.8
+			'铭文失落于时光的古老传家物'
+			'''
+	}
+
+	FeralWolfMountItem: {
+		DisplayName: 多汁牛排
+		Tooltip:
+			'''
+			战斗坐骑：召唤一头野性之狼
+			以强力的撕咬造成流血
+			<right>嚎叫以提升仆从的速度
+			'''
+	}
+
+	HeavyFlail: {
+		DisplayName: 重型连枷
+		Tooltip:
+			'''
+			按住以挥舞巨大的金属球
+			`咱们的铁球可是天下最大！`
+			'''
+	}
+
+	OldWhetstone: {
+		DisplayName: 旧磨刀石
+		Tooltip:
+			'''
+			所有伤害+1
+			'你到底为什么要磨你的魔杖啊？！'
+			'''
+	}
+
+	SlimePrinceChest: {
+		DisplayName: 史莱姆王子的胸甲
+		Tooltip:
+			'''
+			召唤伤害提高 5%
+			你可以额外召唤一个仆从
+			'''
+	}
+
+	SlimePrinceHead: {
+		DisplayName: 史莱姆王子的王冠
+		Tooltip: 召唤伤害提高 10%
+	}
+
+	SlimePrinceLegs: {
+		DisplayName: 史莱姆王子的护腰
+		Tooltip: 仆从施加 5%{{暴露}}
+	}
+
+	Trowel: {
+		DisplayName: 砌砖匠的泥铲
+		Tooltip:
+			'''
+			沿直线延伸物块
+			方向取决于你的位置
+			<right>反向延伸
+			范围 30 格
+			'''
+	}
+
+	Trowel2: {
+		DisplayName: 自动泥铲 9000
+		Tooltip:
+			'''
+			以极快的速度沿直线延伸物块
+			方向取决于你的位置
+			<right>反向延伸
+			范围 40 格
+			'献给每一位令人尊敬的造桥师的完美工具！'
+			'''
+	}
+
+	EmeraldHeart: {
+		DisplayName: 祖母绿之心
+		Tooltip: 你不应该看到这个
+	}
+
+	GeoAmethyst: {
+		DisplayName: 紫水晶
+		Tooltip: 你不应该看到这个
+	}
+
+	GeoDiamond: {
+		DisplayName: 钻石
+		Tooltip: 你不应该看到这个
+	}
+
+	GeoEmerald: {
+		DisplayName: 祖母绿
+		Tooltip: 你不应该看到这个
+	}
+
+	GeomancerHood: {
+		DisplayName: 地占师的风帽
+		Tooltip: ""
+	}
+
+	GeomancerItemDummy: {
+		DisplayName: 不同宝石的效果：
+		Tooltip:
+			'''
+			[i/s1:5687]: 暴击部分无视护甲，敌人生命越低暴击几率越高
+			[i/s1:5695]: 屏障上限+100。获得一面指向光标并阻挡攻击的护盾，会消耗{{护障}}
+			[i/s1:5688]: 立即恢复 20 点生命。命中时有几率生成一颗 5 点生命的红心
+			[i/s1:5694]: 立即回满法力。命中时有几率生成 1 至 3 颗法力星
+			[i/s1:5686]: 所有攻击施加毒性紫水晶，一种可叠加的中毒减益
+			[i/s1:5693]: 命中有几率召唤一把红宝石匕首追踪被击中的敌人，造成该次命中 20% 的伤害
+			'''
+	}
+
+	GeomancerPants: {
+		DisplayName: 地占师的护胫
+		Tooltip: ""
+	}
+
+	GeomancerRobe: {
+		DisplayName: 地占师的头巾
+		Tooltip: ""
+	}
+
+	GeoRuby: {
+		DisplayName: 红宝石
+		Tooltip: 你不应该看到这个
+	}
+
+	GeoSapphire: {
+		DisplayName: 蓝宝石
+		Tooltip: 你不应该看到这个
+	}
+
+	GeoTopaz: {
+		DisplayName: 黄玉
+		Tooltip: 你不应该看到这个
+	}
+
+	SapphireStar: {
+		DisplayName: 蓝宝石之星
+		Tooltip: 你不应该看到这个
+	}
+
+	SparklingBullet: {
+		DisplayName: 闪耀弹
+		Tooltip: 命中成功时返还
+	}
+
+	BloodAmulet: {
+		DisplayName: 血之护符
+		Tooltip:
+			'''
+			每承受 25 点伤害便释放一枚追踪血箭
+			血箭会伤害敌人，并确保它们死亡时掉落生命红心
+			'''
+	}
+
+	BloodBolter: {
+		DisplayName: 血箭弩
+		Tooltip:
+			'''
+			将木箭转化为血箭
+			血箭会刺穿血肉系敌人的尸体，触碰表面时将其引爆
+			'''
+	}
+
+	Gluttony: {
+		DisplayName: 暴食
+		Tooltip: 吸出敌人的灵魂，令其反噬昔日同类
+	}
+
+	GravediggerItem: {
+		DisplayName: 碎墓重锤
+		Tooltip:
+			'''
+			按住 W 将敌人挑上空中，按 S 将其砸落地面
+			在空中命中敌人可造成更高伤害
+			'''
+	}
+
+	LivingBlood: {
+		DisplayName: 活体之血
+		Tooltip: "'以血月之光反常地搏动'"
+	}
+
+	RadculasRapier: {
+		DisplayName: 拉德库拉的细剑
+		Tooltip:
+			'''
+			快速刺击敌人，施加{{BUFF:RadculasRapierBleed}}
+			按<right>向光标方向突进
+			突进穿过流血的敌人会消耗流血效果，造成额外伤害并治疗你
+			用这次突进命中多个敌人可降低其冷却时间
+			'''
+	}
+
+	StaffOfSelfDisassembly: {
+		DisplayName: 自解体法杖
+		Tooltip:
+			'''
+			{{保留}} 40 点生命召唤一个血肉恐怖体
+			恐怖体提供更高的生命恢复
+			恐怖体命中敌人时生命恢复加成进一步提高
+			'''
+	}
+
+	EchochainWhip: {
+		DisplayName: 回声锁链
+		Tooltip:
+			'''
+			将敌人锁链相连，在它们之间分摊召唤伤害
+			按住并松开<right>将鼠标附近的敌人钉在地面，与所有受影响的敌人锁链相连
+			'''
+	}
+
+	HauntedAmethyst: {
+		DisplayName: 闹鬼的紫水晶
+		Tooltip:
+			'''
+			生命低于 50% 时仆从上限+1
+			背包中存在可用召唤武器时自动召唤仆从
+			'''
+	}
+
+	HauntedDaggerStaff: {
+		DisplayName: 闹鬼匕首法杖
+		Tooltip:
+			'''
+			召唤闹鬼匕首，刺入你的敌人体内
+			切换召唤目标或用鞭抽打，将匕首从敌人体内猛力撕出
+			'这不是附魔……是闹鬼！'
+			'有区别吗？'
+			'有区别。'
+			'''
+	}
+
+	PoltergeistChest: {
+		DisplayName: 闹鬼胸甲
+		Tooltip:
+			'''
+			魔法伤害提高 5%
+			{{接种}}+15%
+			'''
+	}
+
+	PoltergeistHead: {
+		DisplayName: 闹鬼风帽
+		Tooltip: 魔法暴击伤害提高 15%
+	}
+
+	PoltergeistLegs: {
+		DisplayName: 闹鬼法袍
+		Tooltip: 法力上限+40
+	}
+
+	SpiritSeal: {
+		DisplayName: 灵魂封印
+		Tooltip:
+			'''
+			附着在敌人身上
+			当一名敌人达到 7 层时，对所有带有任意层数的敌人施加共同疼痛
+			'''
+	}
+
+	TaintedGreataxe: {
+		Tooltip:
+			'''
+			打出一记暴击会对另一名不同的敌人施加{{聚焦}}
+			巨斧嵌入状态下按<right>将其释放
+			'''
+		DisplayName: 污秽巨斧
+	}
+
+	VengefulSpirit: {
+		DisplayName: 复仇之灵
+		Tooltip: "'我觉得它不太喜欢你'"
+		"Drop Rule": 击败史莱姆之王、克苏鲁之眼或极光神谕任意一个后掉落
+	}
+
+	CharonsObol: {
+		DisplayName: 卡戎的摆渡钱
+		Tooltip:
+			'''
+			将所有掉落的钱币转化为古币，投射物会从古币上弹开
+			古币接触任何表面后便会失去力量
+			'愿摆渡人早日到来……'
+			'''
+	}
+
+	FuryInABottle: {
+		DisplayName: 瓶中怒火
+		Tooltip:
+			'''
+			允许一次短距离二段跳
+			每造成 100 点伤害充能一次
+			'''
+	}
+
+	Misery: {
+		DisplayName: 苦难同行
+		Tooltip: 附近敌人拥有与你相同的防御与接种
+	}
+
+	GlowingObsidian: {
+		DisplayName: 发光黑曜石
+		Tooltip:
+			'''
+			施加可叠加的燃烧
+			[RIGHT]串刺附近的敌人，使其受到的燃烧伤害提高
+			'''
+	}
+
+	InfernalCatalyst: {
+		DisplayName: 炼狱催化剂
+		Tooltip:
+			'''
+			预先活化地狱熔岩以供转化
+			需要一大片熔岩
+			可被转化的物品会在你的背包中发光
+			'''
+	}
+
+	InfernalHarvest: {
+		DisplayName: 炼狱收割
+		Tooltip:
+			'''
+			挥舞巨大的收割镰刀，从敌人身上采集法力
+			<right>消耗 90 点法力掷出镰刀，留下燃烧的轨迹
+			'''
+	}
+
+	Corpseflower: {
+		Tooltip:
+			'''
+			造成的所有伤害都会转化为{{BUFF:CorpseflowerBuff}}层数
+			基础伤害降低 65%
+			你无法造成暴击
+			'''
+		DisplayName: 尸花
+	}
+
+	ManEaterPot: {
+		DisplayName: 食人花盆栽
+		Tooltip:
+			'''
+			让你的头上长出食人花
+			这些食人花会吞食掉落的心来强化自己
+			被吞食的红心会延迟掉落，且治疗你的量更少
+			'''
+	}
+
+	Slitherring: {
+		DisplayName: 蛇行指环
+		Tooltip: 使用鞭子时，一条小蛇偶尔会与你一同攻击
+	}
+
+	ChargedMagnet: {
+		DisplayName: 充能磁铁
+		Tooltip: "'磁力奔涌脉动'"
+	}
+
+	GrayGoo: {
+		DisplayName: 灰蛊
+		Tooltip:
+			'''
+			召唤一大群纳米机器吞噬你的敌人
+			'快说那句台词，阿姆斯特朗！'
+			'''
+	}
+
+	ThunderBeads: {
+		DisplayName: 磁力珠串
+		Tooltip:
+			'''
+			鞭击敌人将珠串贴附其身
+			连续点击以电击受影响的敌人
+			'''
+	}
+
+	Thunderbuss: {
+		DisplayName: 雷霆铳
+		Tooltip:
+			'''
+			向锥形范围内的敌人发射强力闪电
+			<right>发射一枚爆炸性闪电球，吸引并强化你的闪电
+			'碾碎阻力最大的那条路'
+			'''
+	}
+
+	UnchargedMagnet: {
+		DisplayName: 未充能磁铁
+		Tooltip:
+			'''
+			背包中有此物品时，带电的敌人会被吸引过来
+			带电的敌人比普通敌人更强，但死亡时会为该物品充能
+			'''
+	}
+
+	WatchBattery: {
+		DisplayName: 表用电池
+		Tooltip: 你的哨兵放置时会电击附近的敌人
+	}
+
+	AquaticManabond: {
+		DisplayName: 潮涌魔力结界
+		Tooltip:
+			'''
+			你的仆从能储存 40 点法力
+			你的仆从每秒从你身上汲取 6 点法力直至充满
+			你的仆从偶尔消耗 8 点法力，以弹跳水弹攻击
+			'''
+	}
+
+	BasicManabond: {
+		DisplayName: 魔力结界
+		Tooltip:
+			'''
+			你的仆从能储存 40 点法力
+			你的仆从每秒从你身上汲取 6 点法力直至充满
+			你的仆从偶尔消耗 6 点法力，以魔法飞弹攻击
+			'''
+	}
+
+	DruidicManabond: {
+		DisplayName: 德鲁伊魔力结界
+		Tooltip:
+			'''
+			你的仆从能储存 40 点法力
+			你的仆从每秒从你身上汲取 6 点法力直至充满
+			你的仆从消耗 15 点法力，以一阵毒荆棘攻击
+			'''
+	}
+
+	InfernalManabond: {
+		DisplayName: 炼狱魔力结界
+		Tooltip:
+			'''
+			你的仆从能储存 40 点法力
+			你的仆从每秒从你身上汲取 6 点法力直至充满
+			你的仆从偶尔消耗 20 点法力，以爆裂火球攻击
+			'''
+	}
+
+	ShockingManabond: {
+		DisplayName: 雷击魔力结界
+		Tooltip:
+			'''
+			你的仆从能储存 40 点法力
+			你的仆从每秒从你身上汲取 6 点法力直至充满
+			你的仆从偶尔消耗 12 点法力，以连锁闪电攻击
+			连锁闪电施加{{BUFF:Overcharge}}
+			'''
+	}
+
+	PlasmaCutter: {
+		DisplayName: 等离子切割机
+		Tooltip:
+			'''
+			持有时无人机跟随你的光标
+			使用时消耗法力让它们发射激光
+			<right>调转无人机的方向
+			调转后伤害更低，但会施加{{BUFF:PlasmaCutterBuff}}
+			'''
+	}
+
+	ViewFinder: {
+		DisplayName: 取景器
+		Tooltip:
+			'''
+			<right>最多放置 3 个标记
+			用矛击中任意敌人即可对被标记的敌人降下激光
+			'挖出巨型眼球的好帮手！'
+			'''
+	}
+
+	AlchemistShackles: {
+		DisplayName: 炼金师的镣铐
+		Tooltip:
+			'''
+			对应资源越低，资源药水的效果越强
+			药水病效果持续时间延长 15 秒
+			'''
+	}
+
+	ArchaeologistsMap: {
+		DisplayName: 考古学家的地图
+		Tooltip: 显示附近一件遗物的位置
+	}
+
+	AxeBook: {
+		DisplayName: 虎之技
+		Tooltip:
+			'''
+			传授你斧之奥义，使所有斧类武器获得新的连段攻击
+			终结一击将{{割裂}} 1 点防御
+			<right>投掷你的斧头
+			'''
+	}
+
+	BalloonGun: {
+		DisplayName: 气球枪
+		Tooltip: 把气球系在敌人身上，让它们飘走
+	}
+
+	BalloonInABalloon: {
+		DisplayName: 气球套气球
+		Tooltip:
+			'''
+			提高跳跃高度
+			提高空中机动性
+			按住上键以减缓下落
+			'''
+	}
+
+	BarbedKnife: {
+		DisplayName: 倒刺小刀
+		Tooltip: 暴击施加{{BUFF:BarbedKnifeBleed}}
+	}
+
+	BizarrePotion: {
+		DisplayName: 怪异药水
+		Tooltip:
+			'''
+			投掷一瓶效果随机的挥发性药水
+			可能施加{{BUFF:BizarrePotionPoisonDebuff}}
+			'''
+	}
+
+	Bladesaw: {
+		DisplayName: 链锯刃
+		Tooltip:
+			'''
+			将敌人撕成碎片
+			反复命中会使锯片过热，提高伤害
+			<right>将其作为工具使用
+			'''
+	}
+
+	BloodlessAmulet: {
+		DisplayName: 无血战士的护符
+		Tooltip:
+			'''
+			{{护障}}上限+100
+			{{护障}}吸收全部伤害，但充能更慢
+			你不受持续伤害的影响
+			你的生命为 0。治疗不再恢复生命，而是提供逐渐衰减的伤害加成
+			'抛下你的血肉，怒火便是你所需的一切'
+			'''
+	}
+
+	BrokenGlasses: {
+		DisplayName: 碎裂眼镜
+		Tooltip: 持续伤害效果能够造成暴击
+	}
+
+	BuffChalice: {
+		DisplayName: 脉络圣杯
+		Tooltip:
+			'''
+			施加减益时暂时提高你的{{接种}}
+			给予{{BUFF:PlexusChaliceBuff}}
+			'''
+	}
+
+	CasualMirror: {
+		DisplayName: 因果之镜
+		Tooltip:
+			'''
+			你的持续伤害与生命恢复效果相互反转。
+			本应受到持续伤害时，改为恢复生命。
+			本应恢复生命时，改为受到持续伤害。
+			这其中包括自然恢复！
+			'''
+	}
+
+	Cheapskates: {
+		DisplayName: 吝啬滑鞋
+		Tooltip:
+			'''
+			最大移动速度翻倍
+			移动速度超过原有上限时，最多额外承受 25% 伤害
+			超过原有上限时，加速度降低 75%
+			'''
+	}
+
+	CoachGun: {
+		DisplayName: 双管护卫枪
+		Tooltip:
+			'''
+			<right>扔出一捆会爆炸的炸药
+			射击它可提前引爆
+			'我的地盘，我的规矩'
+			'''
+	}
+
+	CopperCoil: {
+		DisplayName: 铜线圈
+		Tooltip:
+			'''
+			以静电打击附近的敌人
+			施加{{BUFF:StaticShock}}
+			'''
+	}
+
+	CoughDrops: {
+		DisplayName: 止咳含片
+		Tooltip: 当减益消退时获得{{BUFF:CoughDropsBuff}}
+	}
+
+	DiceAmmo: {
+		DisplayName: 骰子
+		Tooltip: 每一发命中都有随机的属性
+	}
+
+	DisinfectantKit: {
+		DisplayName: 消毒工具包
+		Tooltip:
+			'''
+			消毒湿巾与消毒喷雾的合并效果
+			有减益生效时暴击率提高 10%
+			'''
+	}
+
+	DisinfectantWipes: {
+		DisplayName: 消毒湿巾
+		Tooltip:
+			'''
+			暴击有 10% 几率使你的减益持续时间缩短 3 秒
+			不影响药水病类减益
+			'''
+	}
+
+	DualCross: {
+		DisplayName: 双重十字
+		Tooltip: 同时从你最高两个弹药栏位中射出箭矢
+	}
+
+	DullBlade: {
+		DisplayName: 钝刃
+		Tooltip: 古老且磨损严重，但依然坚固。你可以把它锻造成有用的东西……
+	}
+
+	Earthduster: {
+		Tooltip:
+			'''
+			按住<left>发射连续的土流
+			可使用多种不同物块作为弹药，各有独特效果
+			33% 几率不消耗弹药
+			'''
+		DisplayName: 尘土喷枪
+	}
+
+	ElectroArrow: {
+		DisplayName: 电击箭
+		Tooltip:
+			'''
+			连锁至附近的敌人
+			施加{{BUFF:Overcharge}}
+			'''
+	}
+
+	EnchantedWateringCan: {
+		DisplayName: 附魔浇水壶
+		Tooltip:
+			'''
+			将树苗培育成大树苗
+			加快大树苗的生长
+			'''
+	}
+
+	FiletGiblet1: {
+		DisplayName: 碎肉块
+		Tooltip: 你不应该看到这个
+	}
+
+	FiletGiblet2: {
+		DisplayName: 碎肉块
+		Tooltip: 你不应该看到这个
+	}
+
+	FiletGiblet3: {
+		DisplayName: 碎肉块
+		Tooltip: 你不应该看到这个
+	}
+
+	FiletKnife: {
+		DisplayName: 剔骨刀
+		Tooltip:
+			'''
+			暴击会从敌人身上剜下大块血肉
+			吞食血肉块以恢复生命并获得{{BUFF:FiletFrenzyBuff}}
+			'''
+	}
+
+	FryingPan: {
+		DisplayName: 煎锅
+		Tooltip:
+			'''
+			先进行近战攻击，掷出后敲响几个铁脑袋
+			'锅底刻着看起来很邪恶的符文'
+			'''
+	}
+
+	GeodeBow: {
+		DisplayName: 晶洞长弓
+		Tooltip:
+			'''
+			命中敌人以生成水晶增生
+			射击这些增生可造成巨额伤害
+			'''
+	}
+
+	GraveBuster: {
+		DisplayName: 碎墓者
+		Tooltip:
+			'''
+			摧毁附近的坟墓
+			'你们喜欢脑子的味道，我们可不喜欢僵尸'
+			'''
+	}
+
+	Guillotine: {
+		DisplayName: 黄金断头台
+		Tooltip:
+			'''
+			敌人生命越低，你的暴击威力越强
+			处决生命值过低的普通敌人
+			'''
+	}
+
+	Gunchucks: {
+		DisplayName: 枪节棍
+		Tooltip: ""
+	}
+
+	GunstrapBoots: {
+		DisplayName: 枪带长靴
+		Tooltip:
+			'''
+			所有二段跳都会在你脚下射出一股霰弹
+			使用翅膀时会持续喷吐机枪弹雨
+			'闻起来像牛排配薯条'
+			'''
+	}
+
+	HeartStatueSentryItem: {
+		DisplayName: 心形雕像？
+		Tooltip: 召唤一座以敌人灵魂驱动的心形雕像
+	}
+
+	HermesVow: {
+		DisplayName: 赫尔墨斯之誓
+		Tooltip:
+			'''
+			已诅咒
+			大幅提高加速度与移动速度
+			提高跳跃高度与最大移动速度
+			可与靴子叠加生效
+			你无法使用翅膀
+			'''
+	}
+
+	HolyAmulet: {
+		DisplayName: 神圣护符
+		Tooltip: 每治疗 25 点生命，释放一轮追踪的神圣能量
+	}
+
+	HungryStomach: {
+		Tooltip:
+			'''
+			通过伤害敌人恢复{{星光}}
+			近战武器的恢复量翻倍
+			禁用自然{{星光}}恢复
+			'''
+		DisplayName: 饥饿之胃
+	}
+
+	ImpactSMG: {
+		DisplayName: 冲击冲锋枪
+		Tooltip:
+			'''
+			按住<left>快速发射高冲击子弹，并随时间升温
+			松开使枪如回旋镖般飞出
+			未过热时回旋，可叠加提升冲击冲锋枪的伤害
+			过热时回旋，将消耗所有层数引发致命爆炸
+			'''
+	}
+
+	ImpulseThruster: {
+		DisplayName: 脉冲推进器
+		Tooltip:
+			'''
+			将全部飞行时间转化为一次能量爆发
+			'掌心之中，至少 30 项职业安全隐患'
+			'''
+	}
+
+	Ironheart: {
+		DisplayName: 铁心
+		Tooltip: 近战伤害生成会衰减的{{护障}}与防御
+	}
+
+	JadeStopwatch: {
+		DisplayName: 翡翠秒表
+		Tooltip:
+			'''
+			时间对你而言流逝得更快
+			被击中后，时间对你短暂地变慢
+			降低你的伤害
+			'''
+	}
+
+	LostCollar: {
+		DisplayName: 遗落项圈
+		Tooltip:
+			'''
+			{{接种}}+40%
+			你施加的减益也会施加在你自己身上
+			每有一个影响你的减益，移动与攻击速度+5%
+			失去所有减益免疫
+			'''
+	}
+
+	Magebane: {
+		Tooltip:
+			'''
+			你无法饮用法力药水或其他回复法力的物品
+			魔法攻击有 25% 几率将其大部分伤害转化为法力汲取
+			'''
+		DisplayName: 法师克星
+	}
+
+	MagmaGun: {
+		DisplayName: 火山碎屑流
+		Tooltip: 喷射出粘附在物块与敌人身上的湍急熔岩流
+	}
+
+	MartialBook: {
+		DisplayName: 武学大典
+		Tooltip:
+			'''
+			虎、蛇、螳螂三技的合并效果
+			近战暴击伤害+10%
+			'放弃，不要放弃……面条，不要面条。'
+			'''
+	}
+
+	PandorasDagger: {
+		DisplayName: 潘多拉之匕
+		Tooltip: 当你{{擦掠}}弹幕时，会释放不协和之矢，施加挥发层数
+	}
+
+	PandorasShield: {
+		DisplayName: 潘多拉之盾
+		Tooltip: 当你{{擦掠}}弹幕时，将部分伤害转化为{{护障}}
+	}
+
+	PhilosophersMortar: {
+		DisplayName: 贤者之臼
+		Tooltip: 生命红心使药水病持续时间缩短 10 秒，但治疗量减半
+	}
+
+	PowerCell: {
+		DisplayName: 能量电池
+		Tooltip: NaN
+	}
+
+	PulseBoots: {
+		DisplayName: 脉冲长靴
+		Tooltip: 提供定向增强的二段跳
+	}
+
+	RhythmicResonator: {
+		DisplayName: 节奏共鸣器
+		Tooltip:
+			'''
+			跟随武器节奏攻击，逐渐提高伤害与击退
+			禁用自动挥舞
+			'''
+	}
+
+	SanitizerSpray: {
+		DisplayName: 消毒喷雾
+		Tooltip: 暴击有 25% 几率将你的部分减益转移给附近的敌人
+	}
+
+	ShockAbsorber: {
+		DisplayName: 缓冲器
+		Tooltip:
+			'''
+			从高处坠落时产生冲击波
+			免疫摔落伤害
+			'''
+	}
+
+	Sling: {
+		Tooltip:
+			'''
+			朝敌人弹射种子、石块与蘑菇
+			75% 几率不消耗弹药
+			'''
+		DisplayName: 投石索
+	}
+
+	Soilgun: {
+		DisplayName: 泥浆枪
+		Tooltip:
+			'''
+			按住<left>蓄力准备一轮泥土齐射
+			松开以射出泥土
+			完全蓄力可射出一团高速泥土
+			'弄脏啦！弄、脏、啦！'
+			'''
+	}
+
+	SojournersScarf: {
+		DisplayName: 旅人围巾
+		Tooltip:
+			'''
+			移动速度提高 20%
+			静止时生命恢复降低 50%
+			'''
+	}
+
+	Sorcerwrench: {
+		DisplayName: 巫师扳手
+		Tooltip:
+			'''
+			选择一片要破坏的物块区域
+			每破坏一个物块消耗 2 点法力
+			'''
+	}
+
+	SoulOfFrog: {
+		DisplayName: 蛙之魂
+		Tooltip:
+			'''
+			青蛙死后会复活，每次从鬼门关归来都变得更加强大。
+			击杀其他小动物时，有几率发现它们从头到尾其实都是青蛙
+			它们随后会以青蛙的身份复活——因为它们本来就是
+			听我说，别去招惹青蛙，拜托，它们比你想象的要强大
+			'''
+	}
+
+	SpearBook: {
+		DisplayName: 蛇之技
+		Tooltip:
+			'''
+			传授你矛之奥义，使所有普通矛类武器获得新的连段攻击
+			连段的最后一击造成更高伤害与击退
+			<right>以疾风骤雨般的突刺驱退敌人
+			'''
+	}
+
+	SpikedMail: {
+		DisplayName: 尖刺锁甲
+		Tooltip:
+			'''
+			{{护障}}伤害以荆棘形式反弹给攻击者
+			{{护障}}上限+20
+			'''
+	}
+
+	StaminaGel: {
+		DisplayName: 星光凝胶
+		Tooltip: ""
+	}
+
+	StaminaRing: {
+		DisplayName: 星光之戒
+		Tooltip: "{{星光}}恢复+2"
+	}
+
+	SwordBook: {
+		DisplayName: 螳螂之技
+		Tooltip:
+			'''
+			传授你剑之奥义，使所有剑类武器获得新的连段攻击
+			<right>格挡并反弹弹幕
+			'''
+	}
+
+	Talismans: {
+		DisplayName: 护符
+		Tooltip:
+			'''
+			附着在敌人身上
+			以 6 层点燃敌人
+			'''
+	}
+
+	TarnishedRing: {
+		DisplayName: 锈蚀指环
+		Tooltip: "'古老且锈蚀斑驳，但依然坚固。你可以把它雕琢成有用的东西……"
+	}
+
+	TinCoil: {
+		DisplayName: 锡线圈
+		Tooltip:
+			'''
+			以静电打击附近的敌人
+			施加{{BUFF:StaticShock}}
+			'''
+	}
+
+	Ultrapills: {
+		DisplayName: 极限药丸
+		Tooltip:
+			'''
+			诅咒：你无法以常规手段恢复生命
+			击中敌人时偶尔汲取生命
+			击杀敌人会使其爆出治愈之血
+			'''
+	}
+
+	CrescentQuarterstaff: {
+		DisplayName: 新月长杖
+		Tooltip:
+			'''
+			击中敌人使长杖充盈月之能量
+			终结重击落地时，将收集的能量凝聚为一颗月华之球
+			'''
+	}
+
+	Datsuzei: {
+		DisplayName: Datsuzei
+		Tooltip: 释放明月
+	}
+
+	DianesPendant: {
+		DisplayName: 黛安的坠饰
+		Tooltip:
+			'''
+			消耗法力为新月守卫充能，充满后闪击附近的敌人
+			{{护障}}上限+20
+			'''
+	}
+
+	Moonfury: {
+		DisplayName: 月怒
+		Tooltip: 降下一块月长石碎片，施加{{BUFF:MoonfuryDebuff}}
+	}
+
+	MoonstoneArrow: {
+		DisplayName: 月华之箭
+		Tooltip: 随飞行距离获得速度与威力
+	}
+
+	MoonstoneBarItem: {
+		DisplayName: 月长石锭
+		Tooltip: "'闪烁着扭曲的星光'"
+	}
+
+	MoonstoneChest: {
+		DisplayName: 月长石胸甲
+		Tooltip: "{{护障}}上限+35"
+	}
+
+	MoonstoneHamaxe: {
+		Tooltip: 按<right>蓄力重击，摧毁大范围的墙壁
+		DisplayName: 月长石锤斧
+	}
+
+	MoonstoneHead: {
+		DisplayName: 月长石头盔
+		Tooltip:
+			'''
+			近战暴击率提高 2%
+			{{护障}}上限+20
+			'''
+	}
+
+	MoonstoneLegs: {
+		DisplayName: 月长石护胫
+		Tooltip:
+			'''
+			加速度提升
+			 {{护障}}上限+25
+			'''
+	}
+
+	MoonstoneOreItem: {
+		DisplayName: 月长石
+		Tooltip: ""
+	}
+
+	StarlightShuriken: {
+		DisplayName: 星光手里剑
+		Tooltip:
+			'''
+			掷出一轮魔法手里剑
+			每枚手里剑都命中可使投掷数量-1
+			当你本应只投掷 1 枚手里剑时，改为掷出强力环刃
+			'''
+	}
+
+	Shaker: {
+		DisplayName: 震地者
+		Tooltip: ""
+	}
+
+	PalestoneNail: {
+		DisplayName: 苍白之钉
+		Tooltip: 召唤苍白骑士
+	}
+
+	AuroraBell: {
+		DisplayName: 极光铃
+		Tooltip:
+			'''
+			召唤一座铃铛哨兵
+			用鞭子击打铃铛使其鸣响
+			'''
+	}
+
+	AuroraIceBar: {
+		DisplayName: 冰封极光锭
+		Tooltip: 一份被保存下来的夜空景致
+	}
+
+	AuroraIceItem: {
+		DisplayName: 冰封极光块
+		Tooltip: 一块被保存下来的夜空
+	}
+
+	AuroraThroneMountItem: {
+		DisplayName: 极光王冠
+		Tooltip:
+			'''
+			战斗坐骑：召唤极光王座
+			以鞭状附肢抽击敌人
+			<右键>召唤会爆炸的小极光
+			'''
+	}
+
+	BookOfFrost: {
+		DisplayName: 冰霜之书
+		Tooltip: 近战暴击引发冰爆
+	}
+
+	Frostball: {
+		DisplayName: 霜冻球
+		Tooltip:
+			'''
+			攻击敌人以积聚极光能量
+			依据极光能量治疗悠悠球附近的玩家
+			收回悠悠球时依据极光能量给予你再生
+			'''
+	}
+
+	Octogun: {
+		DisplayName: 手枪章鱼
+		Tooltip:
+			'''
+			将火枪弹转换为极光墨水
+			暴击和击杀会让手枪触手从你背上长出
+			'''
+	}
+
+	OverflowingUrn: {
+		DisplayName: 溢流之瓮
+		Tooltip:
+			'''
+			释放凛风的激流
+			长时间使用会使其失控
+			'''
+	}
+
+	SquidBossBag: {
+		DisplayName: 宝藏袋（极光神谕）
+		Tooltip: ""
+	}
+
+	SquidBossSpawn: {
+		DisplayName: 可疑的祭品
+		Tooltip: 投入棱彩水域，召唤鱿鱼教徒所崇拜的那一位
+	}
+
+	SquidBossSpawnEndless: {
+		DisplayName: 镀金的可疑祭品
+		Tooltip:
+			'''
+			投入棱彩水域，召唤鱿鱼教徒所崇拜的那一位
+			无限次使用
+			'''
+	}
+
+	SquidFins: {
+		DisplayName: 鱿鱼鳍
+		Tooltip: 让你像水母鱿鱼一样游泳
+	}
+
+	TentacleHook: {
+		DisplayName: 触手钩
+		Tooltip: 移动鼠标以钩绕物体
+	}
+
+	Tentalance: {
+		Tooltip:
+			'''
+			发射一支微光闪动的触手长枪
+			蓄力可一次额外发射至多4支长枪
+			'''
+		DisplayName: 触手长枪
+	}
+
+	WaterStaff: {
+		DisplayName: 波涛法杖
+		Tooltip:
+			'''
+			放置和移除极光水
+			<左键>放置
+			<右键>移除
+			'''
+	}
+
+	GreaterBarrierPotion: {
+		DisplayName: 强效屏障药水
+		Tooltip:
+			'''
+			获得200点{barrier}
+			获得{BUFF:ShieldDegenReduction}，持续10秒
+			施加{Buff:PotionSickness}，持续20秒
+			施加{BUFF:NoShieldPot}，持续60秒
+			'''
+	}
+
+	InoculationPotion: {
+		DisplayName: 预防药水
+		Tooltip: +30% {{接种}}
+	}
+
+	LesserBarrierPotion: {
+		DisplayName: 弱效屏障药水
+		Tooltip:
+			'''
+			获得100点{barrier}
+			获得{BUFF:ShieldDegenReduction}，持续5秒
+			施加{Buff:PotionSickness}，持续20秒
+			施加{BUFF:NoShieldPot}，持续60秒
+			'''
+	}
+
+	RegularBarrierPotion: {
+		DisplayName: " 屏障药水"
+		Tooltip:
+			'''
+			获得150点{barrier}
+			获得{BUFF:ShieldDegenReduction}，持续7秒
+			施加{Buff:PotionSickness}，持续20秒
+			施加{BUFF:NoShieldPot}，持续60秒
+			'''
+	}
+
+	BloodCrystal: {
+		DisplayName: 血晶
+		Tooltip:
+			'''
+			命中敌人时，其身上的每个减益都会为你施加{{BUFF:BloodCrystalBuff}}
+			对你自己施加等量的{{BUFF:BloodCrystalBuff}}
+
+			'''
+	}
+
+	AquamarinePendant: {
+		DisplayName: 海蓝宝吊坠
+		Tooltip:
+			'''
+			+20 最大{{护障}}
+			每秒回复+4 {{护障}}
+			失去全部{{护障}}时释放冰屑
+			'''
+	}
+
+	FrostFlail: {
+		DisplayName: 霜冻链锤
+		Tooltip:
+			'''
+			按住以挥舞巨大的冰球
+			撞击时产生冰屑，施加霜烧
+			'''
+	}
+
+	MeadHorn: {
+		DisplayName: 蜜酒号角
+		Tooltip: 药水持续时间延长50%
+	}
+
+	Astroscrap: {
+		DisplayName: 星屑废料
+		Tooltip: ‘从神秘残骸中回收的合金’
+	}
+
+	DormantScepter: {
+		DisplayName: 沉睡权杖
+		Tooltip: 这柄权杖沉眠着，渴求神秘的能量
+	}
+
+	StarwoodBoomerang: {
+		DisplayName: 星木回旋镖
+		Tooltip: 按住<左键>引导回旋镖，使其释放爆炸
+	}
+
+	StarwoodBoots: {
+		DisplayName: 星木护腿
+		Tooltip: 魔法暴击率提高5%
+	}
+
+	StarwoodCharm: {
+		DisplayName: 星木护符
+		Tooltip:
+			'''
+			暴击时生成魔力星
+			-3%暴击率
+			被星木护甲强化时+3%暴击率
+			'''
+	}
+
+	StarwoodChest: {
+		DisplayName: 星木长袍
+		Tooltip: 魔力上限提高20
+	}
+
+	StarwoodHat: {
+		DisplayName: 星木帽
+		Tooltip: 魔法伤害提高5%
+	}
+
+	StarwoodScepter: {
+		DisplayName: 星木权杖
+		Tooltip:
+			'''
+			召唤一颗有灵星辰的两个半身
+			星辰施加{{BUFF:StarstruckDebuff}}
+			星辰命中被召唤标记的敌人时掉落魔力星
+			'''
+	}
+
+	StarwoodSlingshot: {
+		DisplayName: 星木弹弓
+		Tooltip:
+			'''
+			编织坠落之星 
+			每50发消耗一次弹药
+			'''
+	}
+
+	StarwoodStaff: {
+		DisplayName: 星木法杖
+		Tooltip:
+			'''
+			迸发一阵小星辰
+			若每颗星辰都命中敌人，一颗更大的星辰将砸落其上
+			'''
+	}
+
+	AncientGear: {
+		DisplayName: 远古齿轮
+		Tooltip: ""
+	}
+
+	Buzzsaw: {
+		DisplayName: 蒸汽锯
+		Tooltip:
+			'''
+			攻击敌人以积聚压力
+			松开以泄压，射出锯片
+			'对的工具，错的用途'
+			'''
+	}
+
+	CogAmmoItem: {
+		DisplayName: 齿轮弹
+		Tooltip:
+			'''
+			在敌人之间弹跳至多五次
+			每次弹跳伤害减半
+			'''
+	}
+
+	Cogwheel: {
+		DisplayName: 齿轮
+		Tooltip: 召唤可骑乘的齿轮坐骑
+	}
+
+	Jetwelder: {
+		DisplayName: 喷焊枪
+		Tooltip:
+			'''
+			攻击敌人收集废料 
+			<右键>使用废料组装机器人
+			'''
+	}
+
+	JetwelderScrap1: {
+		DisplayName: 废料
+		Tooltip: 你不该看到这个
+	}
+
+	JetwelderScrap2: {
+		DisplayName: 废料
+		Tooltip: 你不该看到这个
+	}
+
+	JetwelderScrap3: {
+		DisplayName: 废料
+		Tooltip: 你不该看到这个
+	}
+
+	JetwelderScrap4: {
+		DisplayName: 废料
+		Tooltip: 你不该看到这个
+	}
+
+	RebarLauncher: {
+		DisplayName: 钢筋发射器
+		Tooltip:
+			'''
+			刺穿敌人 
+			射击已刺入的钢筋，将其钉得更深
+			'''
+	}
+
+	SuperBreaker: {
+		DisplayName: 超级破坏者
+		Tooltip: 无所不破！
+	}
+
+	GloomGauntlet: {
+		DisplayName: 幽暗护手
+		Tooltip:
+			'''
+			根据手持武器的速度获得近战伤害
+			武器越慢加成越高
+			'''
+	}
+
+	GloomGel: {
+		DisplayName: 幽暗凝胶
+		Tooltip: ""
+	}
+
+	RuneStaff: {
+		DisplayName: 闪耀法杖
+		Tooltip:
+			'''
+			按住<左键>搜寻宝藏
+			松开时朝光标发射星辰
+			'''
+	}
+
+	TempleLens: {
+		DisplayName: 古老透镜
+		Tooltip:
+			'''
+			暴击时使被击中者周围的敌人发光，暴露其他敌人
+			+2%暴击率 
+			+15%暴击伤害
+			'''
+	}
+
+	TempleLensUpgrade: {
+		DisplayName: 真击透镜
+		Tooltip:
+			'''
+			暴击对附近敌人施加{{BUFF:Exposed}}，提高其{{暴露}}
+			+2%暴击率
+			+20%暴击伤害
+			'''
+	}
+
+	TemplePick: {
+		DisplayName: 旋风镐
+		Tooltip: 按住<右键>蓄力进行旋转镐冲刺，粉碎途中的一切
+	}
+
+	TempleRune: {
+		DisplayName: 守护符文
+		Tooltip: +50 最大{{护障}}
+	}
+
+	TempleSpear: {
+		DisplayName: 光之锋芒
+		Tooltip:
+			'''
+			按住<左键>蓄力凝聚强力长枪
+			完全蓄力时发射激光
+			'''
+	}
+
+	ArmorBag: {
+		DisplayName: 护甲袋
+		Tooltip:
+			'''
+			存放护甲以便快速使用
+			包含：
+			'''
+	}
+
+	ChefBag: {
+		DisplayName: 厨师袋
+		Tooltip: 存有大量各类食材
+	}
+
+	CursedDrop: {
+		DisplayName: 黑暗之滴
+		Tooltip:
+			'''
+			为饰品重铸出{{诅咒}}前缀
+			光标持有时右键点击饰品即可使用
+			在哥布林工匠处重铸该物品即可移除
+			'''
+	}
+
+	CurseRemover: {
+		DisplayName: 窥焰之卷
+		Tooltip:
+			'''
+			光标持有时右键点击受诅咒的饰品将其摧毁
+			将其中残留的黑暗转移给你
+			'''
+	}
+
+	MeteorForcer: {
+		DisplayName: 陨石祈祷
+		Tooltip: 保证下一颗坠落的天体是陨石
+	}
+
+	MoonstoneForcer: {
+		DisplayName: 月长石祈祷
+		Tooltip: 保证下一颗坠落的天体是月长石
+	}
+
+	AncientStarwoodBoots: {
+		DisplayName: 古老星木护腿
+		Tooltip: ""
+	}
+
+	AncientStarwoodChest: {
+		DisplayName: 古老星木长袍
+		Tooltip: ""
+	}
+
+	AncientStarwoodHat: {
+		DisplayName: 古老星木帽
+		Tooltip: ""
+	}
+
+	MechaChest: {
+		DisplayName: 机甲胸甲
+		Tooltip: ""
+	}
+
+	MechaHead: {
+		DisplayName: 机甲头盔
+		Tooltip: ""
+	}
+
+	MechaLegs: {
+		DisplayName: 机甲护腿
+		Tooltip: ""
+	}
+
+	WardenHat: {
+		DisplayName: 看守者帽
+		Tooltip: "[c/198E12:???]"
+	}
+
+	WardenRobe: {
+		DisplayName: 看守者长袍
+		Tooltip: "[c/198E12:???]"
+	}
+
+	CoachGunUpgrade: {
+		DisplayName: 熔岩霰弹枪
+		Tooltip:
+			'''
+			按<右键>投掷水晶炸弹，炸弹会连环爆炸 
+			射击炸弹可将其引爆并施加{{BUFF:SwelteredDeBuff}}
+			'他这核心核爆是怎么做到的？'
+			'''
+	}
+
+	Coalescence: {
+		DisplayName: 聚凝
+		Tooltip:
+			'''
+			蓄力以施放灿烂的魔法齐射
+			完全蓄力的射击会在光矢交汇处吸取魔力
+			'''
+	}
+
+	DendriteBar: {
+		DisplayName: 树突锭
+		Tooltip: 这块锭说不定比你更聪明……
+	}
+
+	FacetAndLattice: {
+		DisplayName: 晶面与晶格
+		Tooltip:
+			'''
+			<右键>格挡，依据时机减免伤害
+			格挡后的攻击得到强化，效果同样取决于格挡时机
+			'''
+	}
+
+	ForgeMap: {
+		DisplayName: 织璃者的地图
+		Tooltip:
+			'''
+			这件精致的艺术品本身就一目了然，不是吗？
+			右键点击物品查看地图。
+			'''
+	}
+
+	GlassArrowhead: {
+		DisplayName: 玻璃箭头
+		Tooltip: 暴击时箭矢碎裂为玻璃碎片
+	}
+
+	GlassIdol: {
+		Tooltip: 用于供奉一位强大的守护者。
+		DisplayName: 玻璃神像
+	}
+
+	GlassIdolEndless: {
+		DisplayName: 镀金玻璃神像
+		Tooltip:
+			'''
+			用于供奉一位强大的守护者。
+			无限次使用
+			'''
+	}
+
+	IgnitionGauntlets: {
+		DisplayName: 点燃臂铠
+		Tooltip:
+			'''
+			以双拳快速轰击敌人并积聚点燃能量
+			按住<右键>消耗能量，以逃逸速度将你推向前方
+			飞行途中攻击可将剩余能量以大范围锥形爆风释放
+			'英雄总是从天而降'
+			'''
+	}
+
+	ImaginaryTissue: {
+		DisplayName: 想象纸巾
+		Tooltip: 只要你专注注视，它就是真的
+	}
+
+	MagmaArrow: {
+		DisplayName: 岩浆箭
+		Tooltip: 飞行途中逐渐冷却，点燃效果减弱，但伤害与击退更高
+	}
+
+	MagmaCore: {
+		DisplayName: 熔岩核心
+		Tooltip: 一份火热的样本。
+	}
+
+	MagmiteBomb: {
+		DisplayName: 岩浆虫炸弹
+		Tooltip:
+			'''
+			一团可爱化身为毁灭的工具
+			你这个恶魔……
+			'''
+	}
+
+	MagmiteBottle: {
+		DisplayName: 瓶中岩浆虫
+		Tooltip: 你怎么能这样对他？！
+	}
+
+	MagmiteVacpack: {
+		Tooltip: 喷射出会粘附敌人的岩浆虫，提高召唤标记伤害
+		DisplayName: 岩浆虫吸尘背包
+	}
+
+	Needler: {
+		DisplayName: 针刺者
+		Tooltip:
+			'''
+			将尖刺钉上敌人以积聚热量 
+			过热的敌人会爆炸，造成巨额伤害
+			'''
+	}
+
+	PhoenixStorm: {
+		DisplayName: 凤凰风暴
+		Tooltip:
+			'''
+			召唤一群周期性俯冲敌人的凤凰风暴
+			施加{{BUFF:OnFire}}
+			'''
+	}
+
+	RecursiveFocus: {
+		Tooltip:
+			'''
+			召唤一颗炼狱水晶
+			炼狱水晶锁定敌人，伤害随时间递增
+			按<右键>让水晶锁定多个敌人，代价是所有光束不再递增，伤害降低
+			'''
+		DisplayName: 递归焦点
+	}
+
+	RefractiveBlade: {
+		DisplayName: 折射之刃
+		Tooltip:
+			'''
+			按住<右键>充能一束激光
+			激光施加{{BUFF:RefractiveBladeBuff}}，提高其近战{{暴露}}
+			'''
+	}
+
+	SandstoneChunk: {
+		DisplayName: 古代陶瓷
+		Tooltip: ""
+	}
+
+	ShatteredAegis: {
+		DisplayName: 破碎神盾
+		Tooltip:
+			'''
+			受击时释放灼烧之环
+			伤害随你的防御提升
+			'正面迎敌，给他们一个灼热的拥抱'
+			'''
+	}
+
+	StaminaUp: {
+		DisplayName: 琉璃星光容器
+		Tooltip: 最大{{星光}}提高1
+	}
+
+	TempleEntranceKey: {
+		DisplayName: 熔炉钥匙
+		Tooltip: 打开通往琉璃熔炉的门。
+	}
+
+	TempleKey: {
+		DisplayName: 小熔炉钥匙
+		Tooltip: 打开琉璃熔炉内的一扇门。
+	}
+
+	VitricBossBag: {
+		DisplayName: 宝藏袋（塞洛斯）
+		Tooltip: ""
+	}
+
+	VitricBow: {
+		DisplayName: 古老琉璃弓
+		Tooltip: 额外射出更小的箭矢
+	}
+
+	VitricBulletItem: {
+		DisplayName: 琉璃弹
+		Tooltip:
+			'''
+			使命中的敌人体内长出水晶
+			攻击水晶将其击碎，造成伤害
+			'''
+	}
+
+	VitricChest: {
+		DisplayName: 琉璃胸甲
+		Tooltip: 远程暴击率提高5%
+	}
+
+	VitricHamaxe: {
+		DisplayName: 琉璃锤斧
+		Tooltip:
+			'''
+			<右键>积聚热量
+			热量提高速度
+			热量会随时间消散
+			'''
+	}
+
+	VitricHead: {
+		DisplayName: 琉璃头盔
+		Tooltip: 远程伤害提高10%
+	}
+
+	VitricLegs: {
+		DisplayName: 琉璃护胫
+		Tooltip: + 2 星光回复
+	}
+
+	VitricMagicBook: {
+		DisplayName: 琉璃之书
+		Tooltip: 召唤尖刺刺击其上方的敌人
+	}
+
+	VitricOre: {
+		DisplayName: 琉璃碎片
+		Tooltip: ""
+	}
+
+	VitricPick: {
+		DisplayName: 琉璃镐
+		Tooltip:
+			'''
+			熔火之渣不会滴落熔岩
+			挖掘熔火之渣会产生热量
+			 热量提高速度
+			'''
+	}
+
+	VitricSword: {
+		DisplayName: 古老琉璃刃
+		Tooltip:
+			'''
+			碎裂为附魔玻璃碎片 
+			碎裂期间无法使用
+			'''
+	}
+
+	CoolmiteLargeItem: {
+		DisplayName: 酷螨先生
+		Tooltip: 高强度美景！请避免眼睛和皮肤接触。
+	}
+
+	CoolmitePassiveItem: {
+		DisplayName: 酷螨
+		Tooltip: 易碎！请轻拿轻放。
+	}
+
+	CoolmiteSmolItem: {
+		DisplayName: 酷螨宝宝
+		Tooltip: 边缘锋利！小心手指。
+	}
+
+	MagmiteLargeItem: {
+		DisplayName: 岩浆虫大人
+		Tooltip: 赞美他！
+	}
+
+	MagmitePassiveItem: {
+		DisplayName: 岩浆虫
+		Tooltip: 放他出来！
+	}
+
+	MagmiteSmolItem: {
+		DisplayName: 岩浆虫宝宝
+		Tooltip: 好好养育他！
+	}
+
+	FaeflameTileItem: {
+		DisplayName: 妖精之焰
+		Tooltip: "{{调试}}能力拾取物放置器"
+	}
+
+	StaminaShardTileItem: {
+		DisplayName: 星光碎片
+		Tooltip: "{{调试}}物品"
+	}
+
+	StarsightTileItem: {
+		DisplayName: 观星
+		Tooltip: "{{调试}}能力拾取物放置器"
+	}
+
+	WindsTileItem: {
+		DisplayName: 禁忌之风
+		Tooltip: "{{调试}}能力拾取物放置器"
+	}
+
+	CookStationItem: {
+		DisplayName: 备餐台
+		Tooltip: <右键>准备餐点
+	}
+
+	BonemineItem: {
+		DisplayName: 骨矿
+		Tooltip: Doyoyouuyuuhuyhh *BRRPT* *Anyuerism*
+	}
+
+	DendriteItem: {
+		DisplayName: 树突
+		Tooltip: Doyoyouuyuuhuyhh *BRRPT* *Anyuerism*
+	}
+
+	GrayMatterItem: {
+		DisplayName: 灰质
+		Tooltip: 你能看见它在思考
+	}
+
+	AnkhChestItem: {
+		DisplayName: 安卡箱
+		Tooltip: ""
+	}
+
+	DesertMonolithFlippedItem: {
+		DisplayName: 倒转沙漠独石碑
+		Tooltip:
+			'''
+			放置一段倒转的沙漠独石碑
+			'连文字都是倒的！'
+			'''
+	}
+
+	DesertMonolithItem: {
+		DisplayName: 沙漠独石碑
+		Tooltip: 放置一段沙漠独石碑
+	}
+
+	ShardCageBarrierItem: {
+		DisplayName: ShardCageBarrierItem
+		Tooltip: "{{调试}}物品"
+	}
+
+	CommonVegetablesItem: {
+		DisplayName: 普通蔬菜种子
+		Tooltip: 种下它，收获自己的蔬菜
+	}
+
+	ForestBerryBushItem: {
+		DisplayName: 浆果丛
+		Tooltip: 种下它，收获自己的浆果
+	}
+
+	LeafWallItem: {
+		DisplayName: 流动树叶墙
+		Tooltip: ""
+	}
+
+	Slimeberry: {
+		DisplayName: 黏液莓
+		Tooltip: 呸。
+	}
+
+	SlimeberryBushItem: {
+		DisplayName: 黏液莓丛
+		Tooltip: 放置一丛黏液莓
+	}
+
+	ThickTreeAcorn: {
+		DisplayName: 大橡果
+		Tooltip: ""
+	}
+
+	AncientFruit: {
+		DisplayName: 远古之果
+		Tooltip: " "
+	}
+
+	GoldenRice: {
+		DisplayName: 黄金稻
+		Tooltip: " "
+	}
+
+	Rice: {
+		DisplayName: 稻米
+		Tooltip: " "
+	}
+
+	GreenhouseGlassItem: {
+		DisplayName: 温室玻璃
+		Tooltip:
+			'''
+			加速其下方任何植物的生长
+			其上方需要10格空旷区域或透明方块
+			'''
+	}
+
+	GreenhouseWallItem: {
+		DisplayName: 温室玻璃墙
+		Tooltip: 真华丽！
+	}
+
+	BouncerItem: {
+		DisplayName: 琉璃弹跳器
+		Tooltip:
+			'''
+			冲刺撞上它即可飞出去！
+			重置跳跃饰品
+			'''
+	}
+
+	StaminaGemItem: {
+		DisplayName: 星光宝石
+		Tooltip: 被技能命中时恢复星光
+	}
+
+	StaminaOrbItem: {
+		DisplayName: 星光宝珠
+		Tooltip:
+			'''
+			穿过它即可获得星光！
+			5秒冷却
+			'''
+	}
+
+	DisplayCaseFriendlyItem: {
+		DisplayName: 展示柜
+		Tooltip: 可容纳一件物品供华丽展示
+	}
+
+	RatTentItem: {
+		DisplayName: 奇怪帐篷
+		Tooltip: 里面有什么？……
+	}
+
+	MoonstoneMonolithItem: {
+		DisplayName: 月长石独石碑
+		Tooltip: "'将天空幻梦化'"
+	}
+
+	JellyShroomItem: {
+		DisplayName: 蓝色凝胶菇
+		Tooltip: 啵嘤！
+	}
+
+	LumishroomItem: {
+		DisplayName: 光辉菇
+		Tooltip: 亮闪闪……
+	}
+
+	VibeshroomItem: {
+		DisplayName: 氛围菇
+		Tooltip: 氛围拉满！
+	}
+
+	BlueTorchOvergrowItem: {
+		DisplayName: 蓝色妖精火把
+		Tooltip: 闪闪发光！还是蓝色的！
+	}
+
+	CrusherOvergrowItem: {
+		DisplayName: 压碎陷阱
+		Tooltip: ""
+	}
+
+	NoxiousNodeItem: {
+		DisplayName: 毒害节点
+		Tooltip: "{{调试}}物品"
+	}
+
+	OvergrowthLivingWoodItem: {
+		DisplayName: 蔓生活木
+		Tooltip: "[PH]把它做成魔杖什么的"
+	}
+
+	Rock2x2Item: {
+		DisplayName: 2x2岩石放置器
+		Tooltip: 它能放置……岩石
+	}
+
+	SkeletonBrickItem: {
+		DisplayName: 骸骨砖
+		Tooltip: ""
+	}
+
+	TorchOvergrowItem: {
+		DisplayName: 妖精火把
+		Tooltip: 闪闪发光！
+	}
+
+	WallOvergrowBrickItem: {
+		DisplayName: 符文砖墙
+		Tooltip: ""
+	}
+
+	WallOvergrowGrassItem: {
+		DisplayName: 蔓生草墙
+		Tooltip: ""
+	}
+
+	WindowSmallItem: {
+		DisplayName: 小小窗
+		Tooltip: "{{调试}}物品"
+	}
+
+	WispAltarLItem: {
+		DisplayName: 幽魂祭坛L放置器
+		Tooltip: "{{调试}}物品"
+	}
+
+	WispAltarRItem: {
+		DisplayName: 幽魂祭坛R放置器
+		Tooltip: "{{调试}}物品"
+	}
+
+	AuroraclePaintingItem: {
+		DisplayName: 棱彩水域
+		Tooltip: "'K. Ra'"
+	}
+
+	EggCodexPaintingItem: {
+		DisplayName: 创世法典
+		Tooltip: "'K. Ra'"
+	}
+
+	EndOfTimePaintingItem: {
+		DisplayName: 时间尽头
+		Tooltip: "'K. Ra'"
+	}
+
+	RatKingPaintingItem: {
+		DisplayName: 威严囤积者
+		Tooltip: "'K. Ra'"
+	}
+
+	PalestoneItem: {
+		DisplayName: 苍白石块
+		Tooltip: ""
+	}
+
+	AuroraBrickDoorItem: {
+		DisplayName: "{{调试}}砖放置器"
+		Tooltip: ""
+	}
+
+	AuroraBrickItem: {
+		DisplayName: 极光砖
+		Tooltip: 哦哦……漂漂亮亮～
+	}
+
+	AuroraBrickWallFriendlyItem: {
+		DisplayName: 极光砖墙
+		Tooltip: 哦哦……漂漂亮亮～
+	}
+
+	AuroraBrickWallItem: {
+		DisplayName: 危险极光砖墙
+		Tooltip: 哦哦……漂漂亮亮～
+	}
+
+	AuroraPylonItem: {
+		DisplayName: 极光晶塔
+		Tooltip: 你不应该拿到这个！
+	}
+
+	DoorBombShooterItem: {
+		DisplayName: "{{调试}}发射器放置器"
+		Tooltip: ""
+	}
+
+	PermafrostIceItem: {
+		DisplayName: 永冻冰
+		Tooltip: ""
+	}
+
+	TouchstoneItem: {
+		DisplayName: 试金石
+		Tooltip: 一盏指路明灯
+	}
+
+	TouchstoneLootboxItem: {
+		DisplayName: 试金石箱放置器
+		Tooltip: ""
+	}
+
+	BlinkbrickWallItem: {
+		DisplayName: 闪移砖墙
+		Tooltip: ""
+	}
+
+	BrassPlatformItem: {
+		DisplayName: 黄铜平台
+		Tooltip: ""
+	}
+
+	ChartGrateWallItem: {
+		DisplayName: 图纹栅格墙
+		Tooltip: ""
+	}
+
+	DreamingOnyxItem: {
+		DisplayName: 梦境缟玛瑙
+		Tooltip: ""
+	}
+
+	OracleGlassItem: {
+		DisplayName: 神谕玻璃
+		Tooltip: ""
+	}
+
+	StarlightPylonItem: {
+		DisplayName: 神秘晶塔
+		Tooltip: 你不应该拿到这个！
+	}
+
+	AuroracleTrophyItem: {
+		DisplayName: 极光神谕奖杯
+		Tooltip: ""
+	}
+
+	CeirosTrophyItem: {
+		DisplayName: 塞洛斯奖杯
+		Tooltip: ""
+	}
+
+	ThinkerTrophyItem: {
+		DisplayName: 思想者奖杯
+		Tooltip: ""
+	}
+
+	CombatShrineItem: {
+		DisplayName: 战斗神龛放置器
+		Tooltip: "{{调试}}物品"
+	}
+
+	GlorchItem: {
+		DisplayName: 格洛奇
+		Tooltip:
+			'''
+			灯是发出光……还是吸走黑暗？
+			降低周围的光照
+			'''
+	}
+
+	HotspringFountainItem: {
+		DisplayName: 温泉源头
+		Tooltip: 将附近的水变成温泉！
+	}
+
+	MagmiteShrineItem: {
+		DisplayName: 好家伙
+		Tooltip: 就是他！
+	}
+
+	DashBarrierItem: {
+		DisplayName: 冲刺屏障
+		Tooltip: "{{调试}}物品"
+	}
+
+	JarTallItem: {
+		DisplayName: 星光罐放置器（高）
+		Tooltip: "{{调试}}物品"
+	}
+
+	TempleChestPlacer: {
+		DisplayName: 神庙箱放置器
+		Tooltip: ""
+	}
+
+	TempleWallBigItem: {
+		DisplayName: 大型古代神庙砖墙
+		Tooltip: ""
+	}
+
+	TempleWallItem: {
+		DisplayName: 古代神庙砖墙
+		Tooltip: ""
+	}
+
+	TestBubble: {
+		DisplayName: 泡泡
+		Tooltip: "{{调试}}物品"
+	}
+
+	VerletBannerItem: {
+		DisplayName: 维尔莱旗帜
+		Tooltip: "{{调试}}物品"
+	}
+
+	AncientSandstonePillarWallItem: {
+		DisplayName: 古代砂岩墙
+		Tooltip: ""
+	}
+
+	AncientSandstonePlatformItem: {
+		DisplayName: 古代砂岩平台
+		Tooltip: ""
+	}
+
+	AncientSandstoneTorchItem: {
+		DisplayName: 古老琉璃照明器
+		Tooltip: 它散发着令人着迷的光辉
+	}
+
+	AncientSandstoneWallItem: {
+		DisplayName: 古代砂岩墙
+		Tooltip: ""
+	}
+
+	DestructableGlassItem: {
+		DisplayName: 可破坏琉璃水晶
+		Tooltip: 一块易受禁忌之风力量影响的琉璃水晶
+	}
+
+	ForgeDoorItem: {
+		DisplayName: 熔炉门
+		Tooltip: "{{调试}}物品"
+	}
+
+	ForgeInnerDoorItem: {
+		DisplayName: 熔炉内门
+		Tooltip: "{{调试}}物品"
+	}
+
+	RedBannerShortItem: {
+		DisplayName: 短飘动旗帜
+		Tooltip: "{{调试}}物品"
+	}
+
+	CrystalSlimeSpawnerItem: {
+		DisplayName: NPC生成器
+		Tooltip: ""
+	}
+
+	DashableDoorItem: {
+		DisplayName: 可冲刺门
+		Tooltip: "{{调试}}物品"
+	}
+
+	DoorGearsItem: {
+		DisplayName: 齿轮谜题神庙门
+		Tooltip: 神庙门，解开齿轮谜题后开启
+	}
+
+	DoorLasersItem: {
+		DisplayName: 激光谜题神庙门
+		Tooltip: 神庙门，解开激光谜题后开启
+	}
+
+	DoorVerticalItem: {
+		DisplayName: 竖直神庙门
+		Tooltip: 神庙门，但如果是竖直的呢？
+	}
+
+	EntranceDoorItem: {
+		DisplayName: 入口门
+		Tooltip: "{{调试}}物品"
+	}
+
+	GearPuzzleOriginPlacer: {
+		DisplayName: 齿轮谜题原点
+		Tooltip: "{{调试}}物品"
+	}
+
+	GearTilePlacer: {
+		DisplayName: 齿轮谜题
+		Tooltip: "{{调试}}物品"
+	}
+
+	ObjectiveGearItem: {
+		DisplayName: 齿轮谜题点
+		Tooltip: "{{调试}}物品"
+	}
+
+	LightActorItem: {
+		DisplayName: 光源Actor放置器
+		Tooltip: "{{调试}}物品"
+	}
+
+	LensItem: {
+		DisplayName: 反射透镜
+		Tooltip: "{{调试}}物品"
+	}
+
+	ReflectorItem: {
+		DisplayName: 反射器
+		Tooltip: "{{调试}}物品"
+	}
+
+	LowWindBannerItem: {
+		DisplayName: 矩形飘动旗帜
+		Tooltip: ""
+	}
+
+	MainForgeItem: {
+		DisplayName: 主熔炉
+		Tooltip: "{{调试}}物品"
+	}
+
+	NPCSpawnerItem: {
+		DisplayName: NPC生成器
+		Tooltip: ""
+	}
+
+	OldCeirosShrineItem: {
+		DisplayName: 古老塞洛斯神龛
+		Tooltip: "{{调试}}物品"
+	}
+
+	SoundPuzzleDoorItem: {
+		DisplayName: 声音谜题神庙门
+		Tooltip: 神庙门，解开声音谜题后开启
+	}
+
+	TallWindowCrystalItem: {
+		DisplayName: 水晶窗Actor
+		Tooltip: "{{调试}}物品"
+	}
+
+	TallWindowItem: {
+		DisplayName: 窗户Actor
+		Tooltip: "{{调试}}物品"
+	}
+
+	TallWindowLavaItem: {
+		DisplayName: 熔岩窗Actor
+		Tooltip: "{{调试}}物品"
+	}
+
+	TempleCandleCrystalItem: {
+		DisplayName: 神庙水晶蜡烛
+		Tooltip: ""
+	}
+
+	TempleCandleItem: {
+		DisplayName: 神庙蜡烛
+		Tooltip: ""
+	}
+
+	TempleCeirosFountainItem: {
+		DisplayName: 神庙哨兵喷泉
+		Tooltip: ""
+	}
+
+	TempleWallCandleItem: {
+		DisplayName: 神庙墙烛
+		Tooltip: ""
+	}
+
+	TutorialDoor1Item: {
+		DisplayName: 教程门1
+		Tooltip: "{{调试}}物品"
+	}
+
+	TutorialDoor2Item: {
+		DisplayName: 教程门2
+		Tooltip: "{{调试}}物品"
+	}
+
+	VitricPillarWallCrystalItem: {
+		DisplayName: 水晶琉璃熔炉柱
+		Tooltip: 坚固
+	}
+
+	VitricPillarWallItem: {
+		DisplayName: 琉璃熔炉柱
+		Tooltip: 坚固
+	}
+
+	VitricPillarWallLavaItem: {
+		DisplayName: 熔岩琉璃熔炉柱
+		Tooltip: 坚固
+	}
+
+	VitricPillarWallShortItem: {
+		DisplayName: 短琉璃熔炉柱
+		Tooltip: 坚固
+	}
+
+	VitricTempleWallItem: {
+		DisplayName: 琉璃熔炉砖墙（危险）
+		Tooltip: "{{调试}}物品"
+	}
+
+	VitricTempleWallSafeItem: {
+		DisplayName: 琉璃熔炉砖墙（安全）
+		Tooltip: 坚固
+	}
+
+	WindsRoomActorItem: {
+		DisplayName: 禁风之室Actor
+		Tooltip: "{{调试}}物品"
+	}
+
+	VitricBannerSmallItem: {
+		DisplayName: 短飘动旗帜
+		Tooltip: ""
+	}
+
+	VitricBossAltarItem: {
+		DisplayName: 琉璃Boss祭坛物品
+		Tooltip: "{{{{调试}}}}物品"
+	}
+
+	VitricBreakableVaseItem: {
+		DisplayName: 琉璃花瓶放置器
+		Tooltip: "{{调试}}物品"
+	}
+
+	VitricFountainItem: {
+		DisplayName: 琉璃喷泉
+		Tooltip: "{{调试}}物品"
+	}
+
+	VitricGiantCrystalItem: {
+		DisplayName: 巨型琉璃水晶
+		Tooltip: 此物品所处的栏位决定放置的类型
+	}
+
+	VitricLargeCrystalItem: {
+		DisplayName: 大琉璃水晶
+		Tooltip: 此物品所处的栏位决定放置的类型
+	}
+
+	VitricLargeFountainItem: {
+		DisplayName: 大型琉璃喷泉
+		Tooltip: "{{调试}}物品"
+	}
+
+	VitricLootBoxItem: {
+		DisplayName: 琉璃战利品箱物品
+		Tooltip: ""
+	}
+
+	VitricMediumCrystalItem: {
+		DisplayName: 中琉璃水晶
+		Tooltip: 此物品所处的栏位决定放置的类型
+	}
+
+	VitricOreFloatItem: {
+		DisplayName: 漂浮琉璃矿石水晶物品
+		Tooltip: ""
+	}
+
+	VitricOreItem: {
+		DisplayName: 琉璃矿石水晶物品
+		Tooltip: ""
+	}
+
+	VitricPylonItem: {
+		DisplayName: 琉璃晶塔
+		Tooltip: 你不应该拿到这个！
+	}
+
+	VitricRockItem: {
+		DisplayName: 琉璃岩
+		Tooltip: ""
+	}
+
+	VitricSandWallItem: {
+		DisplayName: 琉璃沙墙
+		Tooltip: ""
+	}
+
+	VitricSmallCrystalItem: {
+		DisplayName: 小琉璃水晶
+		Tooltip: 此物品所处的栏位决定放置的类型
+	}
+
+	VitricSpikeItem: {
+		DisplayName: 琉璃尖刺
+		Tooltip: 哎哟！
+	}
+
+	VitricBannerItem: {
+		DisplayName: 长飘动旗帜
+		Tooltip: ""
+	}
+
+	VitricBossBarrierItem: {
+		DisplayName: VitricBossBarrierItem
+		Tooltip: "{{调试}}物品"
+	}
+
+	GlassweaverBossBarrierItem: {
+		DisplayName: GlassweaverBossBarrierItem
+		Tooltip: "{{调试}}物品"
+	}
+
+	GestaltCellsBarrierItem: {
+		DisplayName: GestaltCellsBarrierItem
+		Tooltip: "{{调试}}物品"
+	}
+
+	VitricBathtub: {
+		DisplayName: 琉璃浴缸
+		Tooltip: ""
+	}
+
+	VitricBed: {
+		DisplayName: 琉璃床
+		Tooltip: ""
+	}
+
+	VitricBookcase: {
+		DisplayName: 琉璃书架
+		Tooltip: ""
+	}
+
+	VitricCandelabra: {
+		DisplayName: 琉璃大烛台
+		Tooltip: ""
+	}
+
+	VitricCandle: {
+		DisplayName: 琉璃蜡烛
+		Tooltip: ""
+	}
+
+	VitricChair: {
+		DisplayName: 琉璃椅
+		Tooltip: ""
+	}
+
+	VitricChandelier: {
+		DisplayName: 琉璃吊灯
+		Tooltip: ""
+	}
+
+	VitricClock: {
+		DisplayName: 琉璃时钟
+		Tooltip: ""
+	}
+
+	VitricDresser: {
+		DisplayName: 琉璃梳妆台
+		Tooltip: ""
+	}
+
+	VitricLamp: {
+		DisplayName: 琉璃台灯
+		Tooltip: ""
+	}
+
+	VitricLantern: {
+		DisplayName: 琉璃灯笼
+		Tooltip: ""
+	}
+
+	VitricPiano: {
+		DisplayName: 琉璃钢琴
+		Tooltip: ""
+	}
+
+	VitricSink: {
+		DisplayName: 琉璃水槽
+		Tooltip: ""
+	}
+
+	VitricSofa: {
+		DisplayName: 琉璃沙发
+		Tooltip: ""
+	}
+
+	VitricTable: {
+		DisplayName: 琉璃桌
+		Tooltip: ""
+	}
+
+	VitricWorkbench: {
+		DisplayName: 琉璃工作台
+		Tooltip: ""
+	}
+
+	VitricDoorClosed: {
+		DisplayName: 琉璃门
+		Tooltip: ""
+	}
+
+	CombatShrineBarrierItem: {
+		DisplayName: CombatShrineBarrierItem
+		Tooltip: "{{调试}}物品"
+	}
+
+	EvasionShrineBarrierItem: {
+		DisplayName: EvasionShrineBarrierItem
+		Tooltip: "{{调试}}物品"
+	}
+
+	GraymatterDeco1x4Item: {
+		DisplayName: 灰质神经（1x4）
+		Tooltip: ""
+	}
+
+	GraymatterDeco2x3Item: {
+		DisplayName: 灰质神经（2x3）
+		Tooltip: ""
+	}
+
+	GraymatterDeco2x2Item: {
+		DisplayName: 灰质神经（2x2）
+		Tooltip: ""
+	}
+
+	GraymatterDeco1x2Item: {
+		DisplayName: 灰质神经（1x2）
+		Tooltip: ""
+	}
+
+	GraymatterDeco3x3Item: {
+		DisplayName: 灰质神经（3x3）
+		Tooltip: ""
+	}
+
+	GraymatterDeco1x1Item: {
+		DisplayName: 灰质神经（1x1）
+		Tooltip: ""
+	}
+
+	TempleChairItem: {
+		DisplayName: 神庙椅
+		Tooltip: ""
+	}
+
+	TempleLargeVaseItem: {
+		DisplayName: 神庙大型花瓶
+		Tooltip: ""
+	}
+
+	TempleLargeVaseCrystalItem: {
+		DisplayName: 神庙大型水晶花瓶
+		Tooltip: ""
+	}
+
+	TempleWorkbenchItem: {
+		DisplayName: 神庙工作台
+		Tooltip: ""
+	}
+
+	TempleThroneItem: {
+		DisplayName: 神庙王座
+		Tooltip: ""
+	}
+
+	TempleFloorWeaponRackItem: {
+		DisplayName: 神庙地面武器架
+		Tooltip: ""
+	}
+
+	TempleTableItem: {
+		DisplayName: 神庙桌
+		Tooltip: ""
+	}
+
+	TempleTableCrystalItem: {
+		DisplayName: 神庙水晶桌
+		Tooltip: ""
+	}
+
+	TempleWeaponRack0Item: {
+		DisplayName: 神庙武器架A
+		Tooltip: ""
+	}
+
+	TempleWeaponRack1Item: {
+		DisplayName: 神庙武器架B
+		Tooltip: ""
+	}
+
+	TempleWeaponRack2Item: {
+		DisplayName: 神庙武器架C
+		Tooltip: ""
+	}
+
+	TempleWeaponRack3Item: {
+		DisplayName: 神庙武器架D
+		Tooltip: ""
+	}
+
+	TempleThingamajigItem: {
+		DisplayName: 神庙大型武器架
+		Tooltip: ""
+	}
+
+	TempleBrickItem: {
+		DisplayName: 古代砖块
+		Tooltip: ""
+	}
+
+	AuroracleRelicItem: {
+		DisplayName: 极光神谕圣物
+		Tooltip: ""
+	}
+
+	CeirosRelicItem: {
+		DisplayName: 塞洛斯圣物
+		Tooltip: ""
+	}
+
+	ThinkerRelicItem: {
+		DisplayName: 思想者圣物
+		Tooltip: ""
+	}
+
+	IceTempleShinglesItem: {
+		DisplayName: 极光神庙屋瓦
+		Tooltip: ""
+	}
+
+	IceTempleBricksItem: {
+		DisplayName: 寒石砖
+		Tooltip: ""
+	}
+
+	IceTempleCobblesItem: {
+		DisplayName: 寒石圆石
+		Tooltip: ""
+	}
+
+	IceTempleStuccoItem: {
+		DisplayName: 冰冻灰泥
+		Tooltip: ""
+	}
+
+	IceTempleStonesItem: {
+		DisplayName: 冰冻石块
+		Tooltip: ""
+	}
+
+	VitricBoss1Item: {
+		DisplayName: 音乐盒（塞洛斯 P1）
+		Tooltip: ""
+	}
+
+	VitricBoss2Item: {
+		DisplayName: 音乐盒（塞洛斯 P2）
+		Tooltip: ""
+	}
+
+	VitricPassiveItem: {
+		DisplayName: 音乐盒（琉璃沙漠）
+		Tooltip: ""
+	}
+
+	VitricTempleItem: {
+		DisplayName: 音乐盒（琉璃神庙）
+		Tooltip: ""
+	}
+
+	MinibossItem: {
+		DisplayName: 音乐盒（织璃者）
+		Tooltip: ""
+	}
+
+	AuroracleItem: {
+		DisplayName: 音乐盒（极光神谕）
+		Tooltip: ""
+	}
+
+	LeafOvergrowItem: {
+		DisplayName: 妖精树叶
+		Tooltip: ""
+	}
+
+	BrickOvergrowItem: {
+		DisplayName: 符文砖
+		Tooltip: ""
+	}
+
+	StoneOvergrowItem: {
+		DisplayName: 符文石
+		Tooltip: ""
+	}
+
+	SpringstoneItem: {
+		DisplayName: 泉石
+		Tooltip: ""
+	}
+
+	ShrineBrazierItem: {
+		DisplayName: 神秘火盆
+		Tooltip: ""
+	}
+
+	WitTileItem: {
+		DisplayName: 智慧之砖
+		Tooltip: ""
+	}
+
+	AncientSandstoneItem: {
+		DisplayName: 古代砂岩
+		Tooltip: ""
+	}
+
+	AncientSandstoneTileItem: {
+		DisplayName: 古代砂岩板
+		Tooltip: ""
+	}
+
+	VitricBrickItem: {
+		DisplayName: 琉璃砖
+		Tooltip: ""
+	}
+
+	VitricCactusItem: {
+		DisplayName: 水晶仙人掌
+		Tooltip: ""
+	}
+
+	VitricGlassItem: {
+		DisplayName: 琉璃玻璃
+		Tooltip: ""
+	}
+
+	VitricSandItem: {
+		DisplayName: 玻璃质沙
+		Tooltip: ""
+	}
+
+	VitricSoftSandItem: {
+		DisplayName: 柔软玻璃质沙
+		Tooltip: ""
+	}
+
+	VitricSandPlainItem: {
+		DisplayName: 柔软沙
+		Tooltip: ""
+	}
+
+	BlinkbrickItem: {
+		DisplayName: 闪移砖
+		Tooltip: ""
+	}
+
+	ReinforcedBlinkbrickItem: {
+		DisplayName: 强化闪移砖
+		Tooltip: ""
+	}
+
+	ChartGrateItem: {
+		DisplayName: 图纹栅格
+		Tooltip: ""
+	}
+
+	BrassPlateItem: {
+		DisplayName: 黄铜板
+		Tooltip: ""
+	}
+
+	SmoothBrassPlateItem: {
+		DisplayName: 光滑黄铜板
+		Tooltip: ""
+	}
+
+	RawOnyxItem: {
+		DisplayName: 原始缟玛瑙
+		Tooltip: ""
+	}
+
+	LockedOnyxItem: {
+		DisplayName: 上锁的缟玛瑙
+		Tooltip: ""
+	}
+
+	BaseBarrierDye: {
+		DisplayName: 基础屏障染料
+		Tooltip: ""
+	}
+
+	MirageBow: {
+		DisplayName: 幻景之弓
+		Tooltip: ""
+	}
+
+	ExampleCombatMountItem: {
+		DisplayName: 示例战斗坐骑物品
+		Tooltip: ""
+	}
+
+	MonkSpade: {
+		DisplayName: 僧侣铲
+		Tooltip: ""
+	}
+
+	RainbowCycleDye: {
+		DisplayName: 彩虹循环染料
+		Tooltip: ""
+	}
+
+	RainbowCycleDye2: {
+		DisplayName: 彩虹循环染料2
+		Tooltip: ""
+	}
+
+	FaeHover: {
+		DisplayName: 妖精悬浮
+		Tooltip: ""
+	}
+
+	GenericHover: {
+		DisplayName: 通用悬浮
+		Tooltip: ""
+	}
+
+	StarlightHover: {
+		DisplayName: 星光悬浮
+		Tooltip: ""
+	}
+
+	WindsHover: {
+		DisplayName: 禁风悬浮
+		Tooltip: ""
+	}
+
+	StaminaPickup: {
+		DisplayName: 星光拾取物
+		Tooltip: ""
+	}
+
+	ForestBerries: {
+		DisplayName: 森林浆果
+		Tooltip: ""
+	}
+
+	MaterialIndicatorIcon: {
+		DisplayName: 材料指示图标
+		Tooltip: ""
+	}
+
+	RedLaserPointer: {
+		DisplayName: 红色激光笔
+		Tooltip: ""
+	}
+
+	OrangeLaserPointer: {
+		DisplayName: 橙色激光笔
+		Tooltip: ""
+	}
+
+	YellowLaserPointer: {
+		DisplayName: 黄色激光笔
+		Tooltip: ""
+	}
+
+	GreenLaserPointer: {
+		DisplayName: 绿色激光笔
+		Tooltip: ""
+	}
+
+	BlueLaserPointer: {
+		DisplayName: 蓝色激光笔
+		Tooltip: ""
+	}
+
+	PurpleLaserPointer: {
+		DisplayName: 紫色激光笔
+		Tooltip: ""
+	}
+
+	WhiteLaserPointer: {
+		DisplayName: 白色激光笔
+		Tooltip: ""
+	}
+
+	PinkLaserPointer: {
+		DisplayName: 粉色激光笔
+		Tooltip: ""
+	}
+
+	UnstableCapacitor: {
+		DisplayName: 不稳定电容器
+		Tooltip:
+			'''
+			-5%魔法暴击率
+			用魔法武器暴击敌人时，消耗你的全部魔力引发闪电爆炸
+			爆炸造成的伤害随消耗的魔力提高
+			'''
+	}
+
+	UnstableCapacitator: {
+		DisplayName: 不稳定电容器
+		Tooltip:
+			'''
+			-5%魔法暴击率
+			用魔法武器暴击敌人时，消耗你的全部魔力引发闪电爆炸
+			爆炸造成的伤害随消耗的魔力提高
+			'''
+	}
+}
+
+Tiles: {
+	CauldronTile.MapEntry: 炼金坩埚
+	SeaglassRingTile.MapEntry: 海玻璃环
+	CookStation.MapEntry: 烹饪台
+	CrashPod.MapEntry: 坠毁舱体
+	BigSpike.MapEntry: 大尖刺
+	BreathingGrass.MapEntry: 呼吸草
+	EyeBoulder.MapEntry: 眼球巨石
+	GestaltAltar.MapEntry: 集合体祭坛
+	Tooth.MapEntry: 巨牙
+	AnkhChest.MapEntry: 安卡宝箱
+	DesertMonolith.MapEntry: 沙漠独石碑
+	DesertMonolithFlipped.MapEntry: 倒转沙漠独石碑
+	ShardCage.MapEntry: 晶片牢笼
+	TwistSwordTile.MapEntry: 扭曲巨剑
+	PinkSeaSalt.MapEntry: 粉海盐
+	TableSalt.MapEntry: 精盐
+	ChainVine.MapEntry: 链藤
+	CommonVegetables.MapEntry: 普通蔬菜
+	ForestBerryBush.MapEntry: 森林浆果丛
+	MonkSpear.MapEntry: 月牙铲
+	RiggedTree.MapEntry: 高大树木
+	RiggedTreeBase.MapEntry: 机关树桩
+	SlimeberryBush.MapEntry: 史莱姆莓丛
+	ThickTree.MapEntry: 高大树木
+	ThickTreeBase.MapEntry: 粗壮树桩
+	ThickTreeSapling.MapEntry: 高大树苗
+	TallAncientFruit.MapEntry: 古老果实
+	TallGoldenRice.MapEntry: 金色稻米
+	TallRice.MapEntry: 稻米
+	GreenhouseGlass.MapEntry: 温室玻璃
+	Bouncer.MapEntry: 弹跳垫
+	StaminaGem.MapEntry: 体力宝石
+	DisplayCase.MapEntry: 遗物陈列柜
+	DisplayCaseFriendly.MapEntry: 遗物陈列柜
+	PatreonPlaque.MapEntry: 赞助者铭牌
+	RatTent.MapEntry: 奇怪的帐篷
+	MoonstoneBar.MapEntry: 金属锭
+	MoonstoneMonolith.MapEntry: 月长石巨碑
+	MoonstoneOre.MapEntry: 月长石矿
+	JellyShroom.MapEntry: 果冻蘑菇
+	Lumishroom.MapEntry: 光菇
+	Vibeshroom.MapEntry: 共振菇
+	BlueTorchOvergrow.MapEntry: 蔓生蓝火把
+	OvergrowthLivingWoodTile.MapEntry: 蔓生活木
+	Rock2x2.MapEntry: 巨石（2x2）
+	SetpieceAltar.MapEntry: 布景祭坛
+	SkeletonBrickTile.MapEntry: 骸骨砖
+	TorchOvergrow.MapEntry: 蔓生火把
+	WindowSmall.MapEntry: 小窗
+	WispAltarL.MapEntry: 魂火祭坛（左）
+	WispAltarR.MapEntry: 魂火祭坛（右）
+	AuroraclePainting.MapEntry: 绘画
+	EggCodexPainting.MapEntry: 绘画
+	EndOfTimePainting.MapEntry: 绘画
+	RatKingPainting.MapEntry: 绘画
+	AuroraBrick.MapEntry: 极光砖
+	AuroraBrickDoor.MapEntry: 极光砖门
+	AuroraIce.MapEntry: 极光冰
+	AuroraPylon.MapEntry: 极光晶塔
+	DoorBombShooter.MapEntry: 门炸弹发射器
+	PermafrostIce.MapEntry: 永冻冰
+	Touchstone.MapEntry: 试金石
+	TouchstoneLootbox.MapEntry: 试金石补给箱
+	DreamingOnyx.MapEntry: 梦境缟玛瑙
+	ObservatoryDoodad.MapEntry: 观星台陈设
+	OracleGlass.MapEntry: 神谕玻璃
+	StarlightPylon.MapEntry: 星光晶塔
+	AuroracleTrophy.MapEntry: 奖杯
+	Auroracle.MapEntry: 音乐盒
+	CeirosTrophy.MapEntry: 奖杯
+	ThinkerTrophy.MapEntry: 奖杯
+	CombatShrine.MapEntry: 神秘神龛
+	EvasionShrine.MapEntry: 神秘神龛
+	HotspringFountain.MapEntry: 温泉泉眼
+	MagmiteShrine.MapEntry: 小家伙
+	WitShrine.MapEntry: 神秘神龛
+	DashBarrier.MapEntry: 冲刺屏障
+	JarTall.MapEntry: 耐力罐
+	ManabondTile.MapEntry: 魔力结界
+	TempleChestSimple.MapEntry: 神殿宝箱
+	TempleLootBubble.MapEntry: 神殿战利品泡
+	VerletBanner.MapEntry: 悬垂旌旗
+	DestructableGlass.MapEntry: 可破坏玻璃
+	ForgeActor.MapEntry: 锻炉机关
+	ForgeDoor.MapEntry: 熔炉之门
+	ForgeInnerDoor.MapEntry: 熔炉之门
+	RedBannerShort.MapEntry: 红色短旌旗
+	SandstoneDoor.MapEntry: 砂岩门
+	CrystalSlimeSpawner.MapEntry: 水晶史莱姆巢
+	DashableDoor.MapEntry: 可冲刺门
+	DoorGears.MapEntry: 齿轮门
+	DoorLasers.MapEntry: 激光门
+	DoorVertical.MapEntry: 竖直门
+	EntranceDoor.MapEntry: 琉璃神庙之门
+	DynamicGear.MapEntry: 动态齿轮
+	GearPuzzleOrigin.MapEntry: 齿轮谜题基座
+	ObjectiveGear.MapEntry: 目标齿轮
+	LightActor.MapEntry: 光源机关
+	EmptyHolder.MapEntry: 空置底座
+	Lens.MapEntry: 透镜
+	LightBlocker.MapEntry: 遮光块
+	LightGoal.MapEntry: 光靶
+	Reflector.MapEntry: 反光镜
+	LowWindBanner.MapEntry: 低风旌旗
+	MainForge.MapEntry: 琉璃熔炉之心
+	NPCSpawner.MapEntry: 生物生成机关
+	OldCeirosShrine.MapEntry: 塞洛斯旧神龛
+	SoundPuzzleDoor.MapEntry: 音律谜题门
+	TallWindow.MapEntry: 高窗
+	TallWindowCrystal.MapEntry: 水晶高窗
+	TallWindowLava.MapEntry: 熔岩高窗
+	TempleCandle.MapEntry: 蜡烛
+	TempleCandleCrystal.MapEntry: 蜡烛
+	TempleCeirosFountain.MapEntry: 喷泉
+	TempleWallCandle.MapEntry: 蜡烛
+	TutorialDoor1.MapEntry: 教学门一
+	TutorialDoor2.MapEntry: 教学门二
+	VitricPillarWall.MapEntry: 琉璃柱墙
+	VitricPillarWallCrystal.MapEntry: 琉璃柱墙（水晶）
+	VitricPillarWallLava.MapEntry: 琉璃柱墙（熔岩）
+	VitricPillarWallShort.MapEntry: 琉璃矮柱墙
+	WindsRoomActor.MapEntry: 风之厅机关
+	VitricBannerSmall.MapEntry: 琉璃小旌旗
+	VitricBanner.MapEntry: 琉璃旌旗
+	VitricBossAltar.MapEntry: 塞洛斯的祭坛
+	VitricBreakableVases.MapEntry: 陶罐
+	VitricDecor1x1.MapEntry: 琉璃装饰（1x1）
+	VitricDecor1x1Inverted.MapEntry: 琉璃装饰（倒置 1x1）
+	VitricDecor1x2.MapEntry: 琉璃装饰（1x2）
+	VitricDecor1x2Inverted.MapEntry: 琉璃装饰（倒置 1x2）
+	VitricDecor2x1.MapEntry: 琉璃装饰（2x1）
+	VitricDecor2x1Inverted.MapEntry: 琉璃装饰（倒置 2x1）
+	VitricDecor2x2.MapEntry: 琉璃装饰（2x2）
+	VitricDecor2x2Inverted.MapEntry: 琉璃装饰（倒置 2x2）
+	// VitricGiantCrystal.MapEntry: ""
+	// VitricLargeCrystal.MapEntry: ""
+	VitricLootBox.MapEntry: 琉璃补给箱
+	// VitricMediumCrystal.MapEntry: ""
+	VitricOre.MapEntry: 琉璃矿
+	VitricOreFloat.MapEntry: 琉璃矿
+	VitricPylon.MapEntry: 琉璃晶塔
+	VitricRoundCactus.MapEntry: 琉璃圆仙人掌
+	VitricSmallCactus.MapEntry: 琉璃小仙人掌
+	// VitricSmallCrystal.MapEntry: ""
+	VitricSpike.MapEntry: 琉璃尖刺
+	VitricBathtub.MapEntry: 琉璃浴缸
+	VitricBed.MapEntry: 琉璃床
+	VitricBookcase.MapEntry: 琉璃书柜
+	VitricCandelabra.MapEntry: 琉璃枝形烛台
+	VitricCandle.MapEntry: 琉璃蜡烛
+	VitricChair.MapEntry: 琉璃椅
+	VitricChandelier.MapEntry: 琉璃吊灯
+	VitricClock.MapEntry: 琉璃时钟
+	VitricDresser.MapEntry: 琉璃梳妆台
+	VitricLamp.MapEntry: 琉璃灯
+	VitricLantern.MapEntry: 琉璃提灯
+	VitricPiano.MapEntry: 琉璃钢琴
+	VitricSink.MapEntry: 琉璃水槽
+	VitricSofa.MapEntry: 琉璃沙发
+	VitricTable.MapEntry: 琉璃桌
+	VitricWorkbench.MapEntry: 琉璃工作台
+	VitricDoorClosed.MapEntry: 琉璃门（关闭）
+	VitricDoorOpen.MapEntry: 琉璃门（开启）
+	GraymatterDeco1x4.MapEntry: 灰质装饰（1x4）
+	GraymatterDeco2x3.MapEntry: 灰质装饰（2x3）
+	GraymatterDeco2x2.MapEntry: 灰质装饰（2x2）
+	GraymatterDeco1x2.MapEntry: 灰质装饰（1x2）
+	GraymatterDeco3x3.MapEntry: 灰质装饰（3x3）
+	GraymatterDeco1x1.MapEntry: 灰质装饰（1x1）
+	TempleChair.MapEntry: 椅子
+	TempleLargeVase.MapEntry: 大型花瓶
+	TempleLargeVaseCrystal.MapEntry: 大型花瓶
+	TempleWorkbench.MapEntry: 工作台
+	TempleThrone.MapEntry: 王座
+	TempleFloorWeaponRack.MapEntry: 武器架
+	TempleTable.MapEntry: 桌子
+	TempleTableCrystal.MapEntry: 桌子
+	TempleWeaponRack0.MapEntry: 武器架
+	TempleWeaponRack1.MapEntry: 武器架
+	TempleWeaponRack2.MapEntry: 武器架
+	TempleWeaponRack3.MapEntry: 武器架
+	TempleThingamajig.MapEntry: 武器架
+	TempleBrick.MapEntry: 神殿砖
+	IceTempleShingles.MapEntry: 冰神殿石瓦
+	IceTempleBricks.MapEntry: 冰神殿砖
+	IceTempleCobbles.MapEntry: 冰神殿圆石
+	IceTempleStucco.MapEntry: 冰神殿灰泥
+	IceTempleStones.MapEntry: 冰神殿石块
+	VitricBoss1.MapEntry: 音乐盒
+	VitricBoss2.MapEntry: 音乐盒
+	VitricPassive.MapEntry: 音乐盒
+	VitricTemple.MapEntry: 音乐盒
+	Miniboss.MapEntry: 音乐盒
+	LeafOvergrow.MapEntry: 蔓生树叶
+	BrickOvergrow.MapEntry: 蔓生砖
+	StoneOvergrow.MapEntry: 蔓生石
+	Springstone.MapEntry: 弹跳石
+	ShrineBrazier.MapEntry: 神龛火盆
+	WitTile.MapEntry: 智识砖
+	AncientSandstone.MapEntry: 远古砂岩
+	AncientSandstoneTile.MapEntry: 远古砂岩
+	VitricBrick.MapEntry: 琉璃砖
+	VitricCactus.MapEntry: 琉璃仙人掌
+	VitricGlass.MapEntry: 琉璃玻璃
+	VitricSand.MapEntry: 琉璃沙
+	VitricSoftSand.MapEntry: 琉璃软沙
+	VitricSandPlain.MapEntry: 琉璃沙地
+	Blinkbrick.MapEntry: 闪跃砖
+	ReinforcedBlinkbrick.MapEntry: 加固闪跃砖
+	ChartGrate.MapEntry: 航海格栅
+	BrassPlate.MapEntry: 黄铜板
+	SmoothBrassPlate.MapEntry: 光滑黄铜板
+	RawOnyx.MapEntry: 原初缟玛瑙
+	LockedOnyx.MapEntry: 封闭的缟玛瑙
+	VitricGiantCrystal.MapEntry: 琉璃巨型水晶
+	VitricLargeCrystal.MapEntry: 琉璃大型水晶
+	VitricMediumCrystal.MapEntry: 琉璃中型水晶
+	VitricSmallCrystal.MapEntry: 琉璃小型水晶
+}
+
+Projectiles: {
+	ArtifactItemProj.DisplayName: 神器
+	GlassBubble.DisplayName: 易爆气泡
+	GlassBubbleFragment.DisplayName: 玻璃碎片
+	GlassHammer.DisplayName: 编织之锤
+	GlassRaiseSpike.DisplayName: 凸起的玻璃构造
+	GlassSpear.DisplayName: 编织之锤
+	GlassSword.DisplayName: 玻璃剑
+	LavaLob.DisplayName: 炽热抛射物
+	Whirlwind.DisplayName: 旋转利刃
+	Whirl.DisplayName: 旋涡
+	InkBlob.DisplayName: 彩虹墨水
+	InkBlobGravity.DisplayName: 彩虹墨水
+	SpewBlob.DisplayName: 极光碎片
+	SqueezeTell.DisplayName: 触手警告
+	TentacleTell.DisplayName: 触手警告
+	TentacleTrail.DisplayName: 尾迹
+	BrainBolt.DisplayName: 脑波弹
+	HallucinationHazard.DisplayName: 残酷念头
+	VeinSpear.DisplayName: 血脉之矛
+	FinalLaser.DisplayName: 狂怒之火
+	GlassSpike.DisplayName: 玻璃尖刺
+	LavaDart.DisplayName: 岩浆弹
+	TelegraphedGlassSpike.DisplayName: 玻璃尖刺
+	MinigunTurret.DisplayName: 炮塔
+	PistolTurret.DisplayName: 炮塔
+	ShotgunTurret.DisplayName: 炮塔
+	BreachCannonSentry.DisplayName: 破障炮
+	ExplosiveFlare.DisplayName: 爆炸照明弹
+	FlareShrapnel.DisplayName: 爆炸弹片
+	OrbitalStrike.DisplayName: 轨道打击
+	OrbitalStrikeRing.DisplayName: 轨道打击
+	ScrappodProjectile.DisplayName: 废料荚
+	ScrappodScrapnel.DisplayName: 废料弹片
+	ScrapshotShrapnel.DisplayName: 爆炸弹片
+	SpotterDrone.DisplayName: 破障无人机
+	SupplyBeaconProj.DisplayName: 补给信标
+	ArchaeologistsWhip_Whip.DisplayName: 考古学家的长鞭
+	AztecDeathSaxophoneHoldout.DisplayName: 阿兹特克死亡萨克斯
+	PerfectlyGenericPet.DisplayName: 完全普通的物体
+	SandscriptBook.DisplayName: 沙之铭文
+	CloudstrikeShot.DisplayName: 雷电冲击
+	SkullBomb.DisplayName: 骷髅炸弹
+	SkullBusterBullet.DisplayName: 子弹
+	SkullBusterProj.DisplayName: 破颅者
+	SkullBusterReload.DisplayName: 破颅者
+	SkullbusterSkull.DisplayName: 骷髅爆弹
+	ThousandthDegreeProjectile.DisplayName: 千分之一度
+	ThousandthDegreeProjectileFired.DisplayName: 火焰轮
+	FeralWolfMountBite.DisplayName: 碎裂之颚
+	SlimePrinceMinion.DisplayName: 史莱姆王子
+	AmethystShard.DisplayName: 紫晶碎片
+	RubyDagger.DisplayName: 红宝石匕首
+	SparklingBulletProj.DisplayName: 闪耀子弹
+	TopazShard.DisplayName: 黄玉碎片
+	TopazShield.DisplayName: 黄玉护盾
+	TopazShieldFade.DisplayName: 黄玉护盾
+	BloodAmuletBolt.DisplayName: 食尸鬼
+	BloodBolt.DisplayName: 鲜血弹
+	BloodBolterExplosion.DisplayName: 鲜血弹枪
+	BloodBolterHeldProj.DisplayName: 鲜血弹枪
+	FleshApparation.DisplayName: 血肉幻影
+	GluttonyGhoul.DisplayName: 食尸鬼
+	GluttonyHandle.DisplayName: 暴食
+	GravediggerSlam.DisplayName: 掘墓者
+	GravediggerSwing.DisplayName: 掘墓者
+	RadculasRapierSwungBlade.DisplayName: 拉德库拉斯细剑
+	RadculasRapierTeleport.DisplayName: 拉德库拉斯细剑
+	EchochainWhipAltProjectile.DisplayName: 回声链光环
+	EchochainWhipAltProjectileChain.DisplayName: 回声链
+	EchochainWhipProjectile.DisplayName: 回声链
+	HauntedDaggerProjectile.DisplayName: 缠魂匕首
+	PoltergeistMinion.DisplayName: 缠魂武器
+	TaintedGreataxeProjectile.DisplayName: 空灵巨斧
+	CopperObol.DisplayName: 奥波勒斯币
+	GoldObol.DisplayName: 奥波勒斯币
+	ObolImpact.DisplayName: 奥波勒斯之星
+	PlatinumObol.DisplayName: 奥波勒斯币
+	SilverObol.DisplayName: 奥波勒斯币
+	ManEaterPotMinion.DisplayName: 驯服的食人花
+	SlitherringWhip.DisplayName: 蜿蜒之鞭
+	GrayGooProj.DisplayName: 灰蛊
+	ThunderBeadsProj.DisplayName: 雷珠
+	ThunderbussShot.DisplayName: 雷电冲击
+	AquaticBolt.DisplayName: 水矢
+	DruidThorn.DisplayName: 附魔荆棘
+	Fireball.DisplayName: 火球
+	MagicBolt.DisplayName: 魔法弹
+	Shock.DisplayName: 电击弹
+	BalloonGunBalloon.DisplayName: 气球
+	BizarreIce.DisplayName: 怪异药水
+	BizarrePotionProj.DisplayName: 怪异药水
+	BladesawSwungBlade.DisplayName: 刃锯
+	CoachGunBomb.DisplayName: 炸药
+	CoachGunEmber.DisplayName: 余烬
+	CoachGunMuzzleFlash.DisplayName: 枪口闪光
+	CoachGunRing.DisplayName: 马车炸弹
+	CoilStaticShock.DisplayName: 静电冲击
+	CopperCoilWhip.DisplayName: 铜线圈
+	DiceProj.DisplayName: 骰子
+	DiscordantBolt.DisplayName: 不和谐之弹
+	DualCrossHeld.DisplayName: 双重十字
+	EarthdusterAshShot.DisplayName: 泥土射击
+	EarthdusterCrimsandShot.DisplayName: 泥土射击
+	EarthdusterDirtShot.DisplayName: 泥土射击
+	EarthdusterEbonsandShot.DisplayName: 泥土射击
+	EarthdusterHoldout.DisplayName: 尘掸
+	EarthdusterMudShot.DisplayName: 泥土射击
+	EarthdusterPearlsandShot.DisplayName: 泥土射击
+	EarthdusterSandShot.DisplayName: 泥土射击
+	EarthdusterSiltShot.DisplayName: 泥土射击
+	EarthdusterSlushShot.DisplayName: 泥土射击
+	EarthdusterVitricSandShot.DisplayName: 泥土射击
+	ElectroArrowProjectile.DisplayName: 雷电箭
+	EnchantedWateringCanProj.DisplayName: 附魔洒水壶
+	FiletSlash.DisplayName: 挥砍
+	FryingPanBonk.DisplayName: 平底锅
+	FryingPanProj.DisplayName: 平底锅
+	GeodeBowExplosion.DisplayName: 晶洞爆炸
+	GeodeBowGrowth.DisplayName: 晶洞生长
+	GeodeBowProj.DisplayName: 晶洞弓
+	GeodeBowShrapnel.DisplayName: 晶洞弹片
+	GraveBusterHeld.DisplayName: 墓碑吞噬者
+	GraveSlash.DisplayName: 挥砍
+	GunchuckProj.DisplayName: 血红剥皮者
+	HeartStatueSentry.DisplayName: 心脏雕像？
+	ImpactSMGExplosion.DisplayName: 爆炸
+	ImpactSMGHoldout.DisplayName: 冲击冲锋枪
+	ImpactSMGShot.DisplayName: 冲击冲锋枪射击
+	MagmaGunPhantomProj.DisplayName: 岩浆团
+	SlingHeldProjectile.DisplayName: 投石索
+	SlingMushroomProjectile.DisplayName: 蘑菇
+	SlingSeedProjectile.DisplayName: 种子
+	SlingStoneProjectile.DisplayName: 石头
+	SoilgunAshClump.DisplayName: 泥土
+	SoilgunAshSoil.DisplayName: 泥土
+	SoilgunCrimsandClump.DisplayName: 泥土
+	SoilgunCrimsandSoil.DisplayName: 泥土
+	SoilgunDirtClump.DisplayName: 泥土
+	SoilgunDirtSoil.DisplayName: 泥土
+	SoilgunEbonsandClump.DisplayName: 泥土
+	SoilgunEbonsandSoil.DisplayName: 泥土
+	SoilgunHoldout.DisplayName: 泥土枪
+	SoilgunMudClump.DisplayName: 泥土
+	SoilgunMudSoil.DisplayName: 泥土
+	SoilgunPearlsandClump.DisplayName: 泥土
+	SoilgunPearlsandSoil.DisplayName: 泥土
+	SoilgunSandClump.DisplayName: 泥土
+	SoilgunSandExplosion.DisplayName: 沙子
+	SoilgunSandSoil.DisplayName: 泥土
+	SoilgunSiltClump.DisplayName: 泥土
+	SoilgunSiltSoil.DisplayName: 泥土
+	SoilgunSlushClump.DisplayName: 泥土
+	SoilgunSlushSoil.DisplayName: 泥土
+	SoilgunVitricSandClump.DisplayName: 泥土
+	SoilgunVitricSandSoil.DisplayName: 泥土
+	ThrusterEmber.DisplayName: 推进器
+	TinCoilWhip.DisplayName: 锡线圈
+	CrescentOrb.DisplayName: 月之宝珠
+	CrescentQuarterstaffProj.DisplayName: 新月长杖
+	DianeCrescant.DisplayName: 新月
+	MoonfuryProj.DisplayName: 月怒尖刺
+	MoonfuryRing.DisplayName: 轨道打击
+	MoonstoneArrowProj.DisplayName: 月光箭
+	MoonstoneArrowRing.DisplayName: 轨道打击
+	MoonstoneHamaxeHoldout.DisplayName: 月长石锤斧
+	MoonstoneHamaxeRing.DisplayName: 爆炸
+	ShakerBall.DisplayName: 震荡球
+	PaleKnight.DisplayName: 苍白骑士
+	PalestoneDummy.DisplayName: 苍白斩
+	PalestoneSlash.DisplayName: 苍白斩
+	AuroraBellProj.DisplayName: 极光铃
+	AuroraBellRing.DisplayName: 极光铃
+	AuroraBellRingSmall.DisplayName: 极光铃
+	AuroracleInkBullet.DisplayName: 极光神谕墨水
+	AuroraThroneMountWhip.DisplayName: 触手
+	OctogunTentapistol.DisplayName: 触手手枪
+	OverflowingUrnProj.DisplayName: 满溢之瓮
+	TentacleHookProj.DisplayName: 触手钩
+	StarwoodBoomerangProjectile.DisplayName: 星木回旋镖
+	StarwoodScepterSummonEmpowered.DisplayName: 强能之星
+	StarwoodScepterSummonSplit.DisplayName: 分裂之星
+	StarwoodSlingshotFragment.DisplayName: 星辰碎片
+	StarwoodSlingshotStar.DisplayName: 流星
+	StarwoodStaffFallingStar.DisplayName: 坠落之星
+	StarwoodStaffProjectile.DisplayName: 星辰射击
+	BuzzsawBlood1.DisplayName: 锯轮
+	BuzzsawProj.DisplayName: 蒸汽锯
+	BuzzsawProj2.DisplayName: 锯轮
+	CogAmmoProjectile.DisplayName: 嵌齿
+	CogwheelHitbox.DisplayName: 齿轮
+	JetwelderCrawler.DisplayName: 爬行者
+	JetwelderFinal.DisplayName: 轰炸者
+	JetwelderFinalMissle.DisplayName: 火箭
+	JetwelderFlame.DisplayName: 喷焊枪
+	JetwelderGatler.DisplayName: 加特林
+	JetwelderJumper.DisplayName: 跳弹
+	JetwelderJumperExplosion.DisplayName: 火箭
+	JetwelderJumperMissle.DisplayName: 手榴弹
+	JetwelderSelector.DisplayName: 喷焊枪
+	PhantomBuzzsaw.DisplayName: 锯轮
+	RebarProj.DisplayName: 钢筋
+	RuneStaffHoldout.DisplayName: 光辉法杖
+	RuneStaffHoldoutFlash.DisplayName: 光辉法杖
+	RuneStaffProjectile.DisplayName: 光辉之星
+	TempleSpearLaser.DisplayName: 光芒之尖
+	TempleSpearProjectile.DisplayName: 光芒之尖
+	ArrowMagma.DisplayName: 岩浆箭
+	CoachGunUpgradeBomb.DisplayName: 水晶炸弹
+	CoachGunUpgradeShards.DisplayName: 水晶碎片
+	FacetProjectile.DisplayName: 晶面
+	GlassShard.DisplayName: 玻璃尖刺
+	IgnitionGauntletCharge.DisplayName: 点燃拳套
+	IgnitionGauntletCone.DisplayName: 点燃拳套
+	IgnitionGauntletLaunch.DisplayName: 点燃拳套
+	IgnitionGauntletsImpactRing.DisplayName: 点燃拳套
+	IgnitionPunch.DisplayName: 点燃拳套
+	IgnitionPunchPhantom.DisplayName: 点燃拳套
+	LatticeProjectile.DisplayName: 晶格
+	MagmaArrowProj.DisplayName: 岩浆箭
+	MagmiteVacpackHoldout.DisplayName: 岩浆虫吸尘背包
+	MagmiteVacpackProjectile.DisplayName: 弹跳岩浆虫
+	NeedlerEmber.DisplayName: 针刺
+	NeedlerExplosion.DisplayName: 地狱火爆炸
+	NeedlerHoldout.DisplayName: 针刺枪
+	NeedlerProj.DisplayName: 针刺
+	PhoenixStormMinion.DisplayName: 凤凰
+	RecursiveFocusLaser.DisplayName: 炼狱激光
+	RecursiveFocusProjectile.DisplayName: 炼狱水晶
+	VitricArmorProjectile.DisplayName: 附魔玻璃
+	VitricArmorProjectileIdle.DisplayName: 附魔玻璃
+	VitricBookProjectile.DisplayName: 琉璃法典 1
+	VitricBookProjectiletileCheck.DisplayName: 琉璃法典 2
+	VitricBookSpikeTrap.DisplayName: 琉璃尖刺陷阱
+	VitricBulletCrystalExplosion.DisplayName: 爆炸
+	VitricBulletCrystalProjectile.DisplayName: 琉璃水晶
+	VitricBulletProjectile.DisplayName: 琉璃子弹
+	VitricSwordProjectile.DisplayName: 附魔玻璃
+	GestaltMortar.DisplayName: 思维迫击炮
+	EnemyMagnetShot.DisplayName: 雷电冲击
+	AngryCrescentDeathProjectile.DisplayName: 新月碎片
+	DreambeastProj.DisplayName: 梦境碎片
+	DreambeastProjHome.DisplayName: 梦境精华
+	DreamprismSlam.DisplayName: 猛击
+	SnoobelCollider.DisplayName: 嗅鼻兽
+	FirebugMagma.DisplayName: 熔融玻璃
+	ConstructRing.DisplayName: 爆炸
+	PelterConstructArrow.DisplayName: 玻璃箭
+	PelterConstructArrowLarge.DisplayName: 玻璃箭
+	KettleMortar.DisplayName: 岩浆弹
+	SnakeSpit.DisplayName: 熔融玻璃
+	PinkSeaSaltProjectile.DisplayName: 海盐
+	TableSaltProjectile.DisplayName: 食盐
+	Dart.DisplayName: 诅咒飞镖
+	SawbladeSmall.DisplayName: 诅咒锯片
+	Spear.DisplayName: 诅咒长矛
+	GatheringWindsWhirl.DisplayName: 聚风旋涡
+	HintText.DisplayName: 提示文本
+	WellspringProjectile.DisplayName: 涌泉弹幕
+	BurningGround.DisplayName: 燃烧地面
+	GlassJavelin.DisplayName: 玻璃标枪
+	GlassweaverDoor.DisplayName: 织璃者之门
+	Glint.DisplayName: 闪光
+	AuroraWaterSplash.DisplayName: 极光水花
+	DoorBomb.DisplayName: 门炸弹
+	Laser.DisplayName: 激光
+	FakeMindMine.DisplayName: 假心智地雷
+	ThinkerMindMine.DisplayName: 思想者心智地雷
+	CrystalWave.DisplayName: 水晶波
+	FireCone.DisplayName: 火焰锥
+	FireRingHostile.DisplayName: 敌方火焰环
+	FireRing.DisplayName: 火焰环
+	GlassVolley.DisplayName: 玻璃弹雨
+	GlassVolleyShard.DisplayName: 玻璃弹雨碎片
+	SpikeMine.DisplayName: 尖刺地雷
+	VitricBomb.DisplayName: 琉璃炸弹
+	ScrapshotHook.DisplayName: 废料钩爪
+	AztecDeathSaxophoneSoundwave.DisplayName: 阿兹特克死亡萨克斯音波
+	BearPokerEndlessProjectile.DisplayName: 戳熊棒无限弹幕
+	BearPokerProjectile.DisplayName: 戳熊棒弹幕
+	GraySlash.DisplayName: 灰色斩击
+	LobotomizerFastProjectile.DisplayName: 切脑者快速弹幕
+	LobotomizerHallucination.DisplayName: 切脑者幻觉
+	LobotomizerProjectile.DisplayName: 切脑者弹幕
+	MindCursherProjectile.DisplayName: 思维粉碎者弹幕
+	MirageBowClone.DisplayName: 幻影弓分身
+	MirageBowHeld.DisplayName: 幻影弓持握弹幕
+	MyelinSlash.DisplayName: 髓鞘斩击
+	PsychosisAura.DisplayName: 精神错乱光环
+	SandSlash.DisplayName: 沙之斩击
+	TwistSwordProjectile.DisplayName: 扭曲巨剑弹幕
+	Acorn.DisplayName: 橡子
+	HeavyFlailCrack.DisplayName: 重型连枷爆裂
+	HeavyFlailProjectile.DisplayName: 重型连枷弹幕
+	MonkSpadeProjectile.DisplayName: 月牙铲弹幕
+	SlimeThorn.DisplayName: 史莱姆荆棘
+	GeoAmethystProj.DisplayName: 晶洞紫晶弹幕
+	GeoDiamondProj.DisplayName: 晶洞钻石弹幕
+	GeoEmeraldProj.DisplayName: 晶洞翡翠弹幕
+	GeoRubyProj.DisplayName: 晶洞红宝石弹幕
+	GeoSapphireProj.DisplayName: 晶洞蓝宝石弹幕
+	GeoTopazProj.DisplayName: 晶洞黄玉弹幕
+	SpiritSealProjectile.DisplayName: 灵魂封印弹幕
+	BurnTrail.DisplayName: 燃烧尾迹
+	GlowingObsidianSlash.DisplayName: 发光黑曜石斩击
+	GlowingObsidianSpike.DisplayName: 发光黑曜石尖刺
+	InfernalHarvestFree.DisplayName: 炼狱收割·免费
+	InfernalHarvestPaid.DisplayName: 炼狱收割·付费
+	ThunderbussBall.DisplayName: 雷铳弹丸
+	PlasmaCutterDrone.DisplayName: 等离子切割无人机
+	ViewFinderLaser.DisplayName: 取景器激光
+	ViewFinderProjectile.DisplayName: 取景器弹幕
+	ViewFinderRightProjectile.DisplayName: 取景器右侧弹幕
+	AxeBookProjectile.DisplayName: 斧之法典弹幕
+	BizarreLightning.DisplayName: 怪异闪电
+	BizarreLightningOrb.DisplayName: 怪异闪电球
+	BizarrePotionPoisonCloud.DisplayName: 怪异药水毒云
+	FryingPanThrownProj.DisplayName: 投掷平底锅弹幕
+	GuillotineVFX.DisplayName: 断头台特效
+	HolyAmuletOrb.DisplayName: 圣洁护符宝珠
+	SorcerwrenchProjectile.DisplayName: 巫师扳手弹幕
+	SpearBookProjectile.DisplayName: 矛之法典弹幕
+	SwordBookParry.DisplayName: 剑之法典招架
+	SwordBookProjectile.DisplayName: 剑之法典弹幕
+	TalismansProjectile.DisplayName: 护符弹幕
+	ThrownAxeProjectile.DisplayName: 投掷斧弹幕
+	UltrapillBlood.DisplayName: 超级药丸之血
+	DatsuzeiProjectile.DisplayName: Datsuzei弹幕
+	StarGlaive.DisplayName: 星辰战刃
+	StarShuriken.DisplayName: 星形手里剑
+	AuroraThroneMountMinion.DisplayName: 极光王座坐骑仆从
+	FrostballProjectile.DisplayName: 冰霜球弹幕
+	FrostExplosion.DisplayName: 冰霜爆炸
+	TentalanceProjectile.DisplayName: 触手长枪弹幕
+	FrostFlailCrack.DisplayName: 冰霜连枷爆裂
+	FrostFlailProjectile.DisplayName: 冰霜连枷弹幕
+	FrostFlailShard.DisplayName: 冰霜连枷碎片
+	StarwoodSlingshotProj.DisplayName: 星木弹弓弹幕
+	TemplePickProjectile.DisplayName: 神庙镐弹幕
+	TempleSpearLight.DisplayName: 神庙长矛之光
+	LaserPointerProjectile.DisplayName: 激光笔弹幕
+	CoachGunUpgradeExplosion.DisplayName: 马车枪升级爆炸
+	MagmaBottleBurn.DisplayName: 岩浆瓶灼烧
+	MagmiteBombProjectile.DisplayName: 岩浆虫炸弹弹幕
+	MagmiteBottleProjectile.DisplayName: 岩浆虫瓶弹幕
+	RefractiveBladeLaser.DisplayName: 折射之刃激光
+	RefractiveBladeProj.DisplayName: 折射之刃弹幕
+	VitricBowProjectile.DisplayName: 琉璃弓弹幕
+	VitricBowShard.DisplayName: 琉璃弓碎片
+	FirePillar.DisplayName: 火柱
+	BossRushOrbGoreProjectile.DisplayName: Boss Rush 球体残骸弹幕
+	ConstructSpawner.DisplayName: 构装体生成器
+	GauntletSpawner.DisplayName: 拳套生成器
+	SpawnEgg.DisplayName: 生成蛋
+	ThoughtPoliceProjectile.DisplayName: 思想犯罪
+	UnstableCapacitatorExplosion.DisplayName: 雷电爆炸
+	UnstableCapacitatorBolt.DisplayName: 雷电爆炸
+	UnstableCapacitatorIcon.DisplayName: 图标
+}
+
+Biomes: {
+	BossRushBiome: {
+		DisplayName: Boss连战
+		TownNPCDialogueName: Boss连战生物群系
+	}
+
+	GestaltCellArena: {
+		DisplayName: 格式塔细胞竞技场
+		TownNPCDialogueName: 格式塔细胞竞技场生物群系
+	}
+
+	GraymatterBiome: {
+		DisplayName: 灰质生物群系
+		TownNPCDialogueName: 灰质生物群系
+	}
+
+	HotspringBiome: {
+		DisplayName: 温泉
+		TownNPCDialogueName: 温泉生物群系
+	}
+
+	MoonstoneBiome: {
+		DisplayName: 月光石
+		TownNPCDialogueName: 月光石生物群系
+	}
+
+	ObservatoryBiome: {
+		DisplayName: 观星台生物群系
+		TownNPCDialogueName: 观星台生物群系
+	}
+
+	OvergrowBiome: {
+		DisplayName: "[PH]过度生长"
+		TownNPCDialogueName: 过度生长生物群系
+	}
+
+	PermafrostTempleBiome: {
+		DisplayName: 极光神谕神殿
+		TownNPCDialogueName: 永冻神殿生物群系
+	}
+
+	VitricDesertBiome: {
+		DisplayName: 琉璃沙漠
+		TownNPCDialogueName: 琉璃沙漠生物群系
+	}
+
+	VitricTempleBiome: {
+		DisplayName: 琉璃锻炉
+		TownNPCDialogueName: 琉璃神殿生物群系
+	}
+
+	CombatShrineBiome: {
+		DisplayName: 战斗圣所生物群系
+		TownNPCDialogueName: 战斗圣所生物群系
+	}
+
+	EvasionShrineBiome: {
+		DisplayName: 闪避圣所生物群系
+		TownNPCDialogueName: 闪避圣所生物群系
+	}
+}
+
+NPCs: {
+	Glassweaver.DisplayName: 织璃者
+	GlassweaverFriendly.DisplayName: 织璃者
+	ArenaActor.DisplayName: ""
+	EscapePlatform.DisplayName: ""
+	GoldPlatform.DisplayName: ""
+	IcePlatform.DisplayName: ""
+	IcePlatformSmall.DisplayName: ""
+	SquidBoss.DisplayName: 极光神谕
+	BrainPlatform.DisplayName: ""
+	HallucinationBlock.DisplayName: ""
+	HorrifyingVisage.DisplayName: 可怖面容
+	WeakPoint.DisplayName: 联结者
+	ArenaBottom.DisplayName: ""
+	VitricBackdropLeft.DisplayName: ""
+	VitricBackdropRight.DisplayName: ""
+	VitricBoss.DisplayName: 塞洛斯
+	VitricBossCrystal.DisplayName: 共鸣水晶
+	VitricBossPlatformDown.DisplayName: ""
+	VitricBossPlatformDownSmall.DisplayName: ""
+	VitricBossPlatformUp.DisplayName: ""
+	VitricBossPlatformUpSmall.DisplayName: ""
+	TestCollider.DisplayName: ""
+	BossRushOrb.DisplayName: ???
+	SoulNibbler.DisplayName: 啮魂者
+	Depressor.DisplayName: 压制者
+	GestaltCell.DisplayName: 格式塔细胞
+	NeuronChomper.DisplayName: 神经吞噬者
+	CrescentCaster.DisplayName: 新月施法者
+	Blover.DisplayName: 吹叶草
+	TreeBat.DisplayName: 树蝠
+	Warbanner.DisplayName: 闹鬼战旗
+	Fogbinder.DisplayName: 缚雾者
+	LootWraith.DisplayName: 掠夺怨灵
+	AngryCrescent.DisplayName: 愤怒新月
+	Dreamprism.DisplayName: 梦棱镜
+	Crusher.DisplayName: 捣碎者
+	Snoobel.DisplayName: 嗅鼻兽
+	SwordEnemy.DisplayName: 裂空者
+	Alican.DisplayName: 阿利肯
+	GloomSlime.DisplayName: 幽暗史莱姆
+	BoomBug.DisplayName: 火甲虫
+	CoolmiteLarge.DisplayName: 巨凉螨
+	CoolmitePassive.DisplayName: 凉螨
+	CoolmiteSmol.DisplayName: 微凉螨
+	CrystalPopper.DisplayName: 沙蝠
+	CrystalSlime.DisplayName: 水晶史莱姆
+	DesertWisp.DisplayName: 荒漠鬼火
+	FlyingGruntConstruct.DisplayName: 飞行步兵构装体
+	FlyingPelterConstruct.DisplayName: 飞行投掷构装体
+	GruntConstruct.DisplayName: 步兵构装体
+	JuggernautConstruct.DisplayName: 重装构装体
+	PelterConstruct.DisplayName: 投掷构装体
+	ShieldConstruct.DisplayName: 持盾构装体
+	SupporterConstruct.DisplayName: 辅助构装体
+	KettleCreature.DisplayName: 岩浆臼兽
+	LesserFirebug.DisplayName: 次级火甲虫
+	MagmiteLarge.DisplayName: 煌岩螨
+	MagmitePassive.DisplayName: 熔岩螨
+	MagmiteSmol.DisplayName: 微熔岩螨
+	Snake.DisplayName: 沙蝰
+	BerrySlime.DisplayName: 史莱莓
+	TouchstoneWisp.DisplayName: 极光之灵
+	ArenaBlocker.DisplayName: 竞技场阻挡块
+	Auroraborn.DisplayName: 极光裔
+	Auroraling.DisplayName: 极光幼灵
+	Tentacle.DisplayName: 触手
+	TentacleHurtbox.DisplayName: 触手判定框
+	CutsceneFakeThinker.DisplayName: 过场假想者
+	DeadBrain.DisplayName: 死亡之脑
+	Neurysm.DisplayName: 神经瘤
+	TheThinker.DisplayName: 思想者
+	HellLavaActor.DisplayName: 地狱熔岩载体
+	StarlightWaterActor.DisplayName: 星光水体载体
+	GravityOrbTest.DisplayName: 重力球测试
+	BossRushGoal.DisplayName: Boss连战目标
+	Dweller.DisplayName: 栖居者
+	Stalker.DisplayName: 潜行者
+	Revenant.DisplayName: 亡魂
+	ClearSlime.DisplayName: 透明史莱姆
+	Dreambeast.DisplayName: 梦兽
+	WaterCube.DisplayName: 水方块
+	DesertWisp2.DisplayName: 荒漠鬼火2
+	Grossquito.DisplayName: 恶蚊
+	GrossquitoElite.DisplayName: 深思恶蚊
+}
+
+Buffs: {
+	GlassweaverDot: {
+		DisplayName: 焚化
+		Description: 正在极速燃烧！
+	}
+
+	CoughDropsBuff: {
+		DisplayName: 止咳糖
+		Description: 你的速度和伤害获得提升
+	}
+
+	CrimsonHallucination: {
+		DisplayName: 幻觉中
+		Description: 这些都是真实的吗？
+	}
+
+	Dreamwarp: {
+		DisplayName: 梦境扭曲
+		Description: 你正在陷入疯狂！
+	}
+
+	FerrofluidDraftBuff: {
+		DisplayName: 磁流体气流
+		Description: 附近的物品正被吸向你
+	}
+
+	FoodBuff: {
+		DisplayName: 营养充沛
+		Description:
+			'''
+			食用丰盛的食物，获得：
+
+			'''
+	}
+
+	ForestTonic: {
+		DisplayName: 森林补剂
+		Description:
+			'''
+			免疫中毒
+			缓慢回复生命
+			'''
+	}
+
+	HotspringHeal: {
+		DisplayName: 清爽浸泡
+		Description: 温泉滋养着你的身体与心灵
+	}
+
+	Illuminant: {
+		DisplayName: 发光体
+		Description: 你正散发着明亮的光芒！
+	}
+
+	MossRegen: {
+		DisplayName: 愈合苔藓
+		Description: +10生命再生
+	}
+
+	Neurosis: {
+		DisplayName: 神经症
+		Description: 造成伤害降低2%
+	}
+
+	Overcharge: {
+		DisplayName: 过载
+		Description: 防御降低75%
+	}
+
+	PrismaticDrown: {
+		DisplayName: 棱彩溺没
+		Description: 你正在棱彩之水中溺水！
+	}
+
+	ProtectiveShard: {
+		DisplayName: 守护碎片
+		Description: 受到伤害降低25%
+	}
+
+	Psychosis: {
+		DisplayName: 精神失常
+		Description: 每秒造成4点伤害，并使易伤提升1%
+	}
+
+	PsychosisImbuementBuff: {
+		DisplayName: 武器灌注：精神失常
+		Description: 所有攻击都会给敌人附加精神失常减益层数
+	}
+
+	Rage: {
+		DisplayName: 狂怒
+		Description: 伤害提升，击退大幅提升
+	}
+
+	Slimed: {
+		DisplayName: 黏液糊身
+		Description: 呸！
+	}
+
+	Squash: {
+		DisplayName: 压扁了
+		Description: 你现在扁成一片了。
+	}
+
+	StaticShock: {
+		DisplayName: 静电冲击
+		Description: 防御降低4
+	}
+
+	GrayGooSummonBuff: {
+		DisplayName: 灰蛊
+		Description: 纳米机器，儿子！
+	}
+
+	HauntedDaggerSummonBuff: {
+		DisplayName: 闹鬼飞刀
+		Description: 千刀万剐
+	}
+
+	PalestoneSummonBuff: {
+		DisplayName: 苍白骑士
+		Description: 无论代价有多大。
+	}
+
+	StarwoodSummonBuff: {
+		DisplayName: 星木仆从
+		Description: 有灵性的星辰将守护你！
+	}
+
+	SupplyBeaconDamage: {
+		DisplayName: 补给伤害
+		Description: 伤害提升20%
+	}
+
+	SupplyBeaconDefense: {
+		DisplayName: 补给防御
+		Description: 防御提升15
+	}
+
+	SupplyBeaconHeal: {
+		DisplayName: 补给治疗
+		Description: 生命和魔力再生提升10
+	}
+
+	ArchaeologistsBuff: {
+		DisplayName: 宝藏增益
+		Description: 你的仆从造成更多接触伤害
+	}
+
+	PerfectlyGenericPetBuff: {
+		DisplayName: 平平无奇的宠物
+		Description: 由磨料构成
+	}
+
+	WolfBleeding: {
+		DisplayName: 獠牙重创
+		Description: 每秒造成10点伤害
+	}
+
+	FleshApparationBuff: {
+		DisplayName: 血肉幻影
+		Description: 你的一块血肉正跟着你！
+	}
+
+	RadculasRapierBleed: {
+		DisplayName: 吸血性流血
+		Description: 每秒造成1点伤害
+	}
+
+	RadculasRapierCooldown: {
+		DisplayName: 拉德库拉的传送冷却
+		Description: 细剑的能量似乎衰竭了
+	}
+
+	ShovelQuickFall: {
+		DisplayName: 快速下坠
+		Description: 你正猛烈砸落！
+	}
+
+	ShovelSlowFall: {
+		DisplayName: 缓慢下落
+		Description: 下落速度降低
+	}
+
+	SoulSuck: {
+		DisplayName: 汲魂
+		Description: 你正在被吸走
+	}
+
+	SpiritSealBuff: {
+		DisplayName: 灵魂封印
+		Description: ""
+	}
+
+	SpiritSealDamageShare: {
+		DisplayName: 痛感共担
+		Description: 感受它们的伤痛！
+	}
+
+	GlowingObsidianFire: {
+		DisplayName: 炼狱之焰
+		Description: 燃烧起来了！
+	}
+
+	CorpseflowerBuff: {
+		DisplayName: 尸花诅咒
+		Description: 持续造成伤害，数值取决于触发该诅咒的一击的伤害
+	}
+
+	ManEaterPotBuff: {
+		DisplayName: 食人花
+		Description: 你这发型真别致！
+	}
+
+	PlasmaCutterBuff: {
+		DisplayName: 等离子失稳
+		Description: 受影响实体对魔法伤害有75%易伤
+	}
+
+	BarbedKnifeBleed: {
+		DisplayName: 皮开肉绽
+		Description: 每秒造成8点伤害
+	}
+
+	BizarrePotionPoisonDebuff: {
+		DisplayName: 诡异之毒
+		Description: 每秒造成12点伤害
+	}
+
+	BrokenGlassesBuff: {
+		DisplayName: 破碎眼镜
+		Description: 你看不清啦，菜鸟！
+	}
+
+	CoachDebuff: {
+		DisplayName: 教练减益
+		Description: 伤害提升10%
+	}
+
+	FiletFrenzyBuff: {
+		DisplayName: 嗜血狂热
+		Description:
+			'''
+			近战速度提升
+			切肉刀无法暴击敌人
+			'''
+	}
+
+	HeartStatueDrain: {
+		DisplayName: 心脏虹吸
+		Description: ""
+	}
+
+	ImpactSMGBuff: {
+		DisplayName: 枪管发烫！
+		Description: ""
+	}
+
+	IronheartBuff: {
+		DisplayName: 铁心
+		Description: 你拥有会逐渐衰减的额外护障与防御
+	}
+
+	PlexusChaliceBuff: {
+		DisplayName: 脉络抗性
+		Description: +30%接种
+	}
+
+	EbonsandDebuff: {
+		DisplayName: 虚弱
+		Description: 受到伤害提升15%
+	}
+
+	TalismansBuff: {
+		DisplayName: 护符
+		Description: ""
+	}
+
+	MoonfuryDebuff: {
+		DisplayName: 梦火
+		Description: 下一次月怒打击的伤害提升
+	}
+
+	AuroraThroneMountMinionDebuff: {
+		DisplayName: 墨染
+		Description: 你受到的伤害提升
+	}
+
+	UrnFreeze: {
+		DisplayName: 陶瓮冰封
+		Description: 陶罐失控了！
+	}
+
+	InoculationPotionBuff: {
+		DisplayName: 已接种
+		Description: +30%接种
+	}
+
+	NoShieldPot: {
+		DisplayName: 护障不适
+		Description: 无法再饮用更多护障药水
+	}
+
+	ShieldDegenReduction: {
+		DisplayName: 护障亲和
+		Description: 超出上限的护障消耗速度大幅降低
+	}
+
+	BloodCrystalBuff: {
+		DisplayName: 鲜血共鸣
+		Description: 降低3%接种，且无论层数多少每秒造成5点伤害
+	}
+
+	StarstruckDebuff: {
+		DisplayName: 星辰迷心
+		Description: 每秒造成8点伤害
+	}
+
+	CogwheelBuff: {
+		DisplayName: 齿轮
+		Description: 看我滚得多欢～
+	}
+
+	Exposed: {
+		DisplayName: 暴露无遗
+		Description: 受影响实体对所有伤害有20%易伤
+	}
+
+	MagmaBurn: {
+		DisplayName: 岩浆灼烧
+		Description: 液态玻璃正在将你熔蚀！
+	}
+
+	PhoenixStormSummonBuff: {
+		DisplayName: 凤凰仆从
+		Description: 一只烈焰之鸟正跟随你
+	}
+
+	RefractiveBladeBuff: {
+		DisplayName: 熔融
+		Description: 受影响实体对近战伤害有25%易伤，且受到折光之刃的伤害额外提升50%
+	}
+
+	SwelteredDeBuff: {
+		DisplayName: 酷热难当
+		Description:
+			'''
+			每秒造成10点伤害
+			受到伤害提升35%
+			'''
+	}
+
+	Fogbinded: {
+		DisplayName: 雾缚
+		Description: 被缚雾者所束缚
+	}
+
+	TouchstoneWispBuff: {
+		DisplayName: 极光好奇心
+		Description:
+			'''
+			下方有什么在等待着？
+			挖掘速度提升
+			'''
+	}
+
+	Full: {
+		DisplayName: 饱食
+		Description: Mods.StarlightRiver.Buffs.Full.Description
+	}
+}
+
+Prefixes: {
+	Carnal.DisplayName: 血肉
+	Crystalline.DisplayName: 晶化
+	Eldritch.DisplayName: 邪异
+	Ephemeral.DisplayName: 刹那
+	Occult.DisplayName: 玄秘
+	Reckless.DisplayName: 鲁莽
+	Sapping.DisplayName: 衰竭
+	Unfaithful.DisplayName: 不忠
+	DefensivePrefix.DisplayName: 防御型
+	DoTResistPrefix1.DisplayName: 健壮
+	DoTResistPrefix2.DisplayName: 受护
+	DoTResistPrefix3.DisplayName: 受佑
+	LayeredPrefix.DisplayName: 多层
+	PlatedPrefix.DisplayName: 镀甲
+	ReinforcedPrefix.DisplayName: 强化
+	StaminaPrefix1.DisplayName: 闪烁
+	StaminaPrefix2.DisplayName: 闪耀
+	StaminaPrefix3.DisplayName: 发光
+	StaminaPrefix4.DisplayName: 光辉
+	Feral.DisplayName: 野性
+	Jumpy.DisplayName: 弹跳
+	Tanklike.DisplayName: 重装
+	Flawless.DisplayName: 无瑕
+	Hextouched.DisplayName: 染咒
+	Perfected.DisplayName: 至臻
+	Starborn.DisplayName: 星裔
+}
+
+Compat: {
+	BossChecklist: {
+		Auroracle: {
+			SpawnInfo: 将可疑的祭品投入永冻神殿的棱光之水中，只有通过最寒冷的洞穴才能抵达。
+			Despawn: 冰封的大教堂归于寂静。
+		}
+
+		Glassweaver: {
+			SpawnInfo: 在琉璃沙漠边缘的铸造厂中向织璃者发起挑战。
+			Despawn: 织璃者宣告胜利。
+		}
+
+		Ceiros: {
+			SpawnInfo: 用禁忌之风击碎琉璃神殿顶端祭坛上的封印水晶后，在祭坛处使用玻璃偶像。
+			Despawn: 琉璃铸造厂归于寂静。织璃者对此颇为失望。
+		}
+	}
+}

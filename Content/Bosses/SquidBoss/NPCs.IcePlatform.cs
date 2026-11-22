@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.NPCs.BaseTypes;
+using StarlightRiver.Content.NPCs.BaseTypes;
 using System.IO;
 using System.Linq;
 

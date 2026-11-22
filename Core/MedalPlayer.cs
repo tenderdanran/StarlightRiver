@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.GUI;
+using StarlightRiver.Content.GUI;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text.RegularExpressions;

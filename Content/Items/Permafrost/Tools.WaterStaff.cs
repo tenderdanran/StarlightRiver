@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.AuroraWaterSystem;
+using StarlightRiver.Core.Systems.AuroraWaterSystem;
 using Terraria.ID;
 
 namespace StarlightRiver.Content.Items.Permafrost

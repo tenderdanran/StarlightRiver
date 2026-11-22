@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Tiles.Desert;
+using StarlightRiver.Content.Tiles.Desert;
 using StarlightRiver.Helpers;
 using Terraria.DataStructures;
 using Terraria.ID;

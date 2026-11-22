@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.NPCs.TownUpgrade;
+using StarlightRiver.Content.NPCs.TownUpgrade;
 using System;
 using System.Collections.Generic;
 using System.IO;

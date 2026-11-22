@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Biomes;
+using StarlightRiver.Content.Biomes;
 using Terraria.GameContent.ItemDropRules;
 
 namespace StarlightRiver.Content.NPCs.Vitric.Gauntlet

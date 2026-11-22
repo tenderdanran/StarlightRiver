@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Bosses.GlassMiniboss;
+using StarlightRiver.Content.Bosses.GlassMiniboss;
 using StarlightRiver.Content.Bosses.VitricBoss;
 using StarlightRiver.Core.Systems.BlockerTileSystem;
 

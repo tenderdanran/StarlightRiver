@@ -1,4 +1,4 @@
-﻿using Terraria.GameContent;
+using Terraria.GameContent;
 using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;

@@ -1,4 +1,4 @@
-﻿namespace StarlightRiver.Content.Buffs
+namespace StarlightRiver.Content.Buffs
 {
 	public class MossRegen : SmartBuff
 	{

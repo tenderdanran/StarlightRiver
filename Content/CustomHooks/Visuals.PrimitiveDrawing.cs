@@ -1,4 +1,4 @@
-﻿namespace StarlightRiver.Content.CustomHooks
+namespace StarlightRiver.Content.CustomHooks
 {
 	public class PrimitiveDrawing : ModSystem
 	{

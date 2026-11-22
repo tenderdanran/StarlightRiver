@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.BuriedArtifacts;
+using StarlightRiver.Content.Items.BuriedArtifacts;
 using StarlightRiver.Content.Items.Hell;
 
 namespace StarlightRiver.Content.Archaeology.BuriedArtifacts

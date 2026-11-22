@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Abilities.Faewhip;
+using StarlightRiver.Content.Abilities.Faewhip;
 using StarlightRiver.Content.Abilities.ForbiddenWinds;
 
 namespace StarlightRiver.Content.Abilities

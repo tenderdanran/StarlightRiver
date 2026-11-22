@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.NPCs.Misc;
+using StarlightRiver.Content.NPCs.Misc;
 using Terraria.DataStructures;
 
 namespace StarlightRiver.Core

@@ -1,4 +1,4 @@
-﻿using NetEasy;
+using NetEasy;
 using StarlightRiver.Content.CustomHooks;
 using StarlightRiver.Content.GUI;
 using StarlightRiver.Core.Loaders.UILoading;

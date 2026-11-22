@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Abilities;
+using StarlightRiver.Content.Abilities;
 using StarlightRiver.Content.Abilities.Hint;
 using StarlightRiver.Content.Backgrounds;
 using StarlightRiver.Content.Bestiary;

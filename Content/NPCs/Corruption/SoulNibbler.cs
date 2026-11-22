@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.NPCs.BaseTypes;
+using StarlightRiver.Content.NPCs.BaseTypes;
 using Terraria.GameContent.Bestiary;
 using Terraria.ID;
 

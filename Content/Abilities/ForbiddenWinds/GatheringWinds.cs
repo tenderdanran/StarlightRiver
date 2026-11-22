@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Abilities.Faewhip;
+using StarlightRiver.Content.Abilities.Faewhip;
 using StarlightRiver.Content.Abilities.Infusions;
 using StarlightRiver.Content.Dusts;
 using StarlightRiver.Content.Items.Misc;

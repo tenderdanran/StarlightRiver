@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using Terraria.ID;
 
 namespace StarlightRiver.Content.Items.BuriedArtifacts

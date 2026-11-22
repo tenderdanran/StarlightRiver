@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Loaders;
+using StarlightRiver.Core.Loaders;
 using StarlightRiver.Core.Systems;
 using System;
 using Terraria.Graphics.Effects;

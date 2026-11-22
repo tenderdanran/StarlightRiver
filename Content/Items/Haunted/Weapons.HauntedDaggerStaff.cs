@@ -1,4 +1,4 @@
-﻿using NetEasy;
+using NetEasy;
 using StarlightRiver.Content.Buffs.Summon;
 using StarlightRiver.Content.Items.BarrierDye;
 using StarlightRiver.Core.Loaders;

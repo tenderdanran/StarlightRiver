@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Tiles.Underground;
+using StarlightRiver.Content.Tiles.Underground;
 using StarlightRiver.Core.Systems.BossRushSystem;
 using StarlightRiver.Core.Systems.DummyTileSystem;
 using System.Linq;

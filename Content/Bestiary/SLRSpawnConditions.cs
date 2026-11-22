@@ -1,4 +1,4 @@
-﻿namespace StarlightRiver.Content.Bestiary
+namespace StarlightRiver.Content.Bestiary
 {
 	public static class SLRSpawnConditions
 	{

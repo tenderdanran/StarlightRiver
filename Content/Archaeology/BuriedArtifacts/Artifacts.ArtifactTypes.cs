@@ -1,4 +1,4 @@
-﻿using Terraria.ID;
+using Terraria.ID;
 
 namespace StarlightRiver.Content.Archaeology.BuriedArtifacts //using empty classes instead of interfaces so I can easily read them via Mod.GetContent in generation
 {

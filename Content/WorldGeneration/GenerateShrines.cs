@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Helpers;
+using StarlightRiver.Helpers;
 using System.Collections.Generic;
 using Terraria.DataStructures;
 using Terraria.ID;

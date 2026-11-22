@@ -1,0 +1,112 @@
+[
+  {
+    "Key": "Intro1",
+    "Title": "???",
+    "Body": "哟，瞧瞧是谁成功找到路进来了！看来你的斗志正如我所期望的那样旺盛。不管你刚才干掉了什么，它体内流淌的[c/AAF0FF:星光]必定足够充盈，才让那座晶塔在你将它解决之后重新运转了起来。",
+    "Buttons": [
+      {
+        "Key": "Intro2",
+        "Text": "你是谁？"
+      }
+    ]
+  },
+  {
+    "Key": "Intro2",
+    "Title": "阿利坎",
+    "Body": "啊！我的错。我叫阿利坎，我是个……这么说吧，我研究这个地方以及它与[c/AAF0FF:星光]之间的联系已经有一段时间了。你肯定已经注意到附近那些遗迹了，就和这座观星台颇为相似。根据我很久以前了解到的信息，它们曾属于一个懂得利用它们来操控[c/AAF0FF:星光]的民族。",
+    "Buttons": [
+      {
+        "Key": "Intro3",
+        "Text": "星光？"
+      }
+    ]
+  },
+  {
+    "Key": "Intro3",
+    "Title": "阿利坎",
+    "Body": "瞧见天上那个巨大的发光体了吗？他们把它称作[c/AAF0FF:星光之河]。这些装置会将它的光引导着穿过自身，让他们得以创造奇迹。",
+    "Buttons": [
+      {
+        "Key": "Intro4",
+        "Text": "听起来……挺危险的？"
+      },
+      {
+        "Key": "Intro4",
+        "Text": "真有意思！"
+      }
+    ]
+  },
+  {
+    "Key": "Intro4",
+    "Title": "阿利坎",
+    "Body": "来，何不亲自试试？[c/FFFFAA:这个小护符]应该能让你将一些[c/AAF0FF:星光]引入体内。然后我会教你如何用它去[c/AADDFF:看见这个世界遗留下的秘密。]",
+    "Buttons": [
+      {
+        "Key": "Intro5",
+        "Code": "UnlockStarsight",
+        "Text": "接受"
+      }
+    ]
+  },
+  {
+    "Key": "Intro5",
+    "Title": "阿利坎",
+    "Body": "就是这样！现在，把注意力集中在你想要进一步了解的事物上，看看会发生什么……",
+    "Buttons": [
+      {
+        "Key": "End",
+        "Code": "StarsightTutorial",
+        "Text": "……"
+      }
+    ]
+  },
+  {
+    "Key": "AfterTutorial1",
+    "Title": "阿利坎",
+    "Body": "了不起，你上手得真快。要是你有朋友需要的话，我会在这里多留几个这样的护符。我相信你现在已经有能力教他们了。",
+    "Buttons": [
+      {
+        "Key": "AfterTutorial2",
+        "Text": "……"
+      }
+    ]
+  },
+  {
+    "Key": "AfterTutorial2",
+    "Title": "阿利坎",
+    "Body": "如果你渴望继续追寻[c/AAF0FF:星光]的力量，或是想帮我推进研究，就应该前往[c/FFAA77:沙漠]的地下。你会在那里找到[c/77FFCC:一座沙子本身都已熔合成晶质玻璃的洞窟]。我的一位[c/77FFCC:老朋友]就住在那里，他能帮上你的忙。不过务必小心，那可是个凶险之地。",
+    "Buttons": [
+      {
+        "Key": "End",
+        "Code": "FinishTutorial",
+        "Text": "再见！"
+      }
+    ]
+  },
+  {
+    "Key": "AfterTutorialRepeating",
+    "Title": "阿利坎",
+    "Body": "有什么需要我帮忙的吗？",
+    "Buttons": [
+      {
+        "Key": "AfterTutorialRepeatingGuide",
+        "Text": "我该去哪里？"
+      },
+      {
+        "Key": "End",
+        "Text": "没什么"
+      }
+    ]
+  },
+  {
+    "Key": "AfterTutorialRepeatingGuide",
+    "Title": "阿利坎",
+    "Body": "你应该前往[c/FFAA77:沙漠]的地下。你会在那里找到[c/77FFCC:一座沙子本身都已熔合成晶质玻璃的洞窟]。我的一位[c/77FFCC:老朋友]就住在那里，他能帮上你的忙。",
+    "Buttons": [
+      {
+        "Key": "End",
+        "Text": "谢谢！"
+      }
+    ]
+  }
+]

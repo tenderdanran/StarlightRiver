@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Abilities;
+using StarlightRiver.Content.Abilities;
 using System.Linq;
 using Terraria.GameContent.Bestiary;
 using Terraria.ID;

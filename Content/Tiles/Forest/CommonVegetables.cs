@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.BaseTypes;
+using StarlightRiver.Content.Items.BaseTypes;
 using StarlightRiver.Content.Items.Food;
 using StarlightRiver.Content.Packets;
 using Terraria.DataStructures;

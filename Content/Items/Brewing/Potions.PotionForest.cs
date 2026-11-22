@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Tiles.Forest;
+using StarlightRiver.Content.Tiles.Forest;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;
 

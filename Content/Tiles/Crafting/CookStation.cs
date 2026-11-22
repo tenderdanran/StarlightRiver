@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.GUI;
+using StarlightRiver.Content.GUI;
 using StarlightRiver.Content.Items.BaseTypes;
 using StarlightRiver.Content.Items.Utility;
 using System.Linq;

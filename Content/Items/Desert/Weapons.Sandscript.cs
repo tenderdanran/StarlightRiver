@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core;
+using StarlightRiver.Core;
 using StarlightRiver.Core.Loaders;
 using StarlightRiver.Helpers;
 using System;

@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.BaseTypes.Weapons;
+using StarlightRiver.Content.Items.BaseTypes.Weapons;
 using StarlightRiver.Content.Items.Gravedigger;
 using StarlightRiver.Content.Items.Misc;
 using StarlightRiver.Core.Systems.CameraSystem;

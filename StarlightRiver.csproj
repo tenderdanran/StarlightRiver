@@ -1,5 +1,5 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
-	<Import Project="..\tModLoader.targets" />
+<Project Sdk="Microsoft.NET.Sdk">
+	<Import Project="c:/tenderflow/tools/steam/steamapps/common/tModLoader/tMLMod.targets" />
 	<Import Project="Shader.targets" />
 	<PropertyGroup>
 		<AssemblyName>StarlightRiver</AssemblyName>

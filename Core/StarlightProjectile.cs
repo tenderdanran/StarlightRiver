@@ -1,4 +1,4 @@
-﻿namespace StarlightRiver.Core
+namespace StarlightRiver.Core
 {
 	partial class StarlightProjectile : GlobalProjectile
 	{

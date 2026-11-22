@@ -1,4 +1,4 @@
-﻿using NetEasy;
+using NetEasy;
 using StarlightRiver.Content.Abilities;
 using StarlightRiver.Content.Bosses.VitricBoss;
 using StarlightRiver.Content.Dusts;

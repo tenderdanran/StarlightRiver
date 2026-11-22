@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.Permafrost;
+using StarlightRiver.Content.Items.Permafrost;
 using System.Collections.Generic;
 
 namespace StarlightRiver.Compat.BossChecklist

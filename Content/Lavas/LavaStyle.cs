@@ -1,4 +1,4 @@
-﻿namespace StarlightRiver.Content.Lavas
+namespace StarlightRiver.Content.Lavas
 {
 	public abstract class LavaStyle : ModWaterStyle
 	{

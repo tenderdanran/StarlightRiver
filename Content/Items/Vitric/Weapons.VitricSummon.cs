@@ -1,4 +1,4 @@
-﻿/*using Microsoft.Xna.Framework;
+/*using Microsoft.Xna.Framework;
 using StarlightRiver.Content.Buffs.Summon;
 using StarlightRiver.Core;
 using Terraria;

@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Physics;
+using StarlightRiver.Content.Physics;
 using StarlightRiver.Core.Systems.DummyTileSystem;
 using System;
 using System.Collections.Generic;

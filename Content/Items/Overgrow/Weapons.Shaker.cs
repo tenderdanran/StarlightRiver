@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.CameraSystem;
+using StarlightRiver.Core.Systems.CameraSystem;
 using StarlightRiver.Helpers;
 using System.Collections.Generic;
 using System.Linq;

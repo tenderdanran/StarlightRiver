@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.BarrierSystem;
+using StarlightRiver.Core.Systems.BarrierSystem;
 using System.Collections.Generic;
 
 namespace StarlightRiver.Content.Prefixes.Accessory

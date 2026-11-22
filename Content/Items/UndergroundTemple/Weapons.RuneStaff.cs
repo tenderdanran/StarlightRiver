@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Archaeology;
+using StarlightRiver.Content.Archaeology;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;

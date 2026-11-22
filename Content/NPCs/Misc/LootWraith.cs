@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Dusts;
+using StarlightRiver.Content.Dusts;
 using StarlightRiver.Content.Items.Haunted;
 using StarlightRiver.Content.Physics;
 using StarlightRiver.Core.Loaders;

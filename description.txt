@@ -1,14 +1,23 @@
-Starlight River is a critically-acclaimed mod with a focus on making fun content that pushes the boundaries of Terraria while remaining coherent and exciting.
-Now releasing as an Open Alpha, we're looking to get as much feedback as possible from our amazing community to help us continue driving the mod higher and higher towards its eventual full 1.0 release.
-You can treat this as, by all intents and purposes, a playable release build. Just be aware that bugs are likely, and we're still working on a lot of content!
+【完全汉化版】Starlight River 0.2.9.4
+基于官方开源源码（GPL-3.0）制作的简体中文汉化包。以下为原版介绍翻译：
 
-Starlight River features stunning multi-phase bosses, challenging encounters, tons of unique weapons for every class, a dynamic and in-depth approach to buildcrafting, and tons of secrets.
+Starlight River 是一个广受好评的大型内容 Mod，专注于在保持整体协调与刺激感的同时，为泰拉瑞亚带来突破边界的有趣内容。
+当前以 Open Alpha（公开测试）形式发布，团队期待社区尽可能多地提供反馈，帮助 Mod 一路走向最终的 1.0 正式版。
+完全可以把它当作可玩的正式版来体验，但请注意可能存在 Bug，大量内容仍在制作中！
 
-Warning: Like all content mods, Starlight River is best experienced as the main focus of a modpack. Do not report balance inconsistencies or progression skips when played with other large mods.
-This is an open alpha release. Everything here is subject to change. Report issues to https://github.com/ProjectStarlight/StarlightRiver/issues
-Join our Discord server for help and spoilers: https://discord.gg/starlightriver
+Starlight River 拥有华丽的多阶段 Boss、富有挑战性的战斗、海量职业专属的独特武器、深度动态的建造玩法，以及大量秘密等待发掘。
 
+警告：与其他所有内容 Mod 一样，Starlight River 最适合作为整合包的核心体验。与其他大型 Mod 同用时，请不要反馈平衡性问题或进度跳跃。
+这是公开测试版本，一切内容都可能变动。问题反馈：https://github.com/ProjectStarlight/StarlightRiver/issues
+官方 Discord（攻略与剧透）：https://discord.gg/starlightriver
 
+————————————————
+本汉化包说明：
+· 与官方包同名互斥（StarlightRiver），启用本包时请停用官方包
+· 仅翻译本地化文本层，代码与资源与官方原版完全一致
+· 翻译问题欢迎在创意工坊评论区反馈
+
+（以下为原版致谢名单，保留原文）
 
 Special thanks to...
 

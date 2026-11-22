@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Abilities;
+using StarlightRiver.Content.Abilities;
 using StarlightRiver.Content.Tiles.Underground.WitShrineGames;
 using StarlightRiver.Core.Systems.DummyTileSystem;
 using System;

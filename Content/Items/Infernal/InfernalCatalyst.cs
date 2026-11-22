@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.BaseTypes;
+using StarlightRiver.Content.Items.BaseTypes;
 using StarlightRiver.Content.NPCs.Actors;
 using System;
 using Terraria.GameContent.ItemDropRules;

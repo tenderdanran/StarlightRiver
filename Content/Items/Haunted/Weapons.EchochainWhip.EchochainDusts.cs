@@ -1,4 +1,4 @@
-﻿namespace StarlightRiver.Content.Items.Haunted
+namespace StarlightRiver.Content.Items.Haunted
 {
 	public class EchochainBurstDust : ModDust
 	{

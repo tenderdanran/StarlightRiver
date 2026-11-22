@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Tiles.CrashTech;
+using StarlightRiver.Content.Tiles.CrashTech;
 using StarlightRiver.Helpers;
 using Terraria.DataStructures;
 using Terraria.ID;

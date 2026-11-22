@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.BaseTypes;
+using StarlightRiver.Content.Items.BaseTypes;
 using StarlightRiver.Content.Items.BuriedArtifacts;
 using StarlightRiver.Core.Systems.InoculationSystem;
 using System;

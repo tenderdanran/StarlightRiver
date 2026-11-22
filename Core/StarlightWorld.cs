@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Bosses.GlassMiniboss;
+using StarlightRiver.Content.Bosses.GlassMiniboss;
 using StarlightRiver.Content.Bosses.SquidBoss;
 using StarlightRiver.Content.GUI;
 using StarlightRiver.Core.Systems.DummyTileSystem;

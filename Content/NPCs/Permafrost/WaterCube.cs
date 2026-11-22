@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.AuroraWaterSystem;
+using StarlightRiver.Core.Systems.AuroraWaterSystem;
 using Terraria.GameContent.Bestiary;
 using static Terraria.ModLoader.ModContent;
 

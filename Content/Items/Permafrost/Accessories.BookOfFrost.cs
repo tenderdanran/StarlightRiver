@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.BaseTypes;
+using StarlightRiver.Content.Items.BaseTypes;
 using StarlightRiver.Content.Tiles.Permafrost;
 using StarlightRiver.Core.Loaders;
 using StarlightRiver.Helpers;

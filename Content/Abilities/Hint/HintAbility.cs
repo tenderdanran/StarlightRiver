@@ -1,4 +1,4 @@
-﻿using ReLogic.Graphics;
+using ReLogic.Graphics;
 using StarlightRiver.Content.Abilities.Faewhip;
 using StarlightRiver.Content.Abilities.ForbiddenWinds;
 using System;

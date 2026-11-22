@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Biomes;
+using StarlightRiver.Content.Biomes;
 using StarlightRiver.Content.Bosses.GlassMiniboss;
 using System;
 using System.Collections.Generic;

@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Packets;
+using StarlightRiver.Content.Packets;
 using StarlightRiver.Core.Systems.DummyTileSystem;
 using System;
 using System.Collections.Generic;

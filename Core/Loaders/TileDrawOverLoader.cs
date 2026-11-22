@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.ScreenTargetSystem;
+using StarlightRiver.Core.Systems.ScreenTargetSystem;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.Graphics.Effects;

@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.PersistentDataSystem;
+using StarlightRiver.Core.Systems.PersistentDataSystem;
 using System;
 using Terraria.ModLoader.IO;
 

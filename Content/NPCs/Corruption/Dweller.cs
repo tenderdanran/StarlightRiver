@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Abilities;
+using StarlightRiver.Content.Abilities;
 using StarlightRiver.Content.Foregrounds;
 using StarlightRiver.Content.Items.EvilBiomes;
 using System;

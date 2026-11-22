@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Tiles.Underground;
+using StarlightRiver.Content.Tiles.Underground;
 using StarlightRiver.Helpers;
 using Terraria.DataStructures;
 using Terraria.ID;

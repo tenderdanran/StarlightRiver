@@ -1,4 +1,4 @@
-﻿//using StarlightRiver.Content.Items.Vitric;
+//using StarlightRiver.Content.Items.Vitric;
 //using StarlightRiver.Core;
 //using Terraria;
 //using Terraria.ModLoader;

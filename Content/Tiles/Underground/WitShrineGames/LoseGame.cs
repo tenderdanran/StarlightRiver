@@ -1,4 +1,4 @@
-﻿namespace StarlightRiver.Content.Tiles.Underground.WitShrineGames
+namespace StarlightRiver.Content.Tiles.Underground.WitShrineGames
 {
 	class LoseGame : WitShrineGame
 	{

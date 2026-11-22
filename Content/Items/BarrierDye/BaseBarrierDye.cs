@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems;
+using StarlightRiver.Core.Systems;
 using StarlightRiver.Core.Systems.BarrierSystem;
 using System;
 

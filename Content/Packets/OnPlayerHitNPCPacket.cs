@@ -1,4 +1,4 @@
-﻿using NetEasy;
+using NetEasy;
 using System;
 
 namespace StarlightRiver.Content.Packets

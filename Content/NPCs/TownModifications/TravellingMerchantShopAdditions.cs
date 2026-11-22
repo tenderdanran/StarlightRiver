@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.Vanity;
+using StarlightRiver.Content.Items.Vanity;
 using Terraria.ID;
 
 namespace StarlightRiver.Content.NPCs.TownModifications

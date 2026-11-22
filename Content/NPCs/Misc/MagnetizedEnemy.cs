@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Dusts;
+using StarlightRiver.Content.Dusts;
 using StarlightRiver.Content.Items.Dungeon;
 using StarlightRiver.Content.Items.Magnet;
 using StarlightRiver.Core.Loaders;

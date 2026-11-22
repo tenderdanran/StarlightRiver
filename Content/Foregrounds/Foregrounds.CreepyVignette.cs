@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.ForegroundSystem;
+using StarlightRiver.Core.Systems.ForegroundSystem;
 using Terraria.GameContent;
 
 namespace StarlightRiver.Content.Foregrounds

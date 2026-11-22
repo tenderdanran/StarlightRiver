@@ -1,4 +1,4 @@
-﻿using ReLogic.Content;
+using ReLogic.Content;
 using StarlightRiver.Core.Loaders.TileLoading;
 using System;
 using Terraria.DataStructures;

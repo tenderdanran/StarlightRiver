@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items;
+using StarlightRiver.Content.Items;
 using Terraria.DataStructures;
 
 namespace StarlightRiver.Core.PlayerLayers

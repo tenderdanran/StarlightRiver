@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.Desert;
+using StarlightRiver.Content.Items.Desert;
 using Terraria.DataStructures;
 using Terraria.ID;
 using static Terraria.ModLoader.ModContent;

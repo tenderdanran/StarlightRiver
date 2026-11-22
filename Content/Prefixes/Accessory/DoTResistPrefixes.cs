@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.InoculationSystem;
+using StarlightRiver.Core.Systems.InoculationSystem;
 using System.Collections.Generic;
 
 namespace StarlightRiver.Content.Prefixes.Accessory

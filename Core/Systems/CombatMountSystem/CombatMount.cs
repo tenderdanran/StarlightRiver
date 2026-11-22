@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Prefixes.CombatMountPrefixes;
+using StarlightRiver.Content.Prefixes.CombatMountPrefixes;
 using System;
 using System.Collections.Generic;
 using System.Linq;

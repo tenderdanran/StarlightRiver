@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.GUI;
+using StarlightRiver.Content.GUI;
 using StarlightRiver.Core.Systems.ExposureSystem;
 using Terraria.Audio;
 using Terraria.GameContent.ItemDropRules;

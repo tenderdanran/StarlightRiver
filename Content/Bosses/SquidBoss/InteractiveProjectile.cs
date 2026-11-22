@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.NoBuildingSystem;
+using StarlightRiver.Core.Systems.NoBuildingSystem;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria.DataStructures;

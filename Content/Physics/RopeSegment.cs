@@ -1,4 +1,4 @@
-﻿namespace StarlightRiver.Content.Physics
+namespace StarlightRiver.Content.Physics
 {
 	public class RopeSegment
 	{

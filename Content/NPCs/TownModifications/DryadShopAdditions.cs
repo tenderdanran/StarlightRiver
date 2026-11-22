@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Content.Items.Misc;
+using StarlightRiver.Content.Items.Misc;
 using StarlightRiver.Content.Tiles.Forest;
 using Terraria.ID;
 

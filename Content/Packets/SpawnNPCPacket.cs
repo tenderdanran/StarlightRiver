@@ -1,4 +1,4 @@
-﻿using NetEasy;
+using NetEasy;
 using System;
 using Terraria.DataStructures;
 

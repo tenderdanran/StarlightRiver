@@ -1,4 +1,4 @@
-﻿using StarlightRiver.Core.Systems.PixelationSystem;
+using StarlightRiver.Core.Systems.PixelationSystem;
 using System;
 using Terraria.DataStructures;
 using Terraria.GameContent.Bestiary;
