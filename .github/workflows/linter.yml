@@ -40,4 +40,4 @@ jobs:
         
       
     - name: Lint
-      run: dotnet format style StarlightRiver.sln --verify-no-changes
+      run: dotnet format style StarLightRiverZhSand.sln --verify-no-changes
