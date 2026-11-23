@@ -90,7 +90,7 @@ namespace StarLightRiverZhSand.Content.Items.Starwood
 					if (projOwner.controlUseItem || Projectile.ai[1] >= CHARGE_TIME - 5)
 					{
 						if (Projectile.ai[1] == 0)
-							SoundEngine.PlaySound(new SoundStyle($"{nameof(StarlightRiver)}/Sounds/ImpactHeal"), Projectile.Center);
+							SoundEngine.PlaySound(new SoundStyle($"StarLightRiverZhSand/Sounds/ImpactHeal"), Projectile.Center);
 
 						chargeMult = Projectile.ai[1] / (CHARGE_TIME + 3);
 						Projectile.ai[1]++;
@@ -127,7 +127,7 @@ namespace StarLightRiverZhSand.Content.Items.Starwood
 						{
 							Helpers.DustHelper.SpawnStarPattern(Projectile.Center, dustType, pointAmount: 5, mainSize: 2.25f * ScaleMult, dustDensity: 2, pointDepthMult: 0.3f);
 							Lighting.AddLight(Projectile.Center, lightColor * 2);
-							SoundEngine.PlaySound(new SoundStyle($"{nameof(StarlightRiver)}/Sounds/MagicAttack"), Projectile.Center);
+							SoundEngine.PlaySound(new SoundStyle($"StarLightRiverZhSand/Sounds/MagicAttack"), Projectile.Center);
 
 							for (int k = 0; k < 50; k++)
 							{

@@ -64,7 +64,7 @@ namespace StarLightRiverZhSand.Content.Pickups
 
 			if (timer == 1)
 			{
-				SoundEngine.PlaySound(new SoundStyle($"{nameof(StarlightRiver)}/Sounds/Pickups/ForbiddenWinds")); //start the SFX
+				SoundEngine.PlaySound(new SoundStyle($"StarLightRiverZhSand/Sounds/Pickups/ForbiddenWinds")); //start the SFX
 
 				cache1.Clear();
 				cache2.Clear();

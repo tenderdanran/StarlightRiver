@@ -48,7 +48,7 @@ namespace StarLightRiverZhSand.Content.Pickups
 
 				TutorialManager.ActivateTutorial("Starsight");
 
-				SoundEngine.PlaySound(new SoundStyle($"{nameof(StarlightRiver)}/Sounds/Pickups/get")); //start the SFX
+				SoundEngine.PlaySound(new SoundStyle($"StarLightRiverZhSand/Sounds/Pickups/get")); //start the SFX
 				Filters.Scene.Deactivate("Shockwave");
 			}
 		}

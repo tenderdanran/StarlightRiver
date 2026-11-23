@@ -83,8 +83,8 @@ namespace StarLightRiverZhSand.Content.NPCs.Vitric.Gauntlet
 			NPC.lifeMax = 100;
 			NPC.value = 0f;
 			NPC.knockBackResist = 0.6f;
-			NPC.HitSound = new SoundStyle($"{nameof(StarlightRiver)}/Sounds/Impacts/IceHit") with { PitchVariance = 0.3f };
-			NPC.DeathSound = new SoundStyle($"{nameof(StarlightRiver)}/Sounds/Impacts/EnergyBreak") with { PitchVariance = 0.3f };
+			NPC.HitSound = new SoundStyle($"StarLightRiverZhSand/Sounds/Impacts/IceHit") with { PitchVariance = 0.3f };
+			NPC.DeathSound = new SoundStyle($"StarLightRiverZhSand/Sounds/Impacts/EnergyBreak") with { PitchVariance = 0.3f };
 		}
 
 		public override void OnSpawn(IEntitySource source)

@@ -475,7 +475,7 @@ namespace StarLightRiverZhSand.Content.Tiles.Underground
 			NPC.lavaImmune = true;
 			NPC.trapImmune = true;
 			NPC.HitSound = SoundID.NPCHit7;
-			SoundStyle shadowDeath = new($"{nameof(StarlightRiver)}/Sounds/ShadowDeath") { MaxInstances = 3 };
+			SoundStyle shadowDeath = new($"StarLightRiverZhSand/Sounds/ShadowDeath") { MaxInstances = 3 };
 			NPC.DeathSound = shadowDeath;
 
 			if (NPC.TryGetGlobalNPC(out StarlightNPC starlightNPC)) // while this global NPC seems to never exist in time on mp clients, this particular bool only matters for the server

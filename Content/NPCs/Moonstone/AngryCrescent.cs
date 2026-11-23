@@ -71,8 +71,8 @@ namespace StarLightRiverZhSand.Content.NPCs.Moonstone
 			NPC.noTileCollide = true;
 			NPC.friendly = false;
 
-			NPC.HitSound = new Terraria.Audio.SoundStyle($"{nameof(StarlightRiver)}/Sounds/VitricBoss/ceramicimpact") with { Volume = 0.8f, Pitch = 0.15f };
-			NPC.DeathSound = new Terraria.Audio.SoundStyle($"{nameof(StarlightRiver)}/Sounds/VitricBoss/ceramicimpact") with { Volume = 1.1f, Pitch = -0.2f };
+			NPC.HitSound = new Terraria.Audio.SoundStyle($"StarLightRiverZhSand/Sounds/VitricBoss/ceramicimpact") with { Volume = 0.8f, Pitch = 0.15f };
+			NPC.DeathSound = new Terraria.Audio.SoundStyle($"StarLightRiverZhSand/Sounds/VitricBoss/ceramicimpact") with { Volume = 1.1f, Pitch = -0.2f };
 
 			NPC.value = Item.buyPrice(silver: 1, copper: 15);
 		}

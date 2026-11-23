@@ -24,7 +24,7 @@ namespace StarLightRiverZhSand.Helpers
 			if (Main.netMode == NetmodeID.Server)
 				return SlotId.Invalid;
 
-			var style = new SoundStyle($"{nameof(StarlightRiver)}/Sounds/{path}")
+			var style = new SoundStyle($"StarLightRiverZhSand/Sounds/{path}")
 			{
 				Volume = volume,
 				Pitch = pitch,

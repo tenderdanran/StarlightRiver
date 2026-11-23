@@ -387,7 +387,7 @@ namespace StarLightRiverZhSand.Content.Bosses.VitricBoss
 
 			if (CheckSpecificTime(1))
 			{
-				Terraria.Audio.SoundEngine.PlaySound(new SoundStyle($"{nameof(StarlightRiver)}/Sounds/VitricBossDeath"));
+				Terraria.Audio.SoundEngine.PlaySound(new SoundStyle($"StarLightRiverZhSand/Sounds/VitricBossDeath"));
 
 				startPos = NPC.Center;
 				NPC.rotation = 0;

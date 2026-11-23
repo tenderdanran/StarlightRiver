@@ -38,7 +38,7 @@ namespace StarLightRiverZhSand.Content.GUI
 			UIList list = Main.ManageControlsMenu._uilist;
 			UIScrollbar scrollbar = list._scrollbar;
 
-			posTarget = GotoRecursive(list, n => n is UIKeybindingListItem list && list._keybind.StartsWith("StarlightRiver"), scrollbar.ViewPosition, out UIElement found);
+			posTarget = GotoRecursive(list, n => n is UIKeybindingListItem list && list._keybind.StartsWith("StarLightRiverZhSand"), scrollbar.ViewPosition, out UIElement found);
 			scrollbar.ViewPosition = posTarget;
 
 			Main.ManageControlsMenu.Append(helper);

@@ -188,7 +188,7 @@ namespace StarLightRiverZhSand.Content.Items.Vitric
 
 			CameraSystem.shake += 6;
 
-			SoundEngine.PlaySound(new SoundStyle($"{nameof(StarlightRiver)}/Sounds/Magic/FireHit"), Projectile.Center);
+			SoundEngine.PlaySound(new SoundStyle($"StarLightRiverZhSand/Sounds/Magic/FireHit"), Projectile.Center);
 			SoundHelper.PlayPitched("Magic/FireCast", 0.2f, Main.rand.NextFloat(-0.1f, 0.1f));
 
 			for (int k = 0; k < 60; k++)

@@ -51,7 +51,7 @@ namespace StarLightRiverZhSand.Content.Tiles.Mushroom
 				for (int k = 16; k < 96; k++)
 					Dust.NewDustPerfect(position + new Vector2(k, Main.rand.Next(36)), DustType<Dusts.BlueStamina>(), Vector2.One.RotatedByRandom(3.14f) * 2, 0, default, 0.9f);
 
-				SoundEngine.PlaySound(new SoundStyle($"{nameof(StarlightRiver)}/Sounds/JellyBounce"), Player.Center);
+				SoundEngine.PlaySound(new SoundStyle($"StarLightRiverZhSand/Sounds/JellyBounce"), Player.Center);
 			}
 		}
 

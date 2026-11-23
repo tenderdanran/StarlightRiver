@@ -764,7 +764,7 @@ namespace StarLightRiverZhSand.Content.Items.Vitric
 			explodeDamage = damage;
 			explodePlayerID = playerID;
 
-			SoundEngine.PlaySound(new SoundStyle($"{nameof(StarlightRiver)}/Sounds/Magic/FireCast"), pos);
+			SoundEngine.PlaySound(new SoundStyle($"StarLightRiverZhSand/Sounds/Magic/FireCast"), pos);
 		}
 
 		private void Explode(NPC npc)
@@ -774,7 +774,7 @@ namespace StarLightRiverZhSand.Content.Items.Vitric
 			foreach (Projectile proj in Main.projectile.Where(p => p.active && p.type == ModContent.ProjectileType<NeedlerProj>() && (p.ModProjectile as NeedlerProj).enemyID == npc.whoAmI))
 				proj.active = false;
 
-			SoundEngine.PlaySound(new SoundStyle($"{nameof(StarlightRiver)}/Sounds/Magic/FireHit"), npc.Center);
+			SoundEngine.PlaySound(new SoundStyle($"StarLightRiverZhSand/Sounds/Magic/FireHit"), npc.Center);
 
 			Projectile.NewProjectile(npc.GetSource_FromThis(), npc.Center, Vector2.Zero, ModContent.ProjectileType<NeedlerExplosion>(), (int)(explodeDamage * mult), 5f, explodePlayerID, 80f);
 

@@ -37,7 +37,7 @@ namespace StarLightRiverZhSand.Content.Pickups
 		{
 			if (timer == 1)
 			{
-				SoundEngine.PlaySound(new SoundStyle($"{nameof(StarlightRiver)}/Sounds/Pickups/get")); //start the SFX
+				SoundEngine.PlaySound(new SoundStyle($"StarLightRiverZhSand/Sounds/Pickups/get")); //start the SFX
 				Filters.Scene.Deactivate("Shockwave");
 			}
 		}

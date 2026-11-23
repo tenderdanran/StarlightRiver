@@ -24,7 +24,7 @@ namespace StarLightRiverZhSand.Helpers
 					NPC.HitSound == SoundID.NPCHit4 ||
 					NPC.HitSound == SoundID.NPCHit41 ||
 					NPC.HitSound == SoundID.NPCHit42 ||
-					NPC.HitSound == new SoundStyle($"{nameof(StarlightRiver)}/Sounds/VitricBoss/ceramicimpact")
+					NPC.HitSound == new SoundStyle($"StarLightRiverZhSand/Sounds/VitricBoss/ceramicimpact")
 				);
 		}
 	}

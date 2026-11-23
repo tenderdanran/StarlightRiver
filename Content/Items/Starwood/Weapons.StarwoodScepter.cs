@@ -356,7 +356,7 @@ namespace StarLightRiverZhSand.Content.Items.Starwood
 				else
 				{
 					if (empowermentTimer == 25)
-						SoundEngine.PlaySound(new SoundStyle($"{nameof(StarlightRiver)}/Sounds/ImpactHeal"), Projectile.Center);
+						SoundEngine.PlaySound(new SoundStyle($"StarLightRiverZhSand/Sounds/ImpactHeal"), Projectile.Center);
 
 					rotationalVelocity = Vector2.Lerp(rotationalVelocity, Projectile.DirectionTo(otherProj.Center), 0.15f);
 					Projectile.rotation = rotationalVelocity.ToRotation();

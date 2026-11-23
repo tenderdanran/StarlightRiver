@@ -99,7 +99,7 @@ namespace StarLightRiverZhSand.Content.Items.BaseTypes
 				boomTimer++;
 
 			if (boomTimer == 1)
-				SoundEngine.PlaySound(new SoundStyle($"{nameof(StarlightRiver)}/Sounds/Magic/MysticCast"));
+				SoundEngine.PlaySound(new SoundStyle($"StarLightRiverZhSand/Sounds/Magic/MysticCast"));
 
 			if (boomTimer >= 85)
 			{
@@ -111,7 +111,7 @@ namespace StarLightRiverZhSand.Content.Items.BaseTypes
 				Item.SetDefaults(ModContent.ItemType<CursedDrop>());
 				Item.stack = Main.rand.Next(4, 10);
 
-				SoundEngine.PlaySound(new SoundStyle($"{nameof(StarlightRiver)}/Sounds/Magic/Shadow2"));
+				SoundEngine.PlaySound(new SoundStyle($"StarLightRiverZhSand/Sounds/Magic/Shadow2"));
 
 				for (int k = 0; k <= 70; k++)
 				{

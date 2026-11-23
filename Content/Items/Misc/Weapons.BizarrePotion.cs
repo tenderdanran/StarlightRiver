@@ -345,7 +345,7 @@ namespace StarLightRiverZhSand.Content.Items.Misc
 		{
 			CameraSystem.shake += 8;
 
-			SoundEngine.PlaySound(new SoundStyle($"{nameof(StarlightRiver)}/Sounds/Magic/FireHit"), Projectile.Center);
+			SoundEngine.PlaySound(new SoundStyle($"StarLightRiverZhSand/Sounds/Magic/FireHit"), Projectile.Center);
 			SoundHelper.PlayPitched("Impacts/AirstrikeImpact", 0.4f, Main.rand.NextFloat(-0.1f, 0.1f));
 
 			for (int i = 0; i < 4; i++)

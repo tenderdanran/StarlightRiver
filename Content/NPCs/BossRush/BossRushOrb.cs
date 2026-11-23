@@ -75,7 +75,7 @@ namespace StarLightRiverZhSand.Content.NPCs.BossRush
 			NPC.knockBackResist = 0f;
 			NPC.behindTiles = true;
 
-			NPC.HitSound = new SoundStyle($"{nameof(StarlightRiver)}/Sounds/Impacts/SmallStoneHit") with { PitchVariance = 0.3f };
+			NPC.HitSound = new SoundStyle($"StarLightRiverZhSand/Sounds/Impacts/SmallStoneHit") with { PitchVariance = 0.3f };
 			Music = MusicLoader.GetMusicSlot(Mod, "Sounds/Music/OminousIdle");
 		}
 
