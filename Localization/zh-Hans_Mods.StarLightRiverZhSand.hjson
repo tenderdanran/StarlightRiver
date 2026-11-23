@@ -9,8 +9,8 @@ Items: {
 		DisplayName: 聚风
 		Tooltip:
 			'''
-			[i:StarlightRiver/WindsHover][c/99FFCC:禁忌之风]注能
-			蓄力时每秒消耗[i:StarlightRiver/StarlightHover][c/AAF0FF:2]{{星光}}
+			[i:StarLightRiverZhSand/WindsHover][c/99FFCC:禁忌之风]注能
+			蓄力时每秒消耗[i:StarLightRiverZhSand/StarlightHover][c/AAF0FF:2]{{星光}}
 			按住冲刺键悬停并蓄力冲刺
 			蓄力冲刺在接触时击碎敌人防御
 			必须至少消耗 1 点{{星光}}才能激活
@@ -21,8 +21,8 @@ Items: {
 		DisplayName: 星辉冲刺
 		Tooltip:
 			'''
-			[i:StarlightRiver/WindsHover][c/99FFCC:禁忌之风]注能
-			消耗提升至[i:StarlightRiver/StarlightHover][c/AAF0FF:1.5]{{星光}}
+			[i:StarLightRiverZhSand/WindsHover][c/99FFCC:禁忌之风]注能
+			消耗提升至[i:StarLightRiverZhSand/StarlightHover][c/AAF0FF:1.5]{{星光}}
 			你的冲刺会飞得更远，结束后将你抛射得更远
 			'''
 	}
@@ -4991,7 +4991,7 @@ Buffs: {
 
 	Full: {
 		DisplayName: 饱食
-		Description: Mods.StarlightRiver.Buffs.Full.Description
+		Description: Mods.StarLightRiverZhSand.Buffs.Full.Description
 	}
 }
 

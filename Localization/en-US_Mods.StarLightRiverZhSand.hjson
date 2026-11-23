@@ -9,8 +9,8 @@ Items: {
 		DisplayName: Gathering Winds
 		Tooltip:
 			'''
-			[i:StarlightRiver/WindsHover][c/99FFCC:Forbidden Winds] Infusion
-			Drains[i:StarlightRiver/StarlightHover][c/AAF0FF:2] {{Starlight}} per second while charging
+			[i:StarLightRiverZhSand/WindsHover][c/99FFCC:Forbidden Winds] Infusion
+			Drains[i:StarLightRiverZhSand/StarlightHover][c/AAF0FF:2] {{Starlight}} per second while charging
 			Hold the dash key to hover and charge up a dash
 			Charged dashes shatter enemy defense on contact
 			You must spend atleast 1 {{starlight}} to activate
@@ -21,8 +21,8 @@ Items: {
 		DisplayName: Stellar Rush
 		Tooltip:
 			'''
-			[i:StarlightRiver/WindsHover][c/99FFCC:Forbidden Winds] Infusion
-			Increases cost to[i:StarlightRiver/StarlightHover][c/AAF0FF:1.5] {{Starlight}}
+			[i:StarLightRiverZhSand/WindsHover][c/99FFCC:Forbidden Winds] Infusion
+			Increases cost to[i:StarLightRiverZhSand/StarlightHover][c/AAF0FF:1.5] {{Starlight}}
 			Your dash will travel farther and launch you more afterwards
 			'''
 	}
@@ -4991,7 +4991,7 @@ Buffs: {
 
 	Full: {
 		DisplayName: Full
-		Description: Mods.StarlightRiver.Buffs.Full.Description
+		Description: Mods.StarLightRiverZhSand.Buffs.Full.Description
 	}
 }
 

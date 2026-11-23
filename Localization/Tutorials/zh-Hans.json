@@ -4,11 +4,11 @@
         "Title": "示例教程",
         "Screens": [
             {
-                "ImagePath": "StarlightRiver/Assets/Tutorials/Example1",
+                "ImagePath": "StarLightRiverZhSand/Assets/Tutorials/Example1",
                 "Text": "这是使用数据驱动教程系统的示例教程的第一页！你可以照此制作更多教程。"
             },
             {
-                "ImagePath": "StarlightRiver/Assets/Tutorials/Example2",
+                "ImagePath": "StarLightRiverZhSand/Assets/Tutorials/Example2",
                 "Text": "这是示例教程的第二页。"
             }
         ]
@@ -18,7 +18,7 @@
         "Title": "观星",
         "Screens": [
             {
-                "ImagePath": "StarlightRiver/Assets/Tutorials/HintControls",
+                "ImagePath": "StarLightRiverZhSand/Assets/Tutorials/HintControls",
                 "Text": "按下[c/6699FF:Y]引导星光，即可查看与[c/6699FF:光标]所悬停之物有关的[c/AADDFF:古老知识]。\n\n你也可以在[c/6699FF:光标]悬停在空中时按下[c/6699FF:Y]，以此获得一条[c/AADDFF:关于接下来该做什么的提示！]"
             }
         ]
@@ -28,7 +28,7 @@
         "Title": "禁忌之风",
         "Screens": [
             {
-                "ImagePath": "StarlightRiver/Assets/Tutorials/DashControls",
+                "ImagePath": "StarLightRiverZhSand/Assets/Tutorials/DashControls",
                 "Text": "按住[c/6699FF:W]、[c/6699FF:A]、[c/6699FF:S]、[c/6699FF:D]的任意组合不放，同时按下[c/6699FF:SHIFT]，即可将星光引导成一次强力冲刺。\n\n你撞击的力度足以击碎任何带有[c/88FFFF:发光蓝色轮廓！]的物体。"
             }
         ]
