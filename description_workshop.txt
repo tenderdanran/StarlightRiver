@@ -5,9 +5,24 @@
 [list]
 [*]全内容汉化：物品、Boss、对话、教程、配置界面、图鉴
 [*]与官方包是两个独立模组，请只启用其中一个
-[*]基于官方源码，只增加简体中文翻译并为独立发布修改了内部名称，游戏内容与数值未改动
+[*]官方包的旧存档可以直接用：换成本包后，原世界、物品和已解锁能力照常保留，无需转换
+[*]基于官方源码，只增加简体中文翻译、旧存档兼容并为独立发布修改了内部名称，游戏内容与数值未改动
 [*]对应官方 0.2.9.4，上游更新后跟进
 [/list]
+
+[h1]存档说明[/h1]
+[color=#f5c542]从官方包换到本包[/color]：不需要任何操作。在模组列表停用官方包、启用本包，直接进原来的世界即可。
+
+[color=#f5c542]想切回官方包[/color]：用本包保存后，存档里的星光之河内容是记在本包名下的，直接换回官方包会显示为不认识的内容。请先运行「存档还原」工具：
+[list]
+[*]关闭游戏，双击 [b]StarlightRiver存档还原.exe[/b]，它会自动处理你所有的角色和世界
+[*]启动游戏，在模组列表停用本包、启用官方包
+[*]被改动的文件旁边会留下 *.before-restore.bak 备份
+[/list]
+工具下载：[url=https://github.com/tenderdanran/StarlightRiver/releases]github.com/tenderdanran/StarlightRiver/releases[/url]
+工具没有数字签名，Windows 可能弹出 SmartScreen 提示，点"更多信息 → 仍要运行"即可。
+
+[color=#f5c542]切换模组请关闭游戏后操作[/color]。在游戏运行中切换启用状态再"重新加载模组"，部分大型模组（例如重生之魂）会崩溃。
 
 [b]汉化源码（GPL-3.0）：[/b][url=https://github.com/tenderdanran/StarlightRiver/tree/zh-hans]github.com/tenderdanran/StarlightRiver[/url]
 [b]官方源码仓库：[/b][url=https://github.com/ProjectStarlight/StarlightRiver]github.com/ProjectStarlight/StarlightRiver[/url]

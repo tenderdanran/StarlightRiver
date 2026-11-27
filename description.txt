@@ -14,7 +14,10 @@ Starlight River 拥有华丽的多阶段 Boss、富有挑战性的战斗、海�
 ————————————————
 本汉化包说明：
 · 与官方包是两个独立模组（内部名称 StarLightRiverZhSand），请只启用其中一个
-· 基于官方源码，只增加简体中文翻译并为独立发布修改了内部名称，游戏内容与数值未改动
+· 官方包的旧存档可以直接用，无需转换
+· 想切回官方包：先关闭游戏，运行「StarlightRiver存档还原.exe」，再在模组列表换回官方包。工具下载见汉化源码仓库的 Releases 页面
+· 基于官方源码，只增加简体中文翻译、旧存档兼容并为独立发布修改了内部名称，游戏内容与数值未改动
+· 切换模组请关闭游戏后操作，不要在游戏运行中切换再"重新加载模组"
 · 翻译问题欢迎在创意工坊评论区反馈
 · 汉化源码仓库（GPL-3.0）：https://github.com/tenderdanran/StarlightRiver/tree/zh-hans
 · 官方源码仓库：https://github.com/ProjectStarlight/StarlightRiver
