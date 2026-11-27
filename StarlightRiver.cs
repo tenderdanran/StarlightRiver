@@ -106,6 +106,8 @@ namespace StarLightRiverZhSand
 					((IPostLoadable)toLoad).PostLoad();
 				}
 			}
+
+			Core.Systems.SaveNameCompat.Register();
 		}
 
 		public override void HandlePacket(BinaryReader reader, int whoAmI)
