@@ -275,7 +275,8 @@ namespace StarLightRiverZhSand.Content.Abilities
 		public override void SaveData(TagCompound tag)
 		{
 			tag[nameof(Shards)] = Shards.ToList();
-			tag[nameof(unlockedAbilities)] = unlockedAbilities.Keys.Select(t => t.FullName).ToList();
+			// 记录官方版的类型全名（StarlightRiver.…），存档切回官方版时已解锁能力仍可读取
+			tag[nameof(unlockedAbilities)] = unlockedAbilities.Keys.Select(t => Core.Systems.SaveNameCompat.ToLegacyTypeName(t.FullName)).ToList();
 			tag[nameof(infusions)] = infusions.Where(t => t != null).Select(t => t.Item).ToList();
 			tag[nameof(InfusionLimit)] = InfusionLimit;
 		}
@@ -297,7 +298,7 @@ namespace StarLightRiverZhSand.Content.Abilities
 				IList<string> abilitiesTemp = tag.GetList<string>(nameof(unlockedAbilities));
 				foreach (string Item in abilitiesTemp)
 				{
-					Type t = typeof(Ability).Assembly.GetType(Item);
+					Type t = typeof(Ability).Assembly.GetType(Core.Systems.SaveNameCompat.FromLegacyTypeName(Item));
 					if (t != null)
 						Unlock(t, Activator.CreateInstance(t) as Ability);
 				}
