@@ -4,7 +4,7 @@
 		<TargetFramework>net8.0</TargetFramework>
 		<Nullable>enable</Nullable>
 		<ImplicitUsings>enable</ImplicitUsings>
-		<AssemblyName>StarlightRiver存档还原</AssemblyName>
+		<AssemblyName>StarlightRiverSaveRestore</AssemblyName>
 		<RootNamespace>SaveRestore</RootNamespace>
 		<PublishSingleFile>true</PublishSingleFile>
 		<SelfContained>true</SelfContained>
