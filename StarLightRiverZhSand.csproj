@@ -9,6 +9,10 @@
 		<Platforms>AnyCPU;x64;x86</Platforms>
 	</PropertyGroup>
 	<ItemGroup>
+		<!-- tools/ 是与模组工程同仓库的独立工具（存档还原），不属于本模组，不参与编译 -->
+		<Compile Remove="tools\**" />
+	</ItemGroup>
+	<ItemGroup>
 		<None Remove="AssGenConfig.txt" />
 		<None Remove="effects\source\RadialFill.fx" />
 		<None Remove="Localization\en-US_Mods.StarLightRiverZhSand.Deaths.hjson" />
