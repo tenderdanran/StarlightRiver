@@ -1,6 +1,12 @@
 [h1][b]⚠ 注意：本模组与官方版是两个独立的模组，请只启用其中一个，不要同时启用！[/b][/h1]
+[h1][b]⚠ WARNING: This mod and the official Starlight River are two separate mods. Enable ONLY ONE of them. Do not enable both![/b][/h1]
 
 [hr]
+
+[h1]Starlight River 简体中文完全汉化版[/h1]
+
+游戏里的每一段文字都是中文：[b]物品与装备、Boss 与对话、教程与提示、图鉴、配置界面[/b]。
+基于官方 [b]0.2.9.4[/b] 制作，游戏内容、数值与官方包完全一致。
 
 [quote][b]【从官方版换过来：什么都不用做】[/b]
 
@@ -23,16 +29,9 @@
 
 [i]切换模组的启用状态请在关闭游戏后操作。工具没有数字签名，Windows 可能弹出 SmartScreen 提示，点"更多信息 → 仍要运行"。[/i]
 
-[hr]
-
-[h1]Starlight River 简体中文完全汉化版[/h1]
-
-游戏里的每一段文字都是中文：[b]物品与装备、Boss 与对话、教程与提示、图鉴、配置界面[/b]。
-基于官方 [b]0.2.9.4[/b] 制作，游戏内容、数值与官方包完全一致。
-
 [h2]怎么用[/h2]
 [list]
-[*][b]订阅后直接玩[/b]，汉化已内置，不需要再开官方包
+[*][b]订阅后直接玩[/b]，汉化已内置，不需要再开官方版
 [*]游戏语言设为简体中文
 [*]上游更新后跟进
 [/list]
@@ -46,3 +45,48 @@
 [/list]
 
 翻译有问题或看不懂的地方，欢迎在评论区指出。
+
+[hr]
+
+[h1]Starlight River – Complete Simplified Chinese Translation[/h1]
+
+Every piece of text in the mod is in Chinese: [b]items and equipment, bosses and dialogue, tutorials and hints, the bestiary, and the config menu[/b].
+Built from the official [b]0.2.9.4[/b] source. Content and balance are identical to the official mod.
+
+[quote][b][Coming from the official mod: nothing to do][/b]
+
+Just disable the official mod, enable this one, and open your existing world.
+Your world, items and unlocked abilities are all kept. [u]No save conversion, no new world needed.[/u][/quote]
+
+[hr]
+
+[h1][b]⚠ IMPORTANT: Before switching back to the official mod, you MUST restore your saves![/b][/h1]
+
+[b]If a save was made with this mod and you switch back directly, all Starlight River content turns into unknown blocks and items. Before switching back, do these three steps:[/b]
+
+[list]
+[*][b]1. Close the game completely[/b]
+[*][b]2. Run StarlightRiverSaveRestore.exe[/b] ([url=https://github.com/tenderdanran/StarlightRiver/releases][u]download here[/u][/url]). It processes all of your characters and worlds automatically and leaves a backup next to each file
+[*][b]3. Start the game, disable this mod, enable the official one[/b]
+[/list]
+
+[b]Saves made again after restoring load fine in this mod too, so you can switch in both directions.[/b]
+
+[i]Enable or disable mods only while the game is closed. The tool is not digitally signed; Windows may show a SmartScreen prompt. Click "More info → Run anyway".[/i]
+
+[h2]How to use[/h2]
+[list]
+[*][b]Subscribe and play.[/b] The translation is built in; the official mod is not needed
+[*]Set the game language to Simplified Chinese
+[*]Updated to follow upstream releases
+[/list]
+
+[h2]Links[/h2]
+[list]
+[*][url=https://github.com/tenderdanran/StarlightRiver/releases]Download the save restore tool[/url]
+[*][url=https://github.com/tenderdanran/StarlightRiver/tree/zh-hans]Translation source[/url] (GPL-3.0)
+[*][url=https://github.com/ProjectStarlight/StarlightRiver]Official source[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2984622072]Official Workshop page[/url]
+[/list]
+
+Found a translation problem or something unclear? Please leave a comment.

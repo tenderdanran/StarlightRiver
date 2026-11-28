@@ -1,26 +1,67 @@
-【完全汉化版】Starlight River 0.2.9.4
-基于官方开源源码（GPL-3.0）制作的简体中文汉化包。以下为原版介绍翻译：
+【注意】本模组与官方版是两个独立的模组，请只启用其中一个，不要同时启用！
+【WARNING】This mod and the official Starlight River are two separate mods. Enable ONLY ONE of them. Do not enable both!
+
+————————————————
+Starlight River 简体中文完全汉化版（0.2.9.4）
+
+游戏里的每一段文字都是中文：物品与装备、Boss 与对话、教程与提示、图鉴、配置界面。
+基于官方开源源码（GPL-3.0）制作，游戏内容、数值与官方包完全一致。
+
+【从官方版换过来：什么都不用做】
+直接停用官方版、启用本包，进你原来的世界。世界、物品、已解锁能力全部保留，不需要转换存档。
+
+【重要：想切回官方版之前，必须先还原存档】
+用本包保存过的存档，直接换回官方版，星光之河的内容会全部变成不认识的方块和物品。换回去之前，务必：
+1. 完全关闭游戏
+2. 运行「StarlightRiverSaveRestore.exe」，它会自动处理你所有的角色和世界，并在原文件旁留下备份（下载见汉化源码仓库的 Releases 页面）
+3. 启动游戏，停用本包、启用官方版
+还原之后再存回来的存档，本包也能直接读取，两个方向都可以来回切换。
+切换模组请关闭游戏后操作，不要在游戏运行中切换再"重新加载模组"。工具没有数字签名，Windows 可能弹出 SmartScreen 提示，点"更多信息 → 仍要运行"。
+
+【使用方法】
+· 订阅后直接玩，汉化已内置，不需要再开官方版；游戏语言设为简体中文
+· 翻译问题欢迎在创意工坊评论区反馈
+· 汉化源码仓库（GPL-3.0）：https://github.com/tenderdanran/StarlightRiver/tree/zh-hans
+· 存档还原工具下载：https://github.com/tenderdanran/StarlightRiver/releases
+· 官方源码仓库：https://github.com/ProjectStarlight/StarlightRiver
 
 Starlight River 是一个广受好评的大型内容 Mod，专注于在保持整体协调与刺激感的同时，为泰拉瑞亚带来突破边界的有趣内容。
 当前以 Open Alpha（公开测试）形式发布，团队期待社区尽可能多地提供反馈，帮助 Mod 一路走向最终的 1.0 正式版。
 完全可以把它当作可玩的正式版来体验，但请注意可能存在 Bug，大量内容仍在制作中！
-
 Starlight River 拥有华丽的多阶段 Boss、富有挑战性的战斗、海量职业专属的独特武器、深度动态的建造玩法，以及大量秘密等待发掘。
-
 警告：与其他所有内容 Mod 一样，Starlight River 最适合作为整合包的核心体验。与其他大型 Mod 同用时，请不要反馈平衡性问题或进度跳跃。
-这是公开测试版本，一切内容都可能变动。问题反馈：https://github.com/ProjectStarlight/StarlightRiver/issues
-官方 Discord（攻略与剧透）：https://discord.gg/starlightriver
+问题反馈：https://github.com/ProjectStarlight/StarlightRiver/issues    官方 Discord（攻略与剧透）：https://discord.gg/starlightriver
 
 ————————————————
-本汉化包说明：
-· 与官方包是两个独立模组（内部名称 StarLightRiverZhSand），请只启用其中一个
-· 官方包的旧存档可以直接用，无需转换
-· 想切回官方包：先关闭游戏，运行「StarlightRiverSaveRestore.exe」，再在模组列表换回官方包。工具下载见汉化源码仓库的 Releases 页面
-· 基于官方源码，只增加简体中文翻译、旧存档兼容并为独立发布修改了内部名称，游戏内容与数值未改动
-· 切换模组请关闭游戏后操作，不要在游戏运行中切换再"重新加载模组"
-· 翻译问题欢迎在创意工坊评论区反馈
-· 汉化源码仓库（GPL-3.0）：https://github.com/tenderdanran/StarlightRiver/tree/zh-hans
-· 官方源码仓库：https://github.com/ProjectStarlight/StarlightRiver
+Starlight River – Complete Simplified Chinese Translation (0.2.9.4)
+
+Every piece of text in the mod is in Chinese: items and equipment, bosses and dialogue, tutorials and hints, the bestiary, and the config menu.
+Built from the official open-source code (GPL-3.0). Content and balance are identical to the official mod.
+
+[Coming from the official mod: nothing to do]
+Just disable the official mod, enable this one, and open your existing world. Your world, items and unlocked abilities are all kept. No save conversion needed.
+
+[IMPORTANT: Before switching back to the official mod, you MUST restore your saves]
+If a save was made with this mod and you switch back directly, all Starlight River content turns into unknown blocks and items. Before switching back, be sure to:
+1. Close the game completely
+2. Run "StarlightRiverSaveRestore.exe". It processes all of your characters and worlds automatically and leaves a backup next to each file (download from the Releases page of the translation repository)
+3. Start the game, disable this mod, enable the official one
+Saves made again after restoring load fine in this mod too, so you can switch in both directions.
+Enable or disable mods only while the game is closed. Do not switch mods and then "Reload Mods" while the game is running. The tool is not digitally signed; Windows may show a SmartScreen prompt. Click "More info → Run anyway".
+
+[How to use]
+· Subscribe and play. The translation is built in; the official mod is not needed. Set the game language to Simplified Chinese
+· Found a translation problem? Please leave a comment on the Workshop page
+· Translation source (GPL-3.0): https://github.com/tenderdanran/StarlightRiver/tree/zh-hans
+· Save restore tool: https://github.com/tenderdanran/StarlightRiver/releases
+· Official source: https://github.com/ProjectStarlight/StarlightRiver
+
+Starlight River is a critically acclaimed, large-scale content mod focused on delivering boundary-pushing content for Terraria in a coherent and exciting way.
+It is currently in Open Alpha, and the team hopes for as much community feedback as possible along the road to the final 1.0 release.
+It is perfectly playable as a full release experience, but expect bugs and lots of content still in progress!
+Starlight River features gorgeous multi-stage bosses, challenging combat, a huge amount of class-specific unique weapons, deep and dynamic building, and many secrets to uncover.
+Warning: as with all content mods, Starlight River is best experienced as the centerpiece of a modpack. Please do not report balance issues or progression skips when using it with other large mods.
+Report issues: https://github.com/ProjectStarlight/StarlightRiver/issues    Official Discord (guides & spoilers): https://discord.gg/starlightriver
 
 （以下为原版致谢名单，保留原文）
 
