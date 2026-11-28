@@ -962,6 +962,17 @@ namespace StarLightRiverZhSand.Core
 					return false; //Large height differencial found, can't place
 			}
 
+			// 某一列在沙漠范围内找不到沙子时，FindTypeUp/FindType 会返回 -1，直接拿去放置方块会因坐标为负而越界，
+			// 导致世界生成中断。此时整根柱子不生成，避免留下半根柱子。
+			for (int i = -wid; i < wid + 1; ++i)
+			{
+				int ceilingY = FindTypeUp(x + i, y, vitricBiome.Y - 20, instance.Find<ModTile>("VitricSand").Type, instance.Find<ModTile>("VitricSoftSand").Type);
+				int floorY = FindType(x + i, y, vitricBiome.Bottom + 20, instance.Find<ModTile>("VitricSand").Type, instance.Find<ModTile>("VitricSoftSand").Type);
+
+				if (ceilingY == -1 || floorY == -1)
+					return false;
+			}
+
 			for (int i = -wid; i < wid + 1; ++i)
 			{
 				//Tile placement
